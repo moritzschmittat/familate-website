@@ -84,6 +84,8 @@ section > .wrap > h2 { font-size: clamp(30px, 4.2vw, 44px); color: var(--white);
 .steps img { margin-top: 14px; width: 100%; border-radius: 16px; border: 1px solid var(--line); }
 .steps li::before { content: counter(step); display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-bottom: 16px; border-radius: 22px; background: var(--amber); color: var(--ink); font: 700 21px 'Outfit', sans-serif; }
 
+.trio { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; max-width: 960px; }
+
 /* a feature with a picture beside it */
 .features { margin-top: 36px; display: grid; gap: 22px; }
 .feature { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 36px; align-items: center; padding: 34px 40px; }
@@ -159,6 +161,9 @@ tr:last-child td { border-bottom: 0; }
   .feature .phone { max-width: 250px; margin: 0 auto; }
   .feature.flip .phone { order: 2; }
   .pair, .prices { grid-template-columns: 1fr; }
+  .trio { gap: 16px; }
+  .trio .phone { border-radius: 22px; padding: 5px; }
+  .trio .phone img { border-radius: 17px; }
   section { padding: 44px 0; }
 }
 @media (max-width: 560px) {
