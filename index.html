@@ -42,12 +42,15 @@
     <div class="wrap">
       <h2>How Familate works</h2>
       <p class="intro">A digital star chart, synced across every device in the family.</p>
-      <ol class="steps">
-        <li class="card"><h3>Set up in minutes</h3><img loading="lazy" src="assets/screens/step-1.webp" width="660" height="540" alt="Adding a chore: three stars, for Mia, Leo and Ava."></li>
-        <li class="card"><h3>Children tick off chores</h3><img loading="lazy" src="assets/screens/step-2.webp" width="660" height="540" alt="A child's to-do list. Empty the dishwasher and Do your homework each have a Done button."></li>
-        <li class="card"><h3>A grown-up approves</h3><img loading="lazy" src="assets/screens/step-3.webp" width="660" height="540" alt="Mia has finished Tidy your room. The grown-up can tap Not yet or Approve."></li>
-        <li class="card"><h3>Stars become rewards</h3><img loading="lazy" src="assets/screens/step-4.webp" width="660" height="540" alt="Mia is saving for a movie night pick. She has 24 of 30 stars."></li>
-      </ol>
+      <div class="how">
+        <div class="video"><iframe src="https://player.vimeo.com/video/1196802173?dnt=1" title="The Familate film" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <ol class="steps">
+          <li class="card"><h3>Set up in minutes</h3><img loading="lazy" src="assets/screens/step-1.webp" width="660" height="540" alt="Adding a chore: three stars, for Mia, Leo and Ava."></li>
+          <li class="card"><h3>Children tick off chores</h3><img loading="lazy" src="assets/screens/step-2.webp" width="660" height="540" alt="A child's to-do list. Empty the dishwasher and Do your homework each have a Done button."></li>
+          <li class="card"><h3>A grown-up approves</h3><img loading="lazy" src="assets/screens/step-3.webp" width="660" height="540" alt="Mia has finished Tidy your room. The grown-up can tap Not yet or Approve."></li>
+          <li class="card"><h3>Stars become rewards</h3><img loading="lazy" src="assets/screens/step-4.webp" width="660" height="540" alt="Mia is saving for a movie night pick. She has 24 of 30 stars."></li>
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -148,21 +151,6 @@
     </div>
   </section>
 
-  <section id="video">
-    <div class="wrap film">
-      <div>
-        <h2 style="color: #fff">Where it started</h2>
-        <p class="intro">We made this film for the first version of Familate. The app has been rebuilt since, and the idea is the same. Playing it loads the video from Vimeo. <a style="color: #fff" href="https://vimeo.com/1196802173">Watch on Vimeo instead</a>.</p>
-      </div>
-      <div class="video" id="film">
-        <button type="button" id="play" aria-label="Play the Familate film from Vimeo">
-          <img loading="lazy" src="assets/film-poster.webp" width="627" height="1115" alt="">
-          <span><i><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#221240"/></svg></i>Play the film</span>
-        </button>
-      </div>
-    </div>
-  </section>
-
   <section class="closing">
     <div class="wrap">
       <h2>Ready to retire the paper chart?</h2>
@@ -180,16 +168,5 @@
   </div>
 </footer>
 
-<script>
-  // The video is only fetched from Vimeo once someone asks to play it.
-  document.getElementById('play').addEventListener('click', function () {
-    var frame = document.createElement('iframe');
-    frame.src = 'https://player.vimeo.com/video/1196802173?autoplay=1&dnt=1';
-    frame.title = 'The Familate film';
-    frame.allow = 'autoplay; fullscreen; picture-in-picture';
-    frame.allowFullscreen = true;
-    document.getElementById('film').replaceChildren(frame);
-  });
-</script>
 </body>
 </html>
