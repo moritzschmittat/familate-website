@@ -153,6 +153,18 @@ th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-botto
 th { background: var(--grey-soft); font-weight: 700; }
 tr:last-child td { border-bottom: 0; }
 
+/* Beside the film: the film's width is worked out so that two rows of steps end level with its bottom edge. */
+@media (min-width: 901px) {
+  .how { grid-template-columns: calc(43.6px + 31.51%) minmax(0, 1fr); }
+  .how .steps h3 { white-space: nowrap; }
+}
+@media (min-width: 901px) and (max-width: 1150px) {
+  .how .steps h3 { font-size: 16px; }
+}
+@media (min-width: 901px) and (max-width: 990px) {
+  .how .steps h3 { font-size: 14px; }
+}
+
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 36px; padding-bottom: 48px; }
   .duo { max-width: 460px; margin: 0 auto; }
