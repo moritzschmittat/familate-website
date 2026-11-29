@@ -8,6 +8,7 @@
 :root {
   --violet: #6a3de8;
   --violet-deep: #4b22c4;
+  --violet-bar: #5c30d6;
   --ink: #221240;
   --muted: #5b5275;
   --lavender: #ede6ff;
@@ -32,12 +33,15 @@ a:hover { color: #0f5f2d; }
 .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
 /* top bar */
-.bar { display: flex; align-items: center; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
+/* The menu stays at the top while the page scrolls, on a slightly deeper purple that runs edge to edge. */
+.bar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 16px; padding-top: 14px; padding-bottom: 14px; background: var(--violet-bar); box-shadow: 0 0 0 100vmax var(--violet-bar); clip-path: inset(0 -100vmax); }
+section[id], h2[id], h3[id], div[id] { scroll-margin-top: 92px; }
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; font: 700 24px 'Outfit', sans-serif; color: var(--white); text-decoration: none; }
 .brand img { border-radius: 12px; }
 .bar nav { display: flex; align-items: center; gap: 6px; }
 .bar nav a { white-space: nowrap; padding: 10px 14px; border-radius: 14px; color: var(--white); font-weight: 700; font-size: 16px; text-decoration: none; }
 .bar nav a:hover { background: var(--violet-deep); color: var(--white); }
+main { padding-top: 12px; }
 .bar nav a.get { background: var(--white); color: var(--ink); }
 .bar nav a.get:hover { background: var(--grey); color: var(--ink); }
 
