@@ -1,0 +1,29 @@
+# Familate
+
+> Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It is available in the United Kingdom for iPhone, iPad and Android.
+
+## Key facts
+
+- **What is Familate?** Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart that stays in step on every phone and tablet in the house.
+- **How much does Familate cost?** Familate is free on one device, with no time limit: the whole family takes turns on one phone or tablet. Connecting more devices, such as a second grown-up's phone, the children's phones or a kitchen tablet, is free for now. It will become a subscription of £19.99 a year or £2.99 a month for the whole family, with the first 30 days free and no card needed to start.
+- **Does Familate work on iPhone and Android?** Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both. It is available in the United Kingdom.
+- **Do children need their own phone or an email address?** No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.
+- **How do children earn stars?** Each chore is worth a number of stars that a grown-up sets. When a child taps Done, the chore waits for a grown-up, who taps Approve or Not yet. Stars are only added once a grown-up has approved.
+- **What can children spend their stars on?** Whatever the family agrees. Grown-ups add the rewards and set what each one costs in stars, for example extra screen time, an ice cream trip or choosing the film on movie night. A child can claim a reward straight away or pick one to save for.
+- **Is Familate safe for children?** Familate has no adverts, no tracking and no location. Children never give an email address, and for a child the app stores only a name, a colour, and their chores, stars and rewards. It is in the App Store's Kids category, follows Google Play's Families policy, and its maker is registered with the UK Information Commissioner's Office.
+- **Who makes Familate?** Familate is made by Schmittat Ltd, a company registered in England and Wales (company number 09452378). You can reach a real person at welcome@familate.com.
+
+## Get the app
+
+- [App Store (iPhone and iPad)](https://apps.apple.com/gb/app/familate/id6796391280)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=com.familate.app)
+
+## Pages
+
+- [Home](https://familate.com/): what Familate does, how it works, price
+- [Support](https://familate.com/support.html): step by step answers on chores, stars, rewards, timers, family screens and deleting an account
+- [Privacy policy](https://familate.com/privacy.html): what is stored, why and for how long
+
+## Contact
+
+Schmittat Ltd, welcome@familate.com

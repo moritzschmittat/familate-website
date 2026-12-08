@@ -3,15 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Familate: chores done, stars earned, rewards claimed</title>
-<meta name="description" content="Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars go towards rewards you choose together. Free on one device.">
+<title>Familate: chores and rewards app for kids aged 6 to 12</title>
+<meta name="description" content="Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off chores, a grown-up approves, and stars become rewards. For iPhone, iPad and Android. Free on one device.">
+<link rel="canonical" href="https://familate.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Familate">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Familate: chores done, stars earned, rewards claimed">
 <meta property="og:description" content="The family star chart, on every phone and the kitchen tablet. On the App Store for iPhone and iPad, and on Google Play for Android.">
-<meta property="og:image" content="https://familate.com/assets/icon-256.png">
+<meta property="og:image" content="https://familate.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two phones showing Familate: a child's chores and a grown-up approving them.">
 <meta property="og:url" content="https://familate.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6796391280">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261208">
+<link rel="preload" href="assets/fonts/Outfit_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261208b">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://familate.com/#maker",
+   "name": "Schmittat Ltd",
+   "url": "https://familate.com/",
+   "email": "welcome@familate.com",
+   "logo": "https://familate.com/assets/icon-256.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://familate.com/#site",
+   "url": "https://familate.com/",
+   "name": "Familate",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://familate.com/#maker"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://familate.com/#app",
+   "name": "Familate",
+   "url": "https://familate.com/",
+   "description": "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off chores, a grown-up approves, and stars become rewards. For iPhone, iPad and Android. Free on one device.",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "Chores and rewards for families",
+   "operatingSystem": "iOS, iPadOS, Android",
+   "inLanguage": "en-GB",
+   "image": "https://familate.com/assets/share.png",
+   "screenshot": [
+    "https://familate.com/assets/screens/child-today.webp",
+    "https://familate.com/assets/screens/grown-up-today.webp",
+    "https://familate.com/assets/screens/family-board.webp"
+   ],
+   "installUrl": [
+    "https://apps.apple.com/gb/app/familate/id6796391280",
+    "https://play.google.com/store/apps/details?id=com.familate.app"
+   ],
+   "sameAs": [
+    "https://apps.apple.com/gb/app/familate/id6796391280",
+    "https://play.google.com/store/apps/details?id=com.familate.app"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "areaServed": "GB"
+   },
+   "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "Families with children aged 6 to 12",
+    "suggestedMinAge": 6,
+    "suggestedMaxAge": 12
+   },
+   "featureList": [
+    "Chores with stars, for chosen children and days",
+    "A grown-up approves every chore",
+    "Rewards that children claim or save for",
+    "Shared countdown timers",
+    "Chore reminders",
+    "Family screen on a tablet",
+    "Works on one shared device or on everyone's own",
+    "No adverts, no tracking, no location"
+   ],
+   "publisher": {
+    "@id": "https://familate.com/#maker"
+   },
+   "author": {
+    "@id": "https://familate.com/#maker"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://familate.com/#questions",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Familate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart that stays in step on every phone and tablet in the house."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does Familate cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate is free on one device, with no time limit: the whole family takes turns on one phone or tablet. Connecting more devices, such as a second grown-up's phone, the children's phones or a kitchen tablet, is free for now. It will become a subscription of £19.99 a year or £2.99 a month for the whole family, with the first 30 days free and no card needed to start."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Familate work on iPhone and Android?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both. It is available in the United Kingdom."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do children need their own phone or an email address?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do children earn stars?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each chore is worth a number of stars that a grown-up sets. When a child taps Done, the chore waits for a grown-up, who taps Approve or Not yet. Stars are only added once a grown-up has approved."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can children spend their stars on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Whatever the family agrees. Grown-ups add the rewards and set what each one costs in stars, for example extra screen time, an ice cream trip or choosing the film on movie night. A child can claim a reward straight away or pick one to save for."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Familate safe for children?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate has no adverts, no tracking and no location. Children never give an email address, and for a child the app stores only a name, a colour, and their chores, stars and rewards. It is in the App Store's Kids category, follows Google Play's Families policy, and its maker is registered with the UK Information Commissioner's Office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who makes Familate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate is made by Schmittat Ltd, a company registered in England and Wales (company number 09452378). You can reach a real person at welcome@familate.com."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="wrap bar">
@@ -21,6 +181,7 @@
     <a href="#features">Features</a>
     <a href="#ipad">Tablets</a>
     <a href="#cost">Price</a>
+    <a href="#questions">Questions</a>
     <a class="keep" href="support.html">Support</a>
     <a class="get" href="#get">Get the app</a>
   </nav>
@@ -30,14 +191,15 @@
   <div class="wrap hero">
     <div>
       <h1><span>Chores done.</span><span>Stars earned.</span><span>Rewards claimed.</span></h1>
+      <p class="lede">The chores and rewards app for families with children aged 6 to 12. A star chart that lives on every phone and the kitchen tablet.</p>
       <div class="buttons">
         <a class="button" href="https://apps.apple.com/gb/app/familate/id6796391280"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>App Store</a>
         <a class="button" href="https://play.google.com/store/apps/details?id=com.familate.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>Google Play</a>
       </div>
     </div>
     <div class="duo">
-      <div class="phone"><img src="assets/screens/child-today.webp" width="660" height="1428" alt="A child's Today screen. Mia has 24 stars and is saving for a movie night pick, with 6 more stars to go. Two chores are still to do, one is waiting for a grown-up and two are done."></div>
-      <div class="phone"><img src="assets/screens/grown-up-today.webp" width="660" height="1428" alt="A grown-up's Today screen. Mia has finished Tidy your room and Leo has finished Empty the dishwasher. Each has a Not yet and an Approve button."></div>
+      <div class="phone"><img fetchpriority="high" src="assets/screens/child-today.webp" width="660" height="1428" alt="A child's Chores screen in the Familate app. Mia has 24 stars and is saving for a movie night pick, with 6 more stars to go. Two chores are still to do, one is waiting for a grown-up and two are done."></div>
+      <div class="phone"><img src="assets/screens/grown-up-today.webp" width="660" height="1428" alt="A grown-up's Dash screen in the Familate app. Mia has finished Tidy your room and Leo has finished Empty the dishwasher. Each has a Not yet and an Approve button."></div>
     </div>
   </div>
 
@@ -61,13 +223,13 @@
     <div class="wrap">
       <h2>Built for busy families</h2>
       <div class="card trio">
-        <div class="phone"><img loading="lazy" src="assets/screens/child-today.webp" width="660" height="1428" alt="A child's Today screen. Mia has 24 stars and is saving for a movie night pick. Two chores are still to do, one is waiting for a grown-up and two are done."></div>
+        <div class="phone"><img loading="lazy" src="assets/screens/child-today.webp" width="660" height="1428" alt="A child's Chores screen. Mia has 24 stars and is saving for a movie night pick. Two chores are still to do, one is waiting for a grown-up and two are done."></div>
         <div class="phone"><img loading="lazy" src="assets/screens/child-rewards.webp" width="660" height="1428" alt="A child's Rewards screen. Mia has 24 stars, can spend them on extra screen time or an ice cream trip, and is saving for a movie night pick that costs 30."></div>
         <div class="phone"><img loading="lazy" src="assets/screens/whos-here.webp" width="660" height="1428" alt="The Who's here screen on a shared phone, with Mia, Leo and Ava to choose from and the grown-ups' side locked."></div>
       </div>
       <div class="pair" style="margin-top: 22px;">
         <div class="card feature flip" style="grid-template-columns: 150px minmax(0, 1fr); gap: 24px; padding: 28px;">
-          <div class="phone" style="border-radius: 24px; padding: 6px;"><img loading="lazy" style="border-radius: 18px;" src="assets/screens/child-timer.webp" width="660" height="1428" alt="A child's Today screen with a timer for Tidy your room counting down from 15 minutes above the chores still to do."></div>
+          <div class="phone" style="border-radius: 24px; padding: 6px;"><img loading="lazy" style="border-radius: 18px;" src="assets/screens/child-timer.webp" width="660" height="1428" alt="A child's Chores screen with a timer for Tidy your room counting down from 15 minutes above the chores still to do."></div>
           <div>
             <h3>Shared countdowns</h3>
             <p>Bedrooms tidy before dinner? A grown-up starts a countdown. It ticks down on the phones of everyone it is for, on the lock screen too.</p>
@@ -151,6 +313,23 @@
           <p class="note">This will become a subscription of &pound;19.99 a year or &pound;2.99 a month for the whole family. When it does, your first 30 days are free and no card is needed to start.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <h2>Questions parents ask</h2>
+      <div class="faq">
+        <details><summary>What is Familate?</summary><p>Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart that stays in step on every phone and tablet in the house.</p></details>
+        <details><summary>How much does Familate cost?</summary><p>Familate is free on one device, with no time limit: the whole family takes turns on one phone or tablet. Connecting more devices, such as a second grown-up's phone, the children's phones or a kitchen tablet, is free for now. It will become a subscription of &pound;19.99 a year or &pound;2.99 a month for the whole family, with the first 30 days free and no card needed to start.</p></details>
+        <details><summary>Does Familate work on iPhone and Android?</summary><p>Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both. It is available in the United Kingdom.</p></details>
+        <details><summary>Do children need their own phone or an email address?</summary><p>No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.</p></details>
+        <details><summary>How do children earn stars?</summary><p>Each chore is worth a number of stars that a grown-up sets. When a child taps Done, the chore waits for a grown-up, who taps Approve or Not yet. Stars are only added once a grown-up has approved.</p></details>
+        <details><summary>What can children spend their stars on?</summary><p>Whatever the family agrees. Grown-ups add the rewards and set what each one costs in stars, for example extra screen time, an ice cream trip or choosing the film on movie night. A child can claim a reward straight away or pick one to save for.</p></details>
+        <details><summary>Is Familate safe for children?</summary><p>Familate has no adverts, no tracking and no location. Children never give an email address, and for a child the app stores only a name, a colour, and their chores, stars and rewards. It is in the App Store's Kids category, follows Google Play's Families policy, and its maker is registered with the UK Information Commissioner's Office.</p></details>
+        <details><summary>Who makes Familate?</summary><p>Familate is made by Schmittat Ltd, a company registered in England and Wales (company number 09452378). You can reach a real person at welcome@familate.com.</p></details>
+      </div>
+      <p class="intro">More answers are on the <a href="support.html" style="color: inherit;">support page</a>.</p>
     </div>
   </section>
 
