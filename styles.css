@@ -57,7 +57,8 @@ main { padding-top: 12px; }
 .hero h1 { font-size: clamp(40px, 6vw, 68px); color: var(--white); }
 .hero h1 span { display: block; }
 .lede { margin-top: 22px; font-size: 21px; line-height: 1.5; color: var(--lavender); max-width: 34em; }
-.hero .button { margin-top: 30px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.closing .buttons { justify-content: center; margin-top: 28px; }
 .small { margin-top: 14px; font-size: 15px; color: var(--lavender); }
 .small a { color: var(--white); }
 .duo { position: relative; display: flex; justify-content: center; align-items: flex-start; padding: 0 0 28px; }
@@ -125,7 +126,7 @@ section > .wrap > h2 { font-size: clamp(30px, 4.2vw, 44px); color: var(--white);
 .closing { text-align: center; padding-bottom: 88px; }
 .closing h2 { margin: 0 auto; }
 .closing .intro { margin-left: auto; margin-right: auto; }
-.closing .button { margin-top: 28px; }
+
 
 footer { padding: 28px 0 44px; color: var(--lavender); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; border-top: 1px solid rgba(255, 255, 255, 0.25); padding-top: 24px; }
