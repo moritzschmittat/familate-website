@@ -240,6 +240,7 @@ html:not([lang^='en']) h2, html:not([lang^='en']) h3 { hyphens: manual; overflow
   .bar nav a.keep { display: none; }
   .lang summary { padding: 7px 10px; font-size: 14px; }
   main.page { width: auto; }
+  html[lang='de'] main.page h1 { font-size: 30px; }
   .feature h3 { font-size: 23px; }
   html[lang='pl'] .hero h1 { font-size: 37px; }
 }
