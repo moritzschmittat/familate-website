@@ -6,6 +6,11 @@
 <title>Familate support: help with chores, stars, rewards and devices</title>
 <meta name="description" content="Answers about the Familate chores and rewards app: signing in, chores and stars, rewards, timers, family screens, price, and deleting your account or family.">
 <link rel="canonical" href="https://familate.com/support.html">
+<link rel="alternate" hreflang="en" href="https://familate.com/support.html">
+<link rel="alternate" hreflang="de" href="https://familate.com/de/support.html">
+<link rel="alternate" hreflang="pl" href="https://familate.com/pl/support.html">
+<link rel="alternate" hreflang="nl" href="https://familate.com/nl/support.html">
+<link rel="alternate" hreflang="x-default" href="https://familate.com/support.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Familate">
 <meta property="og:locale" content="en_GB">
@@ -19,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261208c">
+<link rel="stylesheet" href="styles.css?v=20261227">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -46,7 +51,7 @@
    "name": "How do I change who is using the phone?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Tap the round picture with your initial at the top right of the screen. That takes you to \"Who's here?\"."
+    "text": "Tap the round button with two people at the top right of the screen. That takes you to \"Who's here?\"."
    }
   },
   {
@@ -54,7 +59,7 @@
    "name": "How do I add another grown-up?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On the Dash screen, add a grown-up and enter their email address. They can then sign in on their own phone with that address. Grown-ups without an email address, and helpers aged 16 or 17, join with a code instead."
+    "text": "Tap the spanner at the top left to open \"Family and settings\", then the plus next to \"Grown-ups\", and enter their email address. They can then sign in on their own phone with that address. Grown-ups without an email address, and helpers aged 16 or 17, join with a code instead."
    }
   },
   {
@@ -62,12 +67,12 @@
    "name": "Which email address did I sign in with?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On the Dash page, tap your own name under \"Grown-ups\"."
+    "text": "Open \"Family and settings\" with the spanner at the top left and tap your own name under \"Grown-ups\"."
    }
   },
   {
    "@type": "Question",
-   "name": "My child tapped Done. Why are there no stars yet?",
+   "name": "My child ticked a chore. Why are there no stars yet?",
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Every chore needs a grown-up's yes. The chore sits under \"Waiting for you\" on the grown-ups' Dash page until someone taps Approve. Then the stars are added."
@@ -78,7 +83,7 @@
    "name": "What does \"Not yet\" do?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It sends the chore back to the child's list without stars, so they can finish it and tap Done again."
+    "text": "It sends the chore back to the child's list without stars, so they can finish it and tick it again."
    }
   },
   {
@@ -134,7 +139,15 @@
    "name": "How do I connect a child's own phone?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On a grown-up's phone, tap the child's name on the Dash screen, then \"Own phone\". A code appears. On the child's phone, open Familate, tap \"Joining a family with a code?\" and scan or type it. Each code works once and lasts 15 minutes."
+    "text": "On a grown-up's phone, tap the child's name on the Dash screen, then \"Phone or tablet\". A code appears. On the child's phone, open Familate, tap \"Joining a family with a code?\" and scan or type it. Each code works once and lasts 24 hours."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I change the language?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Familate speaks English, German, Polish and Dutch and follows the language of the phone. To choose another one for Familate only, open the phone's settings, find Familate among the apps and tap \"Language\". Each phone in the family can have its own."
    }
   }
  ]
@@ -142,12 +155,30 @@
 </script>
 </head>
 <body>
+<div class="hint" hidden><a></a><button type="button" aria-label="Close">&times;</button></div>
+<script>
+// A visitor whose browser is set to German, Polish or Dutch is told about the page in that language.
+(function () {
+  var pages = {"de": ["Diese Seite gibt es auch auf Deutsch.", "/de/support.html"], "pl": ["Ta strona jest też dostępna po polsku.", "/pl/support.html"], "nl": ["Deze pagina is er ook in het Nederlands.", "/nl/support.html"]};
+  var code = (navigator.language || '').slice(0, 2).toLowerCase();
+  var closed = false;
+  try { closed = localStorage.getItem('familate.hint') === 'closed'; } catch (e) {}
+  if (!pages[code] || closed) return;
+  var bar = document.querySelector('.hint'), link = bar.querySelector('a');
+  link.textContent = pages[code][0]; link.href = pages[code][1]; link.lang = code; bar.hidden = false;
+  bar.querySelector('button').onclick = function () {
+    bar.hidden = true;
+    try { localStorage.setItem('familate.hint', 'closed'); } catch (e) {}
+  };
+})();
+</script><!-- /hint -->
 <header class="wrap bar">
   <a class="brand" href="/"><img src="assets/icon-256.png" alt="" width="44" height="44">Familate</a>
   <nav aria-label="Main">
     <a href="/#how">How it works</a>
     <a href="support.html">Support</a>
   </nav>
+  <details class="lang"><summary aria-label="Language">EN</summary><div><a href="/support.html" lang="en" hreflang="en" aria-current="page">English</a><a href="/de/support.html" lang="de" hreflang="de">Deutsch</a><a href="/pl/support.html" lang="pl" hreflang="pl">Polski</a><a href="/nl/support.html" lang="nl" hreflang="nl">Nederlands</a></div></details>
 </header>
 <main class="wrap page">
 <h1>Support</h1>
@@ -168,17 +199,17 @@
 <h3>Do my children need an email address or a phone?</h3>
 <p>No. A grown-up adds each child with a name and a colour. The whole family can share one phone: each child taps their own name on the "Who's here?" screen, and getting back to the grown-ups' side takes a PIN that the grown-up chooses.</p>
 <h3>How do I change who is using the phone?</h3>
-<p>Tap the round picture with your initial at the top right of the screen. That takes you to "Who's here?".</p>
+<p>Tap the round button with two people at the top right of the screen. That takes you to "Who's here?".</p>
 <h3>How do I add another grown-up?</h3>
-<p>On the Dash screen, add a grown-up and enter their email address. They can then sign in on their own phone with that address. Grown-ups without an email address, and helpers aged 16 or 17, join with a code instead.</p>
+<p>Tap the spanner at the top left to open "Family and settings", then the plus next to "Grown-ups", and enter their email address. They can then sign in on their own phone with that address. Grown-ups without an email address, and helpers aged 16 or 17, join with a code instead.</p>
 <h3>Which email address did I sign in with?</h3>
-<p>On the Dash page, tap your own name under "Grown-ups".</p>
+<p>Open "Family and settings" with the spanner at the top left and tap your own name under "Grown-ups".</p>
 
 <h2 id="chores">Chores and stars</h2>
-<h3>My child tapped Done. Why are there no stars yet?</h3>
+<h3>My child ticked a chore. Why are there no stars yet?</h3>
 <p>Every chore needs a grown-up's yes. The chore sits under "Waiting for you" on the grown-ups' Dash page until someone taps Approve. Then the stars are added.</p>
 <h3>What does "Not yet" do?</h3>
-<p>It sends the chore back to the child's list without stars, so they can finish it and tap Done again.</p>
+<p>It sends the chore back to the child's list without stars, so they can finish it and tick it again.</p>
 <h3>A chore was ticked by mistake. Can it be undone?</h3>
 <p>On the family screen, tapping a ticked chore again undoes it, as long as no grown-up has approved it yet. On a phone, a grown-up can tap "Not yet" to send it back.</p>
 <h3>Can a chore be for certain days only?</h3>
@@ -198,11 +229,13 @@
 
 <h2 id="devices">Phones and tablets</h2>
 <h3>How do I connect a child's own phone?</h3>
-<p>On a grown-up's phone, tap the child's name on the Dash screen, then "Own phone". A code appears. On the child's phone, open Familate, tap "Joining a family with a code?" and scan or type it. Each code works once and lasts 15 minutes.</p>
+<p>On a grown-up's phone, tap the child's name on the Dash screen, then "Phone or tablet". A code appears. On the child's phone, open Familate, tap "Joining a family with a code?" and scan or type it. Each code works once and lasts 24 hours.</p>
+<h3>How do I change the language?</h3>
+<p>Familate speaks English, German, Polish and Dutch and follows the language of the phone. To choose another one for Familate only, open the phone's settings, find Familate among the apps and tap "Language". Each phone in the family can have its own.</p>
 <h3 id="screen">How do I set up a family screen on a tablet?</h3>
 <p>A family screen is a tablet that shows everyone's chores side by side. Children tick chores on it and nobody signs in.</p>
 <ul>
-<li>On a grown-up's phone, open the Dash page and find "Family screens", then tap "Add a screen". The first time, you choose a PIN for the grown-ups' side of the screen.</li>
+<li>On a grown-up's phone, open "Family and settings" and tap the plus next to "Family screens". The first time, you choose a PIN for the grown-ups' side of the screen.</li>
 <li>On the tablet, open Familate and tap "Use this tablet as a family screen". Scan or type the code from the phone.</li>
 <li>To stop using a tablet as a family screen, tap "Remove" next to it under "Family screens" on the phone.</li>
 </ul>
@@ -215,8 +248,8 @@
 <p>You can delete everything yourself, in the app, at any time.</p>
 <ul>
 <li>To remove one child with their stars and history: tap the child on the Dash screen, then "Remove from the family".</li>
-<li>To delete only your own account: open "Settings" at the bottom of the Dash page, then "Delete my account". The family stays for the other grown-ups. If you are the only grown-up with full access, delete the family instead.</li>
-<li>To delete the whole family and every account in it: open "Settings", then "Delete this family".</li>
+<li>To delete only your own account: open "Family and settings", then "Delete my account". The family stays for the other grown-ups. If you are the only grown-up with full access, delete the family instead.</li>
+<li>To delete the whole family and every account in it: open "Family and settings", then "Delete this family".</li>
 </ul>
 <p>Deletion is immediate and cannot be undone. If you cannot get into the app, email <a href="mailto:welcome@familate.com">welcome@familate.com</a> from the address you signed up with and we will delete it for you.</p>
 <p>A family that nobody opens for 12 months is deleted automatically. We email its grown-ups about a month before.</p>

@@ -6,6 +6,11 @@
 <title>Familate privacy policy</title>
 <meta name="description" content="What the Familate chores and rewards app stores about grown-ups and children, why, who handles it and how long it is kept.">
 <link rel="canonical" href="https://familate.com/privacy.html">
+<link rel="alternate" hreflang="en" href="https://familate.com/privacy.html">
+<link rel="alternate" hreflang="de" href="https://familate.com/de/privacy.html">
+<link rel="alternate" hreflang="pl" href="https://familate.com/pl/privacy.html">
+<link rel="alternate" hreflang="nl" href="https://familate.com/nl/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://familate.com/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Familate">
 <meta property="og:locale" content="en_GB">
@@ -19,19 +24,37 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261208c">
+<link rel="stylesheet" href="styles.css?v=20261227">
 </head>
 <body>
+<div class="hint" hidden><a></a><button type="button" aria-label="Close">&times;</button></div>
+<script>
+// A visitor whose browser is set to German, Polish or Dutch is told about the page in that language.
+(function () {
+  var pages = {"de": ["Diese Seite gibt es auch auf Deutsch.", "/de/privacy.html"], "pl": ["Ta strona jest też dostępna po polsku.", "/pl/privacy.html"], "nl": ["Deze pagina is er ook in het Nederlands.", "/nl/privacy.html"]};
+  var code = (navigator.language || '').slice(0, 2).toLowerCase();
+  var closed = false;
+  try { closed = localStorage.getItem('familate.hint') === 'closed'; } catch (e) {}
+  if (!pages[code] || closed) return;
+  var bar = document.querySelector('.hint'), link = bar.querySelector('a');
+  link.textContent = pages[code][0]; link.href = pages[code][1]; link.lang = code; bar.hidden = false;
+  bar.querySelector('button').onclick = function () {
+    bar.hidden = true;
+    try { localStorage.setItem('familate.hint', 'closed'); } catch (e) {}
+  };
+})();
+</script><!-- /hint -->
 <header class="wrap bar">
   <a class="brand" href="/"><img src="assets/icon-256.png" alt="" width="44" height="44">Familate</a>
   <nav aria-label="Main">
     <a href="/#how">How it works</a>
     <a href="support.html">Support</a>
   </nav>
+  <details class="lang"><summary aria-label="Language">EN</summary><div><a href="/privacy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="/de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="/pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="/nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a></div></details>
 </header>
 <main class="wrap page">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated 13 December 2026</p>
+<p class="updated">Last updated 27 December 2026</p>
 
 <h2>Who we are</h2>
 <p>Familate is a chores and rewards app for families, made by Schmittat Ltd. We are the company responsible for the information described here (the "data controller").</p>
@@ -41,8 +64,9 @@
 
 <h2>What Familate stores</h2>
 <p>Familate stores what a family types into it, plus a little technical information needed to make sign-in and notifications work.</p>
-<div class="scroll"><table><thead><tr><th scope="col">Information</th><th scope="col">About whom</th><th scope="col">Where it comes from</th></tr></thead><tbody><tr><td>Email address</td><td>Grown-ups aged 18 or over who sign in by email</td><td>Typed in by that grown-up, or by the grown-up who adds them</td></tr><tr><td>Name shown in the app (any name or nickname)</td><td>Grown-ups and children</td><td>Typed in by a grown-up</td></tr><tr><td>Confirmation of being 18 or over and a parent or guardian, with its date</td><td>The grown-up who creates the family</td><td>Ticked by that grown-up</td></tr><tr><td>Age band, "16 to 17" or "18 or over"</td><td>Other grown-ups</td><td>Chosen by the grown-up who adds them</td></tr><tr><td>Avatar colour</td><td>Children</td><td>Chosen by a grown-up</td></tr><tr><td>Family name and time zone</td><td>The family</td><td>Typed in, and read from the phone's settings</td></tr><tr><td>Chores, rewards, stars earned and spent, the reward a child is saving for</td><td>Children</td><td>Entered by grown-ups; children mark chores as done and pick rewards</td></tr><tr><td>A sign-in record and, for a phone joined with a code, an anonymous identifier</td><td>Anyone using the app on a phone</td><td>Created by the app</td></tr><tr><td>Notification address of the phone (a "push token") and whether it is an iPhone, Android phone or web browser</td><td>Phones with notifications switched on</td><td>Provided by the phone</td></tr><tr><td>Timers: what a timer is for, how long it runs, who started it and who it is for</td><td>Grown-ups and children</td><td>Set by a grown-up</td></tr><tr><td>For a family screen (a tablet shared by the family): the name given to it, an anonymous identifier, who added it and when it was last used</td><td>The family</td><td>Typed in by a grown-up, and created by the app</td></tr><tr><td>The PIN for family screens, kept only in a scrambled form that cannot be read back</td><td>The family</td><td>Chosen by a grown-up</td></tr><tr><td>On an iPhone, the addresses that let a timer be shown on the lock screen</td><td>iPhones with notifications switched on</td><td>Provided by the phone</td></tr><tr><td>The date the app was last opened</td><td>Each person and each family</td><td>Recorded by the app</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th scope="col">Information</th><th scope="col">About whom</th><th scope="col">Where it comes from</th></tr></thead><tbody><tr><td>Email address</td><td>Grown-ups aged 18 or over who sign in by email</td><td>Typed in by that grown-up, or by the grown-up who adds them</td></tr><tr><td>Name shown in the app (any name or nickname)</td><td>Grown-ups and children</td><td>Typed in by a grown-up</td></tr><tr><td>Confirmation of being 18 or over and a parent or guardian, with its date</td><td>The grown-up who creates the family</td><td>Ticked by that grown-up</td></tr><tr><td>Age band, "16 to 17" or "18 or over"</td><td>Other grown-ups</td><td>Chosen by the grown-up who adds them</td></tr><tr><td>Avatar colour</td><td>Children</td><td>Chosen by a grown-up</td></tr><tr><td>Family name and time zone</td><td>The family</td><td>Typed in, and read from the phone's settings</td></tr><tr><td>Chores, rewards, stars earned and spent, the reward a child is saving for</td><td>Children</td><td>Entered by grown-ups; children mark chores as done and pick rewards</td></tr><tr><td>A short note a grown-up can add when approving a chore, and that grown-up's last five notes, offered again next time</td><td>Grown-ups and children</td><td>Typed in by a grown-up</td></tr><tr><td>A sign-in record and, for a phone joined with a code, an anonymous identifier</td><td>Anyone using the app on a phone</td><td>Created by the app</td></tr><tr><td>Notification address of the phone (a "push token") whether it is an iPhone, Android phone or web browser, and the language it is set to</td><td>Phones with notifications switched on</td><td>Provided by the phone</td></tr><tr><td>Timers: what a timer is for, how long it runs, who started it and who it is for</td><td>Grown-ups and children</td><td>Set by a grown-up</td></tr><tr><td>For a family screen (a tablet shared by the family): the name given to it, an anonymous identifier, who added it and when it was last used</td><td>The family</td><td>Typed in by a grown-up, and created by the app</td></tr><tr><td>The PIN for family screens, kept only in a scrambled form that cannot be read back</td><td>The family</td><td>Chosen by a grown-up</td></tr><tr><td>On an iPhone, the addresses that let a timer be shown on the lock screen</td><td>iPhones with notifications switched on</td><td>Provided by the phone</td></tr><tr><td>The date the app was last opened</td><td>Each person and each family</td><td>Recorded by the app</td></tr></tbody></table></div>
 <p>What Familate does not collect: dates of birth, surnames (unless you type them as a name), photos, location, contacts, advertising identifiers, or anything about how you use other apps. There are no adverts and no third-party analytics or tracking tools in the app.</p>
+<p>If you write to us by email or WhatsApp, we see your address or number and what you wrote, and use them only to answer you and to improve the app.</p>
 <p>The camera is used only to scan a joining code, and nothing from it is saved. The grown-up PIN on a phone is kept on that phone only and is never sent to us. The PIN for family screens is separate: it is checked by our server, which keeps only a scrambled form of it. If a grown-up turns on Face ID or fingerprint unlock, that check is done by the phone itself; Familate only learns whether it passed.</p>
 <p>Familate can also be used in a web browser at familate.com/app, by joining a family with a code. In this policy a browser joined that way counts as a phone, or as a family screen if that is what the code was for. To stay signed in, the browser keeps a sign-in record in its own storage on that computer. Familate sets no advertising or tracking cookies. A browser gets no notifications and does not use the camera.</p>
 
@@ -66,13 +90,13 @@
 
 <h2>Who else handles the information</h2>
 <p>We do not sell information or share it for marketing. A small number of companies process it on our behalf so the app can work.</p>
-<div class="scroll"><table><thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th><th scope="col">What it handles</th><th scope="col">Where</th></tr></thead><tbody><tr><td>Supabase</td><td>Hosts the database and sign-in system</td><td>Everything listed above</td><td>Germany (Frankfurt)</td></tr><tr><td>Expo</td><td>Passes notifications on to Apple and Google</td><td>The phone's notification address and the notification text, which includes a child's name and the name of the chore or reward</td><td>United States</td></tr><tr><td>Apple and Google</td><td>Deliver notifications to phones, show timers on the iPhone lock screen, and distribute the app</td><td>The same notification content. For a lock-screen timer, Apple receives what the timer is for and when it ends, directly from us</td><td>United States and worldwide</td></tr><tr><td>SiteGround</td><td>Sends our emails</td><td>Email address and the content of the sign-in or service email</td><td>United Kingdom or European Union</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th><th scope="col">What it handles</th><th scope="col">Where</th></tr></thead><tbody><tr><td>Supabase</td><td>Hosts the database and sign-in system</td><td>Everything listed above</td><td>Germany (Frankfurt)</td></tr><tr><td>Expo</td><td>Passes notifications on to Apple and Google</td><td>The phone's notification address and the notification text, which includes a child's name, the name of the chore or reward and any note a grown-up added</td><td>United States</td></tr><tr><td>Apple and Google</td><td>Deliver notifications to phones, show timers on the iPhone lock screen, and distribute the app</td><td>The same notification content. For a lock-screen timer, Apple receives what the timer is for and when it ends, directly from us</td><td>United States and worldwide</td></tr><tr><td>SiteGround</td><td>Sends our emails</td><td>Email address and the content of the sign-in or service email</td><td>United Kingdom or European Union</td></tr></tbody></table></div>
 <p>Where information is handled outside the UK and European Economic Area, it is covered by an adequacy decision or by standard contractual clauses.</p>
 <p>We may also disclose information if the law requires it, or if the business is transferred to a new owner, who would be bound by this policy.</p>
 
 <h2>How long we keep it</h2>
 <p>We keep information only while a family uses the app, and most detail for seven days.</p>
-<div class="scroll"><table><thead><tr><th scope="col">Information</th><th scope="col">Kept for</th></tr></thead><tbody><tr><td>The day-by-day record of chores done and stars earned or spent</td><td>7 days. Older entries are rolled into a single "carried forward" total of stars. A chore marked done that no grown-up has answered is kept for 30 days</td></tr><tr><td>Claimed rewards, once handed over</td><td>7 days</td></tr><tr><td>One-time codes for connecting a phone or a family screen</td><td>Usable for 15 minutes, record removed within a week</td></tr><tr><td>Timers</td><td>Removed one day after they end</td></tr><tr><td>A family screen and its PIN</td><td>The screen until a grown-up removes it, the PIN until the family is deleted</td></tr><tr><td>An invitation for another grown-up that has not been used</td><td>Usable for 14 days, record removed a week later</td></tr><tr><td>A family and everything in it</td><td>Until a grown-up deletes it, or 12 months after anyone in the family last opened the app</td></tr><tr><td>Sign-ins that never joined a family</td><td>7 days for phones joined by code, 12 months for email sign-ins</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th scope="col">Information</th><th scope="col">Kept for</th></tr></thead><tbody><tr><td>The day-by-day record of chores done, with any note, and stars earned or spent</td><td>7 days. Older entries are rolled into a single "carried forward" total of stars. A chore marked done that no grown-up has answered is kept for 30 days</td></tr><tr><td>A grown-up's last five notes</td><td>Until that grown-up removes them or leaves the family</td></tr><tr><td>Claimed rewards, once handed over</td><td>7 days</td></tr><tr><td>One-time codes for connecting a phone or a family screen</td><td>Usable for 24 hours, record removed within about a week</td></tr><tr><td>Timers</td><td>Removed one day after they end</td></tr><tr><td>A family screen and its PIN</td><td>The screen until a grown-up removes it, the PIN until the family is deleted</td></tr><tr><td>An invitation for another grown-up that has not been used</td><td>Usable for 14 days, record removed a week later</td></tr><tr><td>A family and everything in it</td><td>Until a grown-up deletes it, or 12 months after anyone in the family last opened the app</td></tr><tr><td>Sign-ins that never joined a family</td><td>7 days for phones joined by code, 12 months for email sign-ins</td></tr></tbody></table></div>
 <p>About a month before an unused family is deleted, we email its grown-ups so they can keep it by opening the app. If that email could not be sent, deletion waits until 13 months.</p>
 <p>Deleted information is removed from our live systems straight away and drops out of our provider's routine backups shortly afterwards. Usage totals that identify no one are kept.</p>
 
@@ -81,9 +105,9 @@
 <ul>
 <li>Change a name or colour: tap the person on the Dash screen.</li>
 <li>Remove a child, including their stars and history: tap the child, then "Remove from the family".</li>
-<li>Disconnect a child's phone: tap the child, then "Own phone".</li>
-<li>Remove a family screen: under "Family screens" on the Dash screen, tap "Remove".</li>
-<li>Delete your own account, or the whole family with everything in it: open "Family settings". <a href="support.html#delete">Step by step</a>.</li>
+<li>Disconnect a child's phone: tap the child, then "Phone or tablet".</li>
+<li>Remove a family screen: under "Family screens" in "Family and settings", tap "Remove".</li>
+<li>Delete your own account, or the whole family with everything in it: open "Family and settings". <a href="support.html#delete">Step by step</a>.</li>
 <li>Stop notifications: switch them off for Familate in the phone's settings.</li>
 </ul>
 <p>Under data protection law you also have the right to ask for a copy of the information we hold, to have it corrected or deleted, to object to or restrict how we use it, and to receive it in a portable format. Parents and guardians can use these rights on behalf of their children. Email <a href="mailto:welcome@familate.com">welcome@familate.com</a> and we will reply within one month.</p>
