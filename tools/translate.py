@@ -16,7 +16,7 @@ NAMES = {'en': 'English', 'de': 'Deutsch', 'pl': 'Polski', 'nl': 'Nederlands'}
 LOCALE = {'de': 'de_DE', 'pl': 'pl_PL', 'nl': 'nl_NL'}
 MENU = {'en': 'Language', 'de': 'Sprache', 'pl': 'Język', 'nl': 'Taal'}
 # Set to True once Google Play offers the app in Germany, Poland and the Netherlands.
-PLAY_LIVE = False
+PLAY_LIVE = True
 SAME = {'App Store', 'Google Play', 'Familate', 'Supabase', 'Expo', 'SiteGround', 'Timers', 'Tablets', 'welcome@familate.com', 'Schmittat Ltd', 'familate.com/app', 'ico.org.uk'}
 words = json.load(open(f'{ROOT}/tools/words.json', encoding='utf8'))
 

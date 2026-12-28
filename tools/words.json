@@ -264,11 +264,6 @@
   "pl": "Czy Familate działa na iPhonie i Androidzie?",
   "nl": "Werkt Familate op iPhone en Android?"
  },
- "Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It speaks English, German, Polish and Dutch, following the language of the phone. The App Store has it in the United Kingdom, Germany, Poland and the Netherlands. Google Play has it in the United Kingdom, and the other three countries follow shortly.": {
-  "de": "Ja. Familate gibt es im App Store für iPhone und iPad und bei Google Play für Android-Handys und -Tablets. Eine Familie kann beides mischen, alles bleibt auf demselben Stand. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Handys. Im App Store ist sie in Deutschland, Polen, den Niederlanden und Großbritannien erhältlich. Bei Google Play gibt es sie in Großbritannien, die anderen drei Länder folgen in Kürze.",
-  "pl": "Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. W App Store jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii. W Google Play jest dostępna w Wielkiej Brytanii, a pozostałe trzy kraje dołączą wkrótce.",
-  "nl": "Ja. Familate staat in de App Store voor iPhone en iPad en in Google Play voor Android-telefoons en -tablets. Binnen één gezin kun je beide gebruiken en alles blijft gelijk. De app is er in het Nederlands, Engels, Duits en Pools en volgt de taal van de telefoon. In de App Store is hij verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk. In Google Play is hij verkrijgbaar in het Verenigd Koninkrijk; de andere drie landen volgen binnenkort."
- },
  "Can an old laptop or tablet run Familate?": {
   "de": "Läuft Familate auf einem alten Laptop oder Tablet?",
   "pl": "Czy Familate zadziała na starym laptopie lub tablecie?",
@@ -1573,5 +1568,10 @@
   "de": "Familate ist eine App für Aufgaben und Belohnungen, für Familien mit Kindern von 6 bis 12 Jahren. Kinder haken Aufgaben ab, Erwachsene bestätigen, Sterne werden zu Belohnungen. Für iPhone, iPad und Android. Auf einem Gerät kostenlos.",
   "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada i Androida. Za darmo na jednym urządzeniu.",
   "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken klusjes af, een volwassene keurt goed en sterren worden beloningen. Voor iPhone, iPad en Android. Gratis op één apparaat."
+ },
+ "Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It speaks English, German, Polish and Dutch, following the language of the phone. It is available in the United Kingdom, Germany, Poland and the Netherlands.": {
+  "de": "Ja. Familate gibt es im App Store für iPhone und iPad und bei Google Play für Android-Handys und -Tablets. Eine Familie kann beides mischen, alles bleibt auf demselben Stand. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Handys. Erhältlich ist sie in Deutschland, Polen, den Niederlanden und Großbritannien.",
+  "pl": "Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. Jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii.",
+  "nl": "Ja. Familate staat in de App Store voor iPhone en iPad en in Google Play voor Android-telefoons en -tablets. Binnen één gezin kun je beide gebruiken en alles blijft gelijk. De app is er in het Nederlands, Engels, Duits en Pools en volgt de taal van de telefoon. Hij is verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk."
  }
 }
