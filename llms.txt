@@ -1,15 +1,15 @@
 # Familate
 
-> Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It is available in the United Kingdom for iPhone, iPad and Android.
+> Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It is available for iPhone, iPad and Android, in English, German, Polish and Dutch.
 
 ## Key facts
 
 - **What is Familate?** Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart, reward chart and chore chart in one, kept in sync across every phone and tablet in the house, so everyone sees the same chores and stars straight away.
 - **How much does Familate cost?** Familate is free on one device, with no time limit: the whole family takes turns on one phone or tablet. Connecting more devices, such as a second grown-up's phone, the children's phones or a kitchen tablet, is free for now. It will become a subscription of £19.99 a year or £2.99 a month for the whole family, with the first 30 days free and no card needed to start.
-- **Does Familate work on iPhone and Android?** Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It is available in the United Kingdom.
+- **Does Familate work on iPhone and Android?** Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It speaks English, German, Polish and Dutch, following the language of the phone. The App Store has it in the United Kingdom, Germany, Poland and the Netherlands. Google Play has it in the United Kingdom, and the other three countries follow shortly.
 - **Can an old laptop or tablet run Familate?** Yes. Any laptop, tablet or old phone that still runs an up-to-date web browser can join, with nothing to install. Open familate.com/app, type a code from a grown-up's phone, and it becomes a family screen for the kitchen, a child's own device or another grown-up's. It works alongside that person's phone, so nobody has to give anything up. A family is set up in the app on a phone or tablet first.
 - **Do children need their own phone or an email address?** No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.
-- **How do children earn stars?** Each chore is worth a number of stars that a grown-up sets. When a child taps Done, the chore waits for a grown-up, who taps Approve or Not yet. Stars are only added once a grown-up has approved.
+- **How do children earn stars?** Each chore is worth a number of stars that a grown-up sets. When a child ticks a chore, it waits for a grown-up, who taps Approve or Not yet. Stars are only added once a grown-up has approved.
 - **What can children spend their stars on?** Whatever the family agrees. Grown-ups add the rewards and set what each one costs in stars, for example extra screen time, an ice cream trip or choosing the film on movie night. A child can claim a reward straight away or pick one to save for.
 - **Is Familate safe for children?** Familate has no adverts, no tracking and no location. Children never give an email address, and for a child the app stores only a name, a colour, and their chores, stars and rewards. It follows Google Play's Families policy, and its maker is registered with the UK Information Commissioner's Office.
 - **Who makes Familate?** Familate is made by Schmittat Ltd, a company registered in England and Wales (company number 09452378). You can reach a real person at welcome@familate.com.
@@ -24,6 +24,12 @@
 - [Home](https://familate.com/): what Familate does, how it works, price
 - [Support](https://familate.com/support.html): step by step answers on chores, stars, rewards, timers, family screens and deleting an account
 - [Privacy policy](https://familate.com/privacy.html): what is stored, why and for how long
+
+## In other languages
+
+- [Deutsch](https://familate.com/de/): Belohnungsplan und Aufgabenplan für Familien
+- [Polski](https://familate.com/pl/): tablica motywacyjna i lista obowiązków dla rodzin
+- [Nederlands](https://familate.com/nl/): beloningskaart en klusjeslijst voor gezinnen
 
 ## Contact
 

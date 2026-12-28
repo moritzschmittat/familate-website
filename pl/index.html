@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familate: tablica motywacyjna i lista obowiązków dla dzieci</title>
+<meta name="description" content="Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada i Androida. Za darmo na jednym urządzeniu.">
+<link rel="canonical" href="https://familate.com/pl/">
+<link rel="alternate" hreflang="en" href="https://familate.com/">
+<link rel="alternate" hreflang="de" href="https://familate.com/de/">
+<link rel="alternate" hreflang="pl" href="https://familate.com/pl/">
+<link rel="alternate" hreflang="nl" href="https://familate.com/nl/">
+<link rel="alternate" hreflang="x-default" href="https://familate.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Familate">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Familate: zadanie zrobione, gwiazdki zdobyte, nagroda odebrana">
+<meta property="og:description" content="Rodzinna tablica motywacyjna z gwiazdkami, aktualna na każdym telefonie i tablecie w domu. Na iPhone'a, iPada i Androida.">
+<meta property="og:image" content="https://familate.com/assets/share-pl.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dwa telefony z Familate: zadania dziecka i dorosły, który je zatwierdza.">
+<meta property="og:url" content="https://familate.com/pl/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6796391280">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Outfit_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/DMSans_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=20261227">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://familate.com/#maker",
+   "name": "Schmittat Ltd",
+   "url": "https://familate.com/",
+   "email": "welcome@familate.com",
+   "logo": "https://familate.com/assets/icon-256.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://familate.com/#site",
+   "url": "https://familate.com/",
+   "name": "Familate",
+   "inLanguage": "pl",
+   "publisher": {
+    "@id": "https://familate.com/#maker"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://familate.com/#app",
+   "name": "Familate",
+   "url": "https://familate.com/",
+   "description": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada i Androida. Za darmo na jednym urządzeniu.",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "Zadania i nagrody dla rodzin",
+   "operatingSystem": "iOS, iPadOS, Android",
+   "inLanguage": ["en", "de", "pl", "nl"],
+   "image": "https://familate.com/assets/share-pl.png",
+   "screenshot": [
+    "https://familate.com/assets/screens/pl/child-today.webp",
+    "https://familate.com/assets/screens/pl/grown-up-today.webp",
+    "https://familate.com/assets/screens/pl/family-board.webp"
+   ],
+   "installUrl": [
+    "https://apps.apple.com/pl/app/familate/id6796391280",
+    "https://play.google.com/store/apps/details?id=com.familate.app"
+   ],
+   "sameAs": [
+    "https://apps.apple.com/pl/app/familate/id6796391280",
+    "https://play.google.com/store/apps/details?id=com.familate.app"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "areaServed": ["GB", "DE", "PL", "NL"]
+   },
+   "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "Rodziny z dziećmi od 6 do 12 lat",
+    "suggestedMinAge": 6,
+    "suggestedMaxAge": 12
+   },
+   "featureList": [
+    "Zadania z gwiazdkami, dla wybranych dzieci i w wybrane dni",
+    "Dorosły zatwierdza każde zadanie",
+    "Nagrody, które dzieci odbierają lub na które zbierają",
+    "Wspólne minutniki",
+    "Przypomnienia o zadaniach",
+    "Ekran rodzinny na tablecie",
+    "Działa w przeglądarce na starym laptopie lub tablecie, bez instalowania",
+    "Zsynchronizowane na każdym telefonie i tablecie w rodzinie: iPhone, iPad i Android",
+   "Na jednym wspólnym urządzeniu albo na własnych",
+    "Bez reklam, śledzenia i lokalizacji"
+   ],
+   "publisher": {
+    "@id": "https://familate.com/#maker"
+   },
+   "author": {
+    "@id": "https://familate.com/#maker"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://familate.com/#questions",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Czym jest Familate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza każde z nich, a zdobyte gwiazdki wymienia się na nagrody, które rodzina wybiera razem. To tablica motywacyjna, system nagród i lista obowiązków w jednym, zawsze aktualne na każdym telefonie i tablecie w domu, więc wszyscy od razu widzą te same zadania i gwiazdki."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ile kosztuje Familate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Na jednym urządzeniu Familate jest za darmo, bez limitu czasu: cała rodzina korzysta na zmianę z jednego telefonu lub tabletu. Połączenie kolejnych urządzeń, takich jak telefon drugiego dorosłego, telefony dzieci czy tablet w kuchni, jest na razie za darmo. W przyszłości będzie to abonament dla całej rodziny. W Wielkiej Brytanii wyniesie 19,99 £ za rok lub 2,99 £ za miesiąc, a ceny w złotych jeszcze nie ustaliliśmy. Pierwsze 30 dni będzie wtedy za darmo, bez podawania karty na start."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy Familate działa na iPhonie i Androidzie?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. W App Store jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii. W Google Play jest dostępna w Wielkiej Brytanii, a pozostałe trzy kraje dołączą wkrótce."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy Familate zadziała na starym laptopie lub tablecie?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Dołączyć może każdy laptop, tablet lub stary telefon z aktualną przeglądarką, bez instalowania. Otwórz familate.com/app, wpisz kod z telefonu dorosłego, a urządzenie stanie się ekranem rodzinnym w kuchni, urządzeniem dziecka albo kolejnego dorosłego. Telefon tej osoby działa dalej, więc nikt z niczego nie rezygnuje. Nową rodzinę zakłada się najpierw w aplikacji na telefonie lub tablecie."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy dzieci potrzebują własnego telefonu lub adresu e-mail?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nie. Dorosły dodaje każde dziecko, podając imię i kolor. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jak dzieci zdobywają gwiazdki?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dorosły ustala, ile gwiazdek jest warte każde zadanie. Gdy dziecko odhaczy zadanie, czeka ono na dorosłego, który stuka „Zatwierdź” albo „Jeszcze nie”. Gwiazdki pojawiają się dopiero po zatwierdzeniu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Na co dzieci mogą wydać gwiazdki?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Na to, co ustali rodzina. Dorośli dodają nagrody i określają, ile gwiazdek kosztuje każda z nich, na przykład dodatkowy czas przed ekranem, wyjście na lody albo wybór filmu na wieczór filmowy. Dziecko może odebrać nagrodę od razu albo wybrać taką, na którą będzie zbierać."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy Familate jest bezpieczne dla dzieci?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "W Familate nie ma reklam, śledzenia ani lokalizacji. Dzieci nigdy nie podają adresu e-mail, a o dziecku aplikacja zapisuje tylko imię, kolor, zadania, gwiazdki i nagrody. Przestrzega zasad Google Play dotyczących aplikacji dla rodzin, a jej twórca jest zarejestrowany w brytyjskim urzędzie ochrony danych (Information Commissioner's Office)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kto tworzy Familate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Familate tworzy Schmittat Ltd, firma zarejestrowana w Anglii i Walii (numer 09452378). Pod adresem welcome@familate.com odpowie ci prawdziwy człowiek."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/pl/"><img src="/assets/icon-256.png" alt="" width="44" height="44">Familate</a>
+  <nav aria-label="Menu główne">
+    <a href="#how">Jak to działa</a>
+    <a href="#features">Funkcje</a>
+    <a href="#ipad">Tablety</a>
+    <a href="#cost">Cena</a>
+    <a href="#questions">Pytania</a>
+    <a class="keep" href="support.html">Pomoc</a>
+    <a class="get" href="#get">Pobierz</a>
+  </nav>
+  <details class="lang"><summary aria-label="Język">PL</summary><div><a href="/" lang="en" hreflang="en">English</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/pl/" lang="pl" hreflang="pl" aria-current="page">Polski</a><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></div></details>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1><span>Zadanie zrobione.</span><span>Gwiazdki zdobyte.</span><span>Nagroda odebrana.</span></h1>
+      <p class="lede">Aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Jedna tablica z gwiazdkami, taka sama na każdym telefonie i tablecie w rodzinie.</p>
+      <div class="buttons">
+        <a class="button" href="https://apps.apple.com/pl/app/familate/id6796391280"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>App Store</a>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.familate.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>Google Play</a>
+      </div>
+      <p class="small">Aplikacja na Androida wkrótce pojawi się w Google Play w Polsce.</p>
+    </div>
+    <div class="duo">
+      <div class="phone"><img fetchpriority="high" src="/assets/screens/pl/child-today.webp?v=20261227" width="660" height="1428" alt="Ekran zadań dziecka w Familate. Mia ma 24 gwiazdki. Dwa zadania są jeszcze do zrobienia, jedno czeka na dorosłego, a dwa mają zielony znacznik."></div>
+      <div class="phone"><img src="/assets/screens/pl/grown-up-today.webp?v=20261227" width="660" height="1428" alt="Pulpit dorosłego w Familate. Mia posprzątała pokój, a Leo rozładował zmywarkę. Przy każdym zadaniu są przyciski „Jeszcze nie” i „Zatwierdź”."></div>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>Jak działa Familate</h2>
+      <p class="intro">Cyfrowa tablica motywacyjna z gwiazdkami, zawsze aktualna na każdym urządzeniu w rodzinie.</p>
+      <div class="how">
+        <div class="video"><iframe src="https://player.vimeo.com/video/1196802173?dnt=1" title="Film o Familate" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <ol class="steps">
+          <li class="card"><h3>Szybki start</h3><img loading="lazy" src="/assets/screens/pl/step-1.webp?v=20261227" width="660" height="540" alt="Dodawanie zadania: trzy gwiazdki, dla Mii, Leo i Avy."></li>
+          <li class="card"><h3>Dzieci odhaczają</h3><img loading="lazy" src="/assets/screens/pl/step-2.webp?v=20261227" width="660" height="540" alt="Lista dziecka na dziś. „Rozładowywanie zmywarki” i „Odrabianie lekcji” mają kółko do odhaczenia."></li>
+          <li class="card"><h3>Dorosły zatwierdza</h3><img loading="lazy" src="/assets/screens/pl/step-3.webp?v=20261227" width="660" height="540" alt="Mia posprzątała pokój. Dorosły może stuknąć „Jeszcze nie” albo „Zatwierdź”."></li>
+          <li class="card"><h3>Gwiazdki dają nagrody</h3><img loading="lazy" src="/assets/screens/pl/step-4.webp?v=20261227" width="660" height="540" alt="Mia zbiera na wybór filmu na wieczór filmowy. Ma 24 z 30 gwiazdek."></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Dla zabieganych rodzin</h2>
+      <div class="card trio">
+        <div class="phone"><img loading="lazy" src="/assets/screens/pl/child-today.webp?v=20261227" width="660" height="1428" alt="Ekran zadań dziecka. Mia ma 24 gwiazdki. Dwa zadania są jeszcze do zrobienia, jedno czeka na dorosłego, a dwa mają zielony znacznik."></div>
+        <div class="phone"><img loading="lazy" src="/assets/screens/pl/child-rewards.webp?v=20261227" width="660" height="1428" alt="Ekran nagród dziecka. Mia ma 24 gwiazdki, może je wydać na dodatkowy czas przed ekranem albo wyjście na lody i zbiera na wybór filmu za 30."></div>
+        <div class="phone"><img loading="lazy" src="/assets/screens/pl/whos-here.webp?v=20261227" width="660" height="1428" alt="Ekran „Kto jest tutaj?” na wspólnym telefonie, z Mią, Leo i Avą do wyboru. Część dla dorosłych jest zablokowana."></div>
+      </div>
+      <div class="pair" style="margin-top: 22px;">
+        <div class="card feature flip" style="grid-template-columns: 150px minmax(0, 1fr); gap: 24px; padding: 28px;">
+          <div class="phone" style="border-radius: 24px; padding: 6px;"><img loading="lazy" style="border-radius: 18px;" src="/assets/screens/pl/child-timer.webp?v=20261227" width="660" height="1428" alt="Ekran zadań dziecka z minutnikiem na sprzątanie pokoju, który odlicza 15 minut nad listą zadań."></div>
+          <div>
+            <h3>Wspólne odliczanie</h3>
+            <p>Pokój posprzątany przed kolacją? Dorosły włącza odliczanie. Widać je na telefonach wszystkich, których dotyczy, także na ekranie blokady.</p>
+          </div>
+        </div>
+        <div class="card feature flip" style="grid-template-columns: 150px minmax(0, 1fr); gap: 24px; padding: 28px;">
+          <div class="phone" style="border-radius: 24px; padding: 6px;"><img loading="lazy" style="border-radius: 18px;" src="/assets/screens/pl/chore-reminder.webp?v=20261227" width="660" height="1428" alt="Edycja zadania. Przypomnienie jest ustawione na 17:00 w dni, na które przypada zadanie."></div>
+          <div>
+            <h3>Życzliwe przypomnienia</h3>
+            <p>Ustaw godzinę zadania, na przykład 17:00 na ćwiczenie gry na pianinie. W wybrane dni dziecko i dorośli dostaną przypomnienie, chyba że zadanie jest już odhaczone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ipad">
+    <div class="wrap">
+      <h2>Działa na tabletach</h2>
+      <p class="intro">Z Familate na tablecie cała rodzina widzi wszystko naraz.</p>
+      <div class="features">
+        <div class="card feature wide" id="board">
+          <div>
+            <h3>Ekran rodzinny w kuchni</h3>
+            <p>Zmień nieużywany tablet w ekran rodzinny. Pokazuje wszystkie dzieci obok siebie: dzisiejsze zadania, gwiazdki i to, na co każde z nich zbiera.</p>
+          </div>
+          <div class="tablet"><img loading="lazy" src="/assets/screens/pl/family-board.webp?v=20261227" width="1770" height="1230" alt="Ekran rodzinny na tablecie. Mia, Leo i Ava mają po jednej kolumnie: cel, zadania do zrobienia, zadanie czekające na dorosłego i zrobione zadania z zielonym znacznikiem."></div>
+        </div>
+
+        <div class="card feature wide">
+          <div>
+            <h3>Cały tydzień, dla dorosłych</h3>
+            <p>Dorośli mogą zalogować się na tablecie i zobaczyć cały tydzień na jednym ekranie.</p>
+          </div>
+          <div class="tablet"><img loading="lazy" src="/assets/screens/pl/tablet-week.webp?v=20261227" width="1770" height="1230" alt="Tydzień w widoku dorosłych na tablecie. Tabela pokazuje zadania każdego dziecka od poniedziałku do niedzieli, zrobione na zielono, a jedno czekające na żółto."></div>
+        </div>
+
+        <div class="card feature" style="grid-template-columns: 1fr">
+          <div>
+          <h3>Drugie życie starego laptopa</h3>
+          <p>Laptop z szuflady albo tablet za stary na nowe aplikacje też uruchomi Familate, o ile ma aktualną przeglądarkę. Otwórz <a href="/app/">familate.com/app</a>, wpisz kod z telefonu dorosłego i gotowe: masz ekran rodzinny w kuchni, urządzenie dziecka albo kolejnego dorosłego. Bez instalowania.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="card safe">
+        <div>
+          <h2>Bezpieczne dla dzieci. Z szacunkiem dla prywatności.</h2>
+          <p>Familate przestrzega zasad Google Play dotyczących aplikacji dla rodzin, a Schmittat Ltd jest zarejestrowana w brytyjskim urzędzie ochrony danych (Information Commissioner's Office). <a href="privacy.html">Przeczytaj politykę prywatności</a>.</p>
+        </div>
+        <ul class="ticks">
+          <li>Bez reklam</li>
+          <li>Bez śledzenia i bez lokalizacji</li>
+          <li>Dzieci nigdy nie podają adresu e-mail</li>
+          <li>O dziecku zapisujemy imię, kolor, zadania, gwiazdki i nagrody</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cost">
+    <div class="wrap">
+      <h2>Ile to kosztuje?</h2>
+      <div class="prices">
+        <div class="card price">
+          <p class="tag">Jedno urządzenie</p>
+          <h3>Za darmo, na stałe</h3>
+          <ul>
+            <li>Zadania, gwiazdki, nagrody, minutniki i przypomnienia</li>
+            <li>Cała rodzina korzysta na zmianę z jednego telefonu lub tabletu</li>
+            <li>Część dla dorosłych chroniona PIN-em</li>
+            <li>Bez limitu czasu</li>
+          </ul>
+        </div>
+        <div class="card price">
+          <p class="tag">Więcej urządzeń</p>
+          <h3>Na razie za darmo</h3>
+          <ul>
+            <li>Telefon drugiego dorosłego</li>
+            <li>Własne telefony dzieci</li>
+            <li>Ekran rodzinny na tablecie w kuchni</li>
+            <li>Wszystko zawsze aktualne, z powiadomieniami dla każdego</li>
+          </ul>
+          <p class="note">W przyszłości będzie to abonament dla całej rodziny. W Wielkiej Brytanii wyniesie 19,99&nbsp;£ za rok lub 2,99&nbsp;£ za miesiąc, a ceny w złotych jeszcze nie ustaliliśmy. Pierwsze 30 dni będzie wtedy za darmo, bez podawania karty na start.</p>
+        </div>
+      </div>
+      <div class="card testers">
+        <div>
+          <p class="tag">Szukamy rodzin testujących</p>
+          <h3>Pomóż nam testować, a Familate będzie dla was za darmo na zawsze</h3>
+          <p>Szukamy 50 rodzin, które będą używać Familate w domu i powiedzą nam, co działa, a co nie. W zamian pierwsze 50 rodzin połączy wszystkie swoje urządzenia za darmo, tak długo, jak istnieje Familate.</p>
+        </div>
+        <a class="button" href="mailto:welcome@familate.com?subject=Rodzina%20testująca">Napisz do nas</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <h2>O co pytają rodzice</h2>
+      <div class="faq">
+        <details><summary>Czym jest Familate?</summary><p>Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza każde z nich, a zdobyte gwiazdki wymienia się na nagrody, które rodzina wybiera razem. To tablica motywacyjna, system nagród i lista obowiązków w jednym, zawsze aktualne na każdym telefonie i tablecie w domu, więc wszyscy od razu widzą te same zadania i gwiazdki.</p></details>
+        <details><summary>Ile kosztuje Familate?</summary><p>Na jednym urządzeniu Familate jest za darmo, bez limitu czasu: cała rodzina korzysta na zmianę z jednego telefonu lub tabletu. Połączenie kolejnych urządzeń, takich jak telefon drugiego dorosłego, telefony dzieci czy tablet w kuchni, jest na razie za darmo. W przyszłości będzie to abonament dla całej rodziny. W Wielkiej Brytanii wyniesie 19,99&nbsp;£ za rok lub 2,99&nbsp;£ za miesiąc, a ceny w złotych jeszcze nie ustaliliśmy. Pierwsze 30 dni będzie wtedy za darmo, bez podawania karty na start.</p></details>
+        <details><summary>Czy Familate działa na iPhonie i Androidzie?</summary><p>Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. W App Store jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii. W Google Play jest dostępna w Wielkiej Brytanii, a pozostałe trzy kraje dołączą wkrótce.</p></details>
+        <details><summary>Czy Familate zadziała na starym laptopie lub tablecie?</summary><p>Tak. Dołączyć może każdy laptop, tablet lub stary telefon z aktualną przeglądarką, bez instalowania. Otwórz <a href="/app/">familate.com/app</a>, wpisz kod z telefonu dorosłego, a urządzenie stanie się ekranem rodzinnym w kuchni, urządzeniem dziecka albo kolejnego dorosłego. Telefon tej osoby działa dalej, więc nikt z niczego nie rezygnuje. Nową rodzinę zakłada się najpierw w aplikacji na telefonie lub tablecie.</p></details>
+        <details><summary>Czy dzieci potrzebują własnego telefonu lub adresu e-mail?</summary><p>Nie. Dorosły dodaje każde dziecko, podając imię i kolor. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail.</p></details>
+        <details><summary>Jak dzieci zdobywają gwiazdki?</summary><p>Dorosły ustala, ile gwiazdek jest warte każde zadanie. Gdy dziecko odhaczy zadanie, czeka ono na dorosłego, który stuka „Zatwierdź” albo „Jeszcze nie”. Gwiazdki pojawiają się dopiero po zatwierdzeniu.</p></details>
+        <details><summary>Na co dzieci mogą wydać gwiazdki?</summary><p>Na to, co ustali rodzina. Dorośli dodają nagrody i określają, ile gwiazdek kosztuje każda z nich, na przykład dodatkowy czas przed ekranem, wyjście na lody albo wybór filmu na wieczór filmowy. Dziecko może odebrać nagrodę od razu albo wybrać taką, na którą będzie zbierać.</p></details>
+        <details><summary>Czy Familate jest bezpieczne dla dzieci?</summary><p>W Familate nie ma reklam, śledzenia ani lokalizacji. Dzieci nigdy nie podają adresu e-mail, a o dziecku aplikacja zapisuje tylko imię, kolor, zadania, gwiazdki i nagrody. Przestrzega zasad Google Play dotyczących aplikacji dla rodzin, a jej twórca jest zarejestrowany w brytyjskim urzędzie ochrony danych (Information Commissioner's Office).</p></details>
+        <details><summary>Kto tworzy Familate?</summary><p>Familate tworzy Schmittat Ltd, firma zarejestrowana w Anglii i Walii (numer 09452378). Pod adresem welcome@familate.com odpowie ci prawdziwy człowiek.</p></details>
+      </div>
+      <p class="intro">Więcej odpowiedzi znajdziesz na <a href="support.html" style="color: inherit;">stronie pomocy</a>.</p>
+    </div>
+  </section>
+
+  <section class="closing" id="get">
+    <div class="wrap">
+      <h2>Gotowi pożegnać kartkę na lodówce?</h2>
+      <div class="buttons">
+        <a class="button" href="https://apps.apple.com/pl/app/familate/id6796391280"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>App Store</a>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.familate.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="#FFB627" stroke="#FFB627" stroke-width="2" stroke-linejoin="round"/></svg>Google Play</a>
+      </div>
+      <p class="small">Aplikacja na Androida wkrótce pojawi się w Google Play w Polsce.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Familate tworzy Schmittat Ltd, firma zarejestrowana w Anglii i Walii, numer 09452378.</p>
+    <nav aria-label="Stopka"><a href="privacy.html">Prywatność</a><a href="support.html">Pomoc</a><a href="mailto:welcome@familate.com">welcome@familate.com</a></nav>
+  </div>
+</footer>
+
+<script>
+// On a phone or tablet, "Pobierz" goes straight to that device's store.
+(function () {
+  var ua = navigator.userAgent || '';
+  var store = /Android/i.test(ua) ? 'https://play.google.com/store/apps/details?id=com.familate.app' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'https://apps.apple.com/pl/app/familate/id6796391280' : null;
+  var get = document.querySelector('a.get');
+  if (store && get) get.href = store;
+})();
+</script>
+</body>
+</html>
