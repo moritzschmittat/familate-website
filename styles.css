@@ -71,6 +71,13 @@ main { padding-top: 12px; }
 .phone img { border-radius: 27px; width: 100%; }
 .tablet { border-radius: 26px; padding: 10px; background: var(--ink); box-shadow: 0 24px 60px rgba(20, 8, 60, 0.45); }
 .tablet img { border-radius: 17px; width: 100%; }
+.laptop { padding-bottom: 16px; position: relative; }
+.laptop .lid { margin: 0 6%; padding: 10px; border-radius: 18px 18px 0 0; background: var(--ink); }
+.laptop .browser { display: flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 9px 9px 0 0; background: var(--grey); }
+.laptop .browser i { width: 9px; height: 9px; border-radius: 50%; background: #b9b3c9; }
+.laptop .browser span { flex: 1; margin: 0 24px 0 10px; padding: 3px 12px; border-radius: 8px; background: var(--white); color: var(--ink); font-size: 13px; line-height: 1.4; text-align: center; }
+.laptop img { display: block; width: 100%; height: auto; border-radius: 0 0 6px 6px; }
+.laptop::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 16px; border-radius: 3px 3px 16px 16px; background: #3a2a5c; }
 
 /* sections */
 section { padding: 64px 0; }
