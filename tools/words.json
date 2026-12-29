@@ -140,8 +140,8 @@
   "nl": "Kinderen geven nooit een e-mailadres op"
  },
  "For a child we store a name, a colour, and their chores, stars and rewards": {
-  "de": "Von einem Kind speichern wir Name, Farbe, Aufgaben, Sterne und Belohnungen",
-  "pl": "O dziecku zapisujemy imię, kolor, zadania, gwiazdki i nagrody",
+  "de": "Von einem Kind speichern wir einen Namen, eine Farbe, Aufgaben, Sterne und Belohnungen",
+  "pl": "O dziecku zapisujemy imię, wybrany kolor, zadania, gwiazdki i nagrody",
   "nl": "Van een kind bewaren we een naam, een kleur, klusjes, sterren en beloningen"
  },
  "What does it cost?": {
@@ -280,8 +280,8 @@
   "nl": "Hebben kinderen een eigen telefoon of e-mailadres nodig?"
  },
  "No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.": {
-  "de": "Nein. Ein Erwachsener fügt jedes Kind mit Name und Farbe hinzu. Die ganze Familie kann sich ein Handy oder Tablet teilen, und der Bereich der Erwachsenen ist mit einer PIN geschützt. Ein Kind mit eigenem Handy tritt mit einem Code bei und gibt nie eine E-Mail-Adresse an.",
-  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i kolor. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail.",
+  "de": "Nein. Ein Erwachsener fügt jedes Kind mit einem Namen und einer Farbe hinzu. Die ganze Familie kann sich ein Handy oder Tablet teilen, und der Bereich der Erwachsenen ist mit einer PIN geschützt. Ein Kind mit eigenem Handy tritt mit einem Code bei und gibt nie eine E-Mail-Adresse an.",
+  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i wybierając kolor. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail.",
   "nl": "Nee. Een volwassene voegt elk kind toe met een naam en een kleur. Het hele gezin kan één telefoon of tablet delen en het deel voor volwassenen zit achter een pincode. Een kind met een eigen telefoon doet mee met een code en geeft nooit een e-mailadres op."
  },
  "How do children earn stars?": {
@@ -310,8 +310,8 @@
   "nl": "Is Familate veilig voor kinderen?"
  },
  "Familate has no adverts, no tracking and no location. Children never give an email address, and for a child the app stores only a name, a colour, and their chores, stars and rewards. It follows Google Play's Families policy, and its maker is registered with the UK Information Commissioner's Office.": {
-  "de": "In Familate gibt es keine Werbung, kein Tracking und keinen Standort. Kinder geben nie eine E-Mail-Adresse an, und von einem Kind speichert die App nur Name, Farbe, Aufgaben, Sterne und Belohnungen. Sie hält sich an die Richtlinien für Familien von Google Play, und der Anbieter ist bei der britischen Datenschutzbehörde (Information Commissioner's Office) registriert.",
-  "pl": "W Familate nie ma reklam, śledzenia ani lokalizacji. Dzieci nigdy nie podają adresu e-mail, a o dziecku aplikacja zapisuje tylko imię, kolor, zadania, gwiazdki i nagrody. Przestrzega zasad Google Play dotyczących aplikacji dla rodzin, a jej twórca jest zarejestrowany w brytyjskim urzędzie ochrony danych (Information Commissioner's Office).",
+  "de": "In Familate gibt es keine Werbung, kein Tracking und keinen Standort. Kinder geben nie eine E-Mail-Adresse an, und von einem Kind speichert die App nur einen Namen, eine Farbe, Aufgaben, Sterne und Belohnungen. Sie hält sich an die Richtlinien für Familien von Google Play, und der Anbieter ist bei der britischen Datenschutzbehörde (Information Commissioner's Office) registriert.",
+  "pl": "W Familate nie ma reklam, śledzenia ani lokalizacji. Dzieci nigdy nie podają adresu e-mail, a o dziecku aplikacja zapisuje tylko imię, wybrany kolor, zadania, gwiazdki i nagrody. Przestrzega zasad Google Play dotyczących aplikacji dla rodzin, a jej twórca jest zarejestrowany w brytyjskim urzędzie ochrony danych (Information Commissioner's Office).",
   "nl": "Familate heeft geen advertenties, geen tracking en geen locatie. Kinderen geven nooit een e-mailadres op, en van een kind bewaart de app alleen een naam, een kleur, klusjes, sterren en beloningen. De app volgt het gezinsbeleid van Google Play en de maker staat geregistreerd bij de Britse privacytoezichthouder (Information Commissioner's Office)."
  },
  "Who makes Familate?": {
@@ -495,8 +495,8 @@
   "nl": "Hebben mijn kinderen een e-mailadres of telefoon nodig?"
  },
  "No. A grown-up adds each child with a name and a colour. The whole family can share one phone: each child taps their own name on the \"Who's here?\" screen, and getting back to the grown-ups' side takes a PIN that the grown-up chooses.": {
-  "de": "Nein. Ein Erwachsener fügt jedes Kind mit Name und Farbe hinzu. Die ganze Familie kann sich ein Handy teilen: Jedes Kind tippt auf der Seite „Wer ist da?“ auf seinen Namen, und zurück in den Bereich der Erwachsenen geht es nur mit einer PIN, die der Erwachsene festlegt.",
-  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i kolor. Cała rodzina może korzystać z jednego telefonu: każde dziecko stuka swoje imię na ekranie „Kto jest tutaj?”, a powrót do części dla dorosłych wymaga PIN-u, który wybiera dorosły.",
+  "de": "Nein. Ein Erwachsener fügt jedes Kind mit einem Namen und einer Farbe hinzu. Die ganze Familie kann sich ein Handy teilen: Jedes Kind tippt auf der Seite „Wer ist da?“ auf seinen Namen, und zurück in den Bereich der Erwachsenen geht es nur mit einer PIN, die der Erwachsene festlegt.",
+  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i wybierając kolor. Cała rodzina może korzystać z jednego telefonu: każde dziecko stuka swoje imię na ekranie „Kto jest tutaj?”, a powrót do części dla dorosłych wymaga PIN-u, który wybiera dorosły.",
   "nl": "Nee. Een volwassene voegt elk kind toe met een naam en een kleur. Het hele gezin kan één telefoon delen: elk kind tikt op zijn of haar eigen naam op het scherm ‘Wie is er?’, en terug naar het deel voor volwassenen kan alleen met een pincode die de volwassene kiest."
  },
  "How do I change who is using the phone?": {
