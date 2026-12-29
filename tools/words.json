@@ -34,10 +34,10 @@
   "pl": "Pobierz",
   "nl": "Download"
  },
- "The chores and rewards app for families with children aged 6 to 12. One star chart, kept in sync across every phone and tablet in the family.": {
+ "The chores and rewards app for families with children aged 6 to 12. One star chart, kept in sync on every device in the family.": {
   "de": "Die App für Aufgaben und Belohnungen, für Familien mit Kindern von 6 bis 12 Jahren. Ein Sternesystem, synchronisiert auf allen Geräten in der Familie.",
-  "pl": "Aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Jedna tablica z gwiazdkami, taka sama na każdym telefonie i tablecie w rodzinie.",
-  "nl": "De app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Eén sterrenkaart die op elke telefoon en tablet in het gezin hetzelfde is."
+  "pl": "Aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Jedna tablica z gwiazdkami, taka sama na każdym urządzeniu w rodzinie.",
+  "nl": "De app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Eén sterrenkaart die op elk apparaat in het gezin hetzelfde is."
  },
  "How Familate works": {
   "de": "So funktioniert Familate",
@@ -244,10 +244,10 @@
   "pl": "Czym jest Familate?",
   "nl": "Wat is Familate?"
  },
- "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart, reward chart and chore chart in one, kept in sync across every phone and tablet in the house, so everyone sees the same chores and stars straight away.": {
+ "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off their chores, a grown-up approves each one, and the stars they earn go towards rewards the family chooses together. It works like a star chart, reward chart and chore chart in one, kept in sync on every device in the house, so everyone sees the same chores and stars straight away.": {
   "de": "Familate ist eine App für Aufgaben und Belohnungen, für Familien mit Kindern von 6 bis 12 Jahren. Kinder haken ihre Aufgaben ab, ein Erwachsener bestätigt jede einzelne, und mit den gesammelten Sternen gibt es Belohnungen, die ihr gemeinsam aussucht. Familate ist Sternetafel, Belohnungsplan und Aufgabenplan in einem und auf allen Geräten in der Familie synchronisiert, sodass alle sofort dieselben Aufgaben und Sterne sehen.",
-  "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza każde z nich, a zdobyte gwiazdki wymienia się na nagrody, które rodzina wybiera razem. To tablica motywacyjna, system nagród i lista obowiązków w jednym, zawsze aktualne na każdym telefonie i tablecie w domu, więc wszyscy od razu widzą te same zadania i gwiazdki.",
-  "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken hun klusjes af, een volwassene keurt elk klusje goed, en met de verdiende sterren krijgen ze beloningen die jullie samen kiezen. Het is een sterrenkaart, beloningssysteem en takenlijst in één, op elke telefoon en tablet in huis bijgewerkt, zodat iedereen meteen dezelfde klusjes en sterren ziet."
+  "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza każde z nich, a zdobyte gwiazdki wymienia się na nagrody, które rodzina wybiera razem. To tablica motywacyjna, system nagród i lista obowiązków w jednym, zawsze aktualne na każdym urządzeniu w domu, więc wszyscy od razu widzą te same zadania i gwiazdki.",
+  "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken hun klusjes af, een volwassene keurt elk klusje goed, en met de verdiende sterren krijgen ze beloningen die jullie samen kiezen. Het is een sterrenkaart, beloningssysteem en takenlijst in één, op elk apparaat in huis bijgewerkt, zodat iedereen meteen dezelfde klusjes en sterren ziet."
  },
  "How much does Familate cost?": {
   "de": "Was kostet Familate?",
@@ -344,10 +344,10 @@
   "pl": "Prywatność",
   "nl": "Privacy"
  },
- "The family star chart, in sync across every phone and tablet in the house. For iPhone, iPad and Android.": {
-  "de": "Der Belohnungsplan mit Sternen für die ganze Familie, synchronisiert auf allen Handys und Tablets. Für iPhone, iPad und Android.",
-  "pl": "Rodzinna tablica motywacyjna z gwiazdkami, aktualna na każdym telefonie i tablecie w domu. Na iPhone'a, iPada i Androida.",
-  "nl": "De beloningskaart met sterren voor het hele gezin, bijgewerkt op elke telefoon en tablet in huis. Voor iPhone, iPad en Android."
+ "The family star chart, in sync on every device in the house. For iPhone, iPad and Android.": {
+  "de": "Der Belohnungsplan mit Sternen für die ganze Familie, synchronisiert auf allen Geräten. Für iPhone, iPad und Android.",
+  "pl": "Rodzinna tablica motywacyjna z gwiazdkami, aktualna na każdym urządzeniu w domu. Na iPhone'a, iPada i Androida.",
+  "nl": "De beloningskaart met sterren voor het hele gezin, bijgewerkt op elk apparaat in huis. Voor iPhone, iPad en Android."
  },
  "Two phones showing Familate: a child's chores and a grown-up approving them.": {
   "de": "Zwei Handys mit Familate: die Aufgaben eines Kindes und ein Erwachsener, der sie bestätigt.",
@@ -1029,10 +1029,10 @@
   "pl": "Działanie aplikacji dla twojej rodziny",
   "nl": "De app laten werken voor je gezin"
  },
- "Signing in, showing chores, stars, rewards and timers on every phone and family screen in the family": {
-  "de": "Anmelden und Aufgaben, Sterne, Belohnungen und Timer auf jedem Handy und Familienbildschirm der Familie anzeigen",
-  "pl": "Logowanie oraz pokazywanie zadań, gwiazdek, nagród i minutników na każdym telefonie i ekranie rodzinnym w rodzinie",
-  "nl": "Inloggen, en klusjes, sterren, beloningen en timers tonen op elke telefoon en elk gezinsscherm in het gezin"
+ "Signing in, showing chores, stars, rewards and timers on every device in the family": {
+  "de": "Anmelden und Aufgaben, Sterne, Belohnungen und Timer auf allen Geräten in der Familie anzeigen",
+  "pl": "Logowanie oraz pokazywanie zadań, gwiazdek, nagród i minutników na każdym urządzeniu w rodzinie",
+  "nl": "Inloggen, en klusjes, sterren, beloningen en timers tonen op elk apparaat in het gezin"
  },
  "Performing our contract with the grown-up who set the family up": {
   "de": "Erfüllung unseres Vertrags mit dem Erwachsenen, der die Familie angelegt hat",
@@ -1534,10 +1534,10 @@
   "pl": "Działa w przeglądarce na starym laptopie lub tablecie, bez instalowania",
   "nl": "Werkt in een webbrowser op een oude laptop of tablet, zonder iets te installeren"
  },
- "Syncs across every phone and tablet in the family, iPhone, iPad and Android": {
-  "de": "Synchronisiert auf allen Handys und Tablets der Familie: iPhone, iPad und Android",
-  "pl": "Zsynchronizowane na każdym telefonie i tablecie w rodzinie: iPhone, iPad i Android",
-  "nl": "Gelijk op elke telefoon en tablet in het gezin: iPhone, iPad en Android"
+ "Syncs on every device in the family, iPhone, iPad and Android": {
+  "de": "Synchronisiert auf allen Geräten in der Familie: iPhone, iPad und Android",
+  "pl": "Zsynchronizowane na każdym urządzeniu w rodzinie: iPhone, iPad i Android",
+  "nl": "Gelijk op elk apparaat in het gezin: iPhone, iPad en Android"
  },
  "Works on one shared device or on everyone's own": {
   "de": "Auf einem gemeinsamen Gerät oder auf dem eigenen",
