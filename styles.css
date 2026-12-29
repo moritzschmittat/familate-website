@@ -207,9 +207,12 @@ tr:last-child td { border-bottom: 0; }
 }
 
 /* Questions and answers on the home page. */
-.faq { display: grid; gap: 12px; margin-top: 30px; max-width: 820px; }
+/* Two independent columns, so opening an answer only moves the questions below it. */
+.faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; margin-top: 30px; }
+.faq > div { display: grid; gap: 12px; }
+@media (max-width: 760px) { .faq { grid-template-columns: 1fr; } }
 .faq details { background: var(--white); border-radius: 20px; padding: 0 24px; }
-.faq summary { cursor: pointer; list-style: none; padding: 20px 28px 20px 0; position: relative; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 19px; color: var(--ink, #1f1b2e); }
+.faq summary { text-wrap: balance; cursor: pointer; list-style: none; padding: 20px 28px 20px 0; position: relative; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 19px; color: var(--ink, #1f1b2e); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: '+'; position: absolute; right: 0; top: 16px; font-size: 26px; font-weight: 400; color: var(--violet); }
 .faq details[open] summary::after { content: '\2212'; }
@@ -242,6 +245,8 @@ tr:last-child td { border-bottom: 0; }
 
 /* German, Polish and Dutch words are longer than English ones. */
 html:not([lang^='en']) h2, html:not([lang^='en']) h3 { hyphens: manual; overflow-wrap: break-word; }
+/* On an upright tablet the full menu does not fit, so only Support, Get the app and the language stay. */
+@media (max-width: 940px) { .bar nav:has(.get) a:not(.get):not(.keep) { display: none; } .bar nav { margin-left: auto; } }
 @media (min-width: 901px) and (max-width: 1080px) { .bar nav a { padding: 10px 9px; font-size: 15px; } }
 @media (max-width: 560px) {
   .bar nav a.keep { display: none; }
