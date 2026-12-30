@@ -99,11 +99,6 @@
   "pl": "Cały tydzień, dla dorosłych",
   "nl": "De hele week, voor volwassenen"
  },
- "Grown-ups can sign in on the tablet for a bird's-eye view of everything happening this week.": {
-  "de": "Erwachsene können sich auf dem Tablet anmelden und sehen die ganze Woche auf einmal.",
-  "pl": "Dorośli mogą zalogować się na tablecie i zobaczyć cały tydzień na jednym ekranie.",
-  "nl": "Volwassenen kunnen op de tablet inloggen en zien dan de hele week in één overzicht."
- },
  "A second life for an old laptop": {
   "de": "Ein zweites Leben für den alten Laptop",
   "pl": "Drugie życie starego laptopa",
@@ -419,16 +414,6 @@
   "pl": "Edycja zadania. Przypomnienie jest ustawione na 17:00 w dni, na które przypada zadanie.",
   "nl": "Een klusje bewerken. Op de dagen dat het klusje aan de beurt is, komt er om 17:00 uur een herinnering."
  },
- "The family screen on a tablet. Mia, Leo and Ava each have a column with what they are saving for, their chores still to do, one waiting for a grown-up and finished chores with a green tick.": {
-  "de": "Der Familienbildschirm auf einem Tablet. Mia, Leo und Ava haben je eine Spalte mit ihrem Sparziel, den offenen Aufgaben, einer wartenden Aufgabe und erledigten Aufgaben mit grünem Haken.",
-  "pl": "Ekran rodzinny na tablecie. Mia, Leo i Ava mają po jednej kolumnie: cel, zadania do zrobienia, zadanie czekające na dorosłego i zrobione zadania z zielonym znacznikiem.",
-  "nl": "Het gezinsscherm op een tablet. Mia, Leo en Ava hebben elk een kolom met hun spaardoel, de klusjes die nog moeten, een klusje dat op een volwassene wacht en klusjes met een groen vinkje."
- },
- "The grown-ups' week on a tablet. A grid shows each child's chores for every day from Monday to Sunday, with finished chores in green and one waiting in amber.": {
-  "de": "Die Woche der Erwachsenen auf einem Tablet. Ein Raster zeigt die Aufgaben jedes Kindes von Montag bis Sonntag, erledigte in Grün und eine wartende in Gelb.",
-  "pl": "Tydzień w widoku dorosłych na tablecie. Tabela pokazuje zadania każdego dziecka od poniedziałku do niedzieli, zrobione na zielono, a jedno czekające na żółto.",
-  "nl": "De week van de volwassenen op een tablet. Een raster toont de klusjes van elk kind van maandag tot en met zondag, klaar in groen en één wachtend in geel."
- },
  "Footer": {
   "de": "Fußzeile",
   "pl": "Stopka",
@@ -559,11 +544,6 @@
   "pl": "Zadanie zostało odhaczone przez pomyłkę. Czy można to cofnąć?",
   "nl": "Een klusje is per ongeluk afgevinkt. Kan dat ongedaan worden gemaakt?"
  },
- "On the family screen, tapping a ticked chore again undoes it, as long as no grown-up has approved it yet. On a phone, a grown-up can tap \"Not yet\" to send it back.": {
-  "de": "Auf dem Familienbildschirm macht ein zweites Antippen den Haken rückgängig, solange noch kein Erwachsener bestätigt hat. Auf dem Handy kann ein Erwachsener die Aufgabe mit „Noch nicht“ zurückschicken.",
-  "pl": "Na ekranie rodzinnym ponowne stuknięcie odhaczonego zadania cofa je, o ile dorosły jeszcze go nie zatwierdził. Na telefonie dorosły może je odesłać, stukając „Jeszcze nie”.",
-  "nl": "Op het gezinsscherm maak je een vinkje ongedaan door er nog eens op te tikken, zolang geen volwassene het heeft goedgekeurd. Op een telefoon kan een volwassene het met ‘Nog niet’ terugsturen."
- },
  "Can a chore be for certain days only?": {
   "de": "Kann eine Aufgabe nur an bestimmten Tagen dran sein?",
   "pl": "Czy zadanie może przypadać tylko w wybrane dni?",
@@ -629,16 +609,6 @@
   "pl": "Telefony i tablety",
   "nl": "Telefoons en tablets"
  },
- "How do I connect a child's own phone?": {
-  "de": "Wie verbinde ich das eigene Handy eines Kindes?",
-  "pl": "Jak połączyć własny telefon dziecka?",
-  "nl": "Hoe verbind ik de eigen telefoon van een kind?"
- },
- "On a grown-up's phone, tap the child's name on the Dash screen, then \"Phone or tablet\". A code appears. On the child's phone, open Familate, tap \"Joining a family with a code?\" and scan or type it. Each code works once and lasts 24 hours.": {
-  "de": "Tippe auf dem Handy eines Erwachsenen in der Übersicht auf den Namen des Kindes und dann auf „Handy oder Tablet“. Ein Code erscheint. Öffne Familate auf dem Handy des Kindes, tippe auf „Mit einem Code einer Familie beitreten?“ und scanne den Code oder tippe ihn ein. Jeder Code gilt einmal und 24 Stunden lang.",
-  "pl": "Na telefonie dorosłego stuknij na Pulpicie imię dziecka, a potem „Telefon lub tablet”. Pojawi się kod. Na telefonie dziecka otwórz Familate, stuknij „Dołączasz do rodziny z kodem?” i zeskanuj lub wpisz kod. Każdy kod działa raz i jest ważny 24 godziny.",
-  "nl": "Tik op de telefoon van een volwassene in het Overzicht op de naam van het kind en dan op ‘Telefoon of tablet’. Er verschijnt een code. Open Familate op de telefoon van het kind, tik op ‘Meedoen met een gezin via een code?’ en scan of typ de code. Elke code werkt één keer en blijft 24 uur geldig."
- },
  "How do I change the language?": {
   "de": "Wie ändere ich die Sprache?",
   "pl": "Jak zmienić język?",
@@ -664,20 +634,10 @@
   "pl": "Na telefonie dorosłego otwórz „Rodzina i ustawienia” i stuknij plus obok „Ekrany rodzinne”. Za pierwszym razem wybierzesz PIN do części dla dorosłych na tym ekranie.",
   "nl": "Open op de telefoon van een volwassene ‘Gezin en instellingen’ en tik op het plusje naast ‘Gezinsschermen’. De eerste keer kies je een pincode voor het deel voor volwassenen op het scherm."
  },
- "On the tablet, open Familate and tap \"Use this tablet as a family screen\". Scan or type the code from the phone.": {
-  "de": "Öffne Familate auf dem Tablet und tippe auf „Dieses Tablet als Familienbildschirm nutzen“. Scanne den Code vom Handy oder tippe ihn ein.",
-  "pl": "Na tablecie otwórz Familate i stuknij „Użyj tego tabletu jako ekranu rodzinnego”. Zeskanuj lub wpisz kod z telefonu.",
-  "nl": "Open Familate op de tablet en tik op ‘Deze tablet als gezinsscherm gebruiken’. Scan of typ de code van de telefoon."
- },
  "To stop using a tablet as a family screen, tap \"Remove\" next to it under \"Family screens\" on the phone.": {
   "de": "Soll ein Tablet kein Familienbildschirm mehr sein, tippe auf dem Handy unter „Familienbildschirme“ daneben auf „Entfernen“.",
   "pl": "Aby tablet przestał być ekranem rodzinnym, stuknij na telefonie „Usuń” obok niego w części „Ekrany rodzinne”.",
   "nl": "Wil je een tablet niet meer als gezinsscherm gebruiken, tik dan op de telefoon onder ‘Gezinsschermen’ op ‘Verwijderen’ ernaast."
- },
- "Only a grown-up with full access can add or remove a screen. A family screen gets no notifications. Children do not sign in on a tablet; their own phone joins with a code instead.": {
-  "de": "Nur Erwachsene mit vollem Zugriff können einen Bildschirm hinzufügen oder entfernen. Ein Familienbildschirm bekommt keine Mitteilungen. Kinder melden sich auf einem Tablet nicht an, ihr eigenes Handy tritt mit einem Code bei.",
-  "pl": "Ekran może dodać lub usunąć tylko dorosły z pełnym dostępem. Ekran rodzinny nie dostaje powiadomień. Dzieci nie logują się na tablecie, ich własny telefon dołącza za pomocą kodu.",
-  "nl": "Alleen een volwassene met volledige toegang kan een scherm toevoegen of verwijderen. Een gezinsscherm krijgt geen meldingen. Kinderen loggen niet in op een tablet; hun eigen telefoon doet mee met een code."
  },
  "Familate is free on one device, and that stays free. Connecting more devices, like a partner's phone, the children's phones or a kitchen tablet, is free for now. It will become a subscription of &pound;19.99 a year or &pound;2.99 a month for the whole family, with your first 30 days free and no card needed to start.": {
   "de": "Auf einem Gerät ist Familate kostenlos, und das bleibt so. Weitere Geräte zu verbinden, etwa das Handy des Partners, die Handys der Kinder oder ein Tablet in der Küche, ist zurzeit kostenlos. Daraus wird später ein Abo für die ganze Familie. In Großbritannien kostet es dann &pound;19.99 im Jahr oder &pound;2.99 im Monat, der Preis in Euro steht noch nicht fest. Deine ersten 30 Tage sind dann kostenlos, und zum Start brauchst du keine Karte.",
@@ -1578,5 +1538,125 @@
   "de": "Familate im Webbrowser auf einem Laptop. Mia hat 24 Sterne, ein Timer zum Zimmeraufräumen läuft herunter, und darunter stehen ihre Aufgaben für heute.",
   "pl": "Familate w przeglądarce na laptopie. Mia ma 24 gwiazdki, minutnik odlicza czas na sprzątanie pokoju, a pod nim widać jej zadania na dziś.",
   "nl": "Familate in een webbrowser op een laptop. Mia heeft 24 sterren, een timer voor kamer opruimen telt af en daaronder staan haar klusjes voor vandaag."
+ },
+ "A child's Chores screen. Washing the car is up for grabs for four stars, and writing a thank-you card is there just once.": {
+  "de": "Die Aufgaben eines Kindes. „Auto waschen“ steht für vier Sterne bei allen auf der Liste, „Dankeskarte schreiben“ ist eine einmalige Aufgabe.",
+  "pl": "Ekran zadań dziecka. Mycie samochodu za cztery gwiazdki czeka na chętnego, a napisanie kartki z podziękowaniem to zadanie jednorazowe.",
+  "nl": "Het klusjesscherm van een kind. De auto wassen staat voor vier sterren bij iedereen op de lijst en een bedankkaartje schrijven is een eenmalig klusje."
+ },
+ "One-off chores": {
+  "de": "Einmalige Aufgaben",
+  "pl": "Zadania jednorazowe",
+  "nl": "Eenmalige klusjes"
+ },
+ "Washing the car on Saturday? Add it just once, for one child or for all of them. Or put it up for grabs: the first to have done it gets the stars.": {
+  "de": "Am Samstag das Auto waschen? Als einmalige Aufgabe eintragen, für ein Kind oder für alle. Oder frei für alle: Wer zuerst fertig ist, bekommt die Sterne.",
+  "pl": "Mycie samochodu w sobotę? Dodaj je jednorazowo, dla jednego dziecka albo dla wszystkich. Albo zostaw je dla chętnych: kto zrobi to pierwszy, dostaje gwiazdki.",
+  "nl": "Zaterdag de auto wassen? Zet het er eenmalig op, voor één kind of voor allemaal. Of laat het open: wie het eerst klaar is, krijgt de sterren."
+ },
+ "A child's Rewards screen in the holidays. A trip to the pool and camping in the garden are there only in the holidays, with 24 days left.": {
+  "de": "Die Belohnungen eines Kindes in den Ferien. Ein Ausflug ins Schwimmbad und Zelten im Garten gibt es nur in den Ferien, noch 24 Tage.",
+  "pl": "Ekran nagród dziecka w czasie wakacji. Wyjście na basen i biwak w ogrodzie są dostępne tylko w wakacje, zostały 24 dni.",
+  "nl": "Het beloningenscherm van een kind in de vakantie. Naar het zwembad en kamperen in de tuin kan alleen in de vakantie, nog 24 dagen."
+ },
+ "Holiday mode": {
+  "de": "Ferienmodus",
+  "pl": "Tryb wakacyjny",
+  "nl": "Vakantiemodus"
+ },
+ "Set the dates, choose which chores carry on and add rewards just for the holidays. When they are over, everything goes back to normal by itself.": {
+  "de": "Daten eintragen, Aufgaben auswählen, die weiterlaufen, und Belohnungen nur für die Ferien hinzufügen. Danach ist von selbst alles wieder wie immer.",
+  "pl": "Ustaw daty, wybierz zadania, które zostają, i dodaj nagrody tylko na wakacje. Gdy się skończą, wszystko samo wraca do normy.",
+  "nl": "Stel de data in, kies welke klusjes doorgaan en voeg beloningen toe voor alleen de vakantie. Daarna gaat alles vanzelf weer gewoon verder."
+ },
+ "Grown-ups can sign in on the tablet and see each child's week at a glance. A tap puts a day right, or leaves out a chore just that once.": {
+  "de": "Erwachsene melden sich auf dem Tablet an und sehen die Woche jedes Kindes auf einen Blick. Ein Tippen berichtigt einen Tag oder lässt eine Aufgabe nur dieses eine Mal ausfallen.",
+  "pl": "Dorośli logują się na tablecie i widzą cały tydzień każdego dziecka. Jedno stuknięcie poprawia dzień albo pomija zadanie tylko ten jeden raz.",
+  "nl": "Volwassenen loggen in op de tablet en zien de week van elk kind in één oogopslag. Met een tik verbeter je een dag of sla je een klusje één keer over."
+ },
+ "The grown-ups' week on a tablet. Mia's chores are in rows with a circle for every day: finished ones are green, one is waiting in amber and one is left out on Friday.": {
+  "de": "Die Woche für Erwachsene auf einem Tablet. Mias Aufgaben stehen untereinander, mit einem Kreis für jeden Tag: Erledigtes ist grün, eine Aufgabe wartet in Gelb und eine fällt am Freitag aus.",
+  "pl": "Tydzień w widoku dorosłych na tablecie. Zadania Mii są jedno pod drugim, z kółkiem na każdy dzień: zrobione są zielone, jedno czeka na żółto, a jedno jest pominięte w piątek.",
+  "nl": "De week voor volwassenen op een tablet. De klusjes van Mia staan onder elkaar, met een rondje voor elke dag: wat klaar is, is groen, één klusje wacht in geel en één wordt vrijdag overgeslagen."
+ },
+ "The family screen on a tablet. Mia, Leo and Ava each have a column with what they are saving for and today's chores. Washing the car is up for grabs for all three.": {
+  "de": "Der Familienbildschirm auf einem Tablet. Mia, Leo und Ava haben je eine Spalte mit ihrem Sparziel und den Aufgaben für heute. „Auto waschen“ steht bei allen dreien auf der Liste.",
+  "pl": "Ekran rodzinny na tablecie. Mia, Leo i Ava mają po jednej kolumnie z nagrodą, na którą zbierają, i zadaniami na dziś. Mycie samochodu czeka na chętnego u całej trójki.",
+  "nl": "Het gezinsscherm op een tablet. Mia, Leo en Ava hebben elk een kolom met waar ze voor sparen en de klusjes van vandaag. De auto wassen staat bij alle drie op de lijst."
+ },
+ "One-off chores, also up for grabs": {
+  "de": "Einmalige Aufgaben, auch frei für alle",
+  "pl": "Zadania jednorazowe, także dla chętnych",
+  "nl": "Eenmalige klusjes, ook voor wie het eerst klaar is"
+ },
+ "Holiday mode with its own chores and rewards": {
+  "de": "Ferienmodus mit eigenen Aufgaben und Belohnungen",
+  "pl": "Tryb wakacyjny z własnymi zadaniami i nagrodami",
+  "nl": "Vakantiemodus met eigen klusjes en beloningen"
+ },
+ "On the family screen, tapping a ticked chore again undoes it, as long as no grown-up has approved it yet. On a child's own device this works for chores that are up for grabs. For all others, a grown-up can tap \"Not yet\" to send it back.": {
+  "de": "Auf dem Familienbildschirm macht ein zweites Tippen auf die abgehakte Aufgabe es rückgängig, solange noch kein Erwachsener sie bestätigt hat. Auf dem eigenen Gerät eines Kindes geht das bei Aufgaben, die bei allen auf der Liste stehen. Bei allen anderen tippt ein Erwachsener auf „Noch nicht“, dann ist sie wieder offen.",
+  "pl": "Na ekranie rodzinnym ponowne stuknięcie odhaczonego zadania cofa je, dopóki nikt dorosły go nie zatwierdził. Na własnym urządzeniu dziecka działa to przy zadaniach dla chętnych. Przy pozostałych dorosły może stuknąć „Jeszcze nie”, żeby wróciło na listę.",
+  "nl": "Op het gezinsscherm maak je het ongedaan door nog eens op het afgevinkte klusje te tikken, zolang geen volwassene het heeft goedgekeurd. Op het eigen apparaat van een kind werkt dat bij klusjes voor wie het eerst klaar is. Bij alle andere tikt een volwassene op ‘Nog niet’, dan staat het weer op de lijst."
+ },
+ "Can I add a chore that is needed only once?": {
+  "de": "Kann ich eine Aufgabe eintragen, die nur einmal anfällt?",
+  "pl": "Czy mogę dodać zadanie, które trzeba zrobić tylko raz?",
+  "nl": "Kan ik een klusje toevoegen dat maar één keer hoeft?"
+ },
+ "Yes. When you add a chore, choose \"Just once\" and pick the day. It stays on the list until it is done, and then it is gone. If it is for several children, you decide whether each of them does it or whoever does it first.": {
+  "de": "Ja. Wähle beim Hinzufügen „Einmalig“ und den Tag. Die Aufgabe bleibt auf der Liste, bis sie erledigt ist, und ist dann weg. Ist sie für mehrere Kinder, entscheidest du, ob jedes Kind sie macht oder nur das, das zuerst fertig ist.",
+  "pl": "Tak. Dodając zadanie, wybierz „Jednorazowo” i dzień. Zostaje na liście, dopóki nie jest zrobione, a potem znika. Jeśli jest dla kilkorga dzieci, decydujesz, czy robi je każde z nich, czy to, które będzie pierwsze.",
+  "nl": "Ja. Kies bij het toevoegen ‘Eenmalig’ en de dag. Het klusje blijft op de lijst tot het klaar is en verdwijnt dan. Is het voor meer kinderen, dan bepaal jij of elk kind het doet of alleen wie het eerst klaar is."
+ },
+ "What does \"Up for grabs\" mean?": {
+  "de": "Was bedeutet „Wer macht’s?“?",
+  "pl": "Co oznacza „Kto chętny?”",
+  "nl": "Wat betekent ‘Wie doet het?’"
+ },
+ "The chore is on several children's lists, and the first to have done it gets the stars. Once one of them ticks it, the others can see who has done it. If a grown-up taps \"Not yet\", it is open to everyone again.": {
+  "de": "Die Aufgabe steht bei mehreren Kindern auf der Liste, und wer zuerst fertig ist, bekommt die Sterne. Hakt ein Kind sie ab, sehen die anderen, wer sie gemacht hat. Tippt ein Erwachsener auf „Noch nicht“, ist sie wieder für alle offen.",
+  "pl": "Zadanie jest na liście kilkorga dzieci, a kto zrobi je pierwszy, dostaje gwiazdki. Gdy jedno z nich je odhaczy, pozostałe widzą, kto to zrobił. Jeśli dorosły stuknie „Jeszcze nie”, zadanie znów jest dostępne dla wszystkich.",
+  "nl": "Het klusje staat bij meer kinderen op de lijst, en wie het eerst klaar is, krijgt de sterren. Vinkt een kind het af, dan zien de anderen wie het heeft gedaan. Tikt een volwassene op ‘Nog niet’, dan is het weer voor iedereen."
+ },
+ "Can I put a past day right, or skip a chore once?": {
+  "de": "Kann ich einen vergangenen Tag berichtigen oder eine Aufgabe einmal ausfallen lassen?",
+  "pl": "Czy mogę poprawić miniony dzień albo raz pominąć zadanie?",
+  "nl": "Kan ik een dag achteraf verbeteren of een klusje één keer overslaan?"
+ },
+ "Yes, on a tablet or in a wide browser window. Open \"Week\" on the grown-ups' side and tap a circle. On a past day that marks the chore as done, or takes it back along with its stars. On a coming day it leaves the chore out just that once.": {
+  "de": "Ja, auf einem Tablet oder in einem breiten Browserfenster. Öffne bei den Erwachsenen „Woche“ und tippe auf einen Kreis. An einem vergangenen Tag gilt die Aufgabe dann als erledigt, oder sie wird samt Sternen zurückgenommen. An einem kommenden Tag fällt sie nur dieses eine Mal aus.",
+  "pl": "Tak, na tablecie albo w szerokim oknie przeglądarki. W widoku dorosłych otwórz „Tydzień” i stuknij kółko. W minionym dniu oznacza to zadanie jako zrobione albo cofa je razem z gwiazdkami. W nadchodzącym dniu pomija zadanie tylko ten jeden raz.",
+  "nl": "Ja, op een tablet of in een breed browservenster. Open bij de volwassenen ‘Week’ en tik op een rondje. Op een dag die voorbij is, geldt het klusje dan als gedaan, of het wordt met de sterren teruggenomen. Op een dag die nog komt, wordt het klusje alleen die ene keer overgeslagen."
+ },
+ "How does holiday mode work?": {
+  "de": "Wie funktioniert der Ferienmodus?",
+  "pl": "Jak działa tryb wakacyjny?",
+  "nl": "Hoe werkt de vakantiemodus?"
+ },
+ "Open \"Family and settings\", then \"Holiday mode\", and choose the first and last day. Tick the chores that carry on, and add chores and rewards that are only for the holidays. It starts and ends by itself, at midnight. Holiday rewards end on the last day, everybody keeps their stars, and your lists are there again next time.": {
+  "de": "Öffne „Familie und Einstellungen“ und dann „Ferienmodus“ und wähle den ersten und den letzten Tag. Hake die Aufgaben an, die weiterlaufen, und füge Aufgaben und Belohnungen nur für die Ferien hinzu. Er beginnt und endet von selbst, um Mitternacht. Ferienbelohnungen enden am letzten Tag, alle behalten ihre Sterne, und deine Listen sind beim nächsten Mal wieder da.",
+  "pl": "Otwórz „Rodzina i ustawienia”, potem „Tryb wakacyjny” i wybierz pierwszy i ostatni dzień. Zaznacz zadania, które zostają, i dodaj zadania i nagrody tylko na wakacje. Tryb włącza się i wyłącza sam, o północy. Nagrody wakacyjne kończą się ostatniego dnia, wszyscy zachowują gwiazdki, a listy czekają na następny raz.",
+  "nl": "Open ‘Gezin en instellingen’ en dan ‘Vakantiemodus’ en kies de eerste en de laatste dag. Vink aan welke klusjes doorgaan en voeg klusjes en beloningen toe voor alleen de vakantie. Die begint en eindigt vanzelf, om middernacht. Vakantiebeloningen stoppen op de laatste dag, iedereen houdt zijn sterren en je lijsten staan er de volgende keer weer."
+ },
+ "On a grown-up's phone, tap the child's name on the Dash screen, then \"Phone or tablet\". A code appears. On the child's device, open Familate, choose to join a family with a code, and scan or type it. Each code works once and lasts 24 hours.": {
+  "de": "Tippe auf dem Handy eines Erwachsenen in der Übersicht auf den Namen des Kindes und dann auf „Handy oder Tablet“. Ein Code erscheint. Öffne Familate auf dem Gerät des Kindes, wähle, dass du einer Familie mit einem Code beitrittst, und scanne den Code oder tippe ihn ein. Jeder Code gilt einmal und 24 Stunden lang.",
+  "pl": "Na telefonie dorosłego stuknij na Pulpicie imię dziecka, a potem „Telefon lub tablet”. Pojawi się kod. Na urządzeniu dziecka otwórz Familate, wybierz dołączenie do rodziny kodem i zeskanuj go albo wpisz. Każdy kod działa raz i jest ważny 24 godziny.",
+  "nl": "Tik op de telefoon van een volwassene in het Overzicht op de naam van het kind en dan op ‘Telefoon of tablet’. Er verschijnt een code. Open Familate op het apparaat van het kind, kies ervoor om met een code bij een gezin te komen en scan de code of typ hem in. Elke code werkt één keer en is 24 uur geldig."
+ },
+ "How do I connect a child's own phone or tablet?": {
+  "de": "Wie verbinde ich das eigene Handy oder Tablet eines Kindes?",
+  "pl": "Jak połączyć własny telefon lub tablet dziecka?",
+  "nl": "Hoe verbind ik de eigen telefoon of tablet van een kind?"
+ },
+ "On the tablet, open Familate and choose to use it as a family screen. Scan or type the code from the phone.": {
+  "de": "Öffne Familate auf dem Tablet und wähle, dass du es als Familienbildschirm nutzen möchtest. Scanne den Code vom Handy oder tippe ihn ein.",
+  "pl": "Na tablecie otwórz Familate i wybierz, że ma być ekranem rodzinnym. Zeskanuj lub wpisz kod z telefonu.",
+  "nl": "Open Familate op de tablet en kies ervoor om hem als gezinsscherm te gebruiken. Scan of typ de code van de telefoon."
+ },
+ "Only a grown-up with full access can add or remove a screen. A family screen gets no notifications. A tablet that belongs to one child joins with that child's own code instead, and shows their chores and rewards side by side.": {
+  "de": "Nur Erwachsene mit vollem Zugriff können einen Bildschirm hinzufügen oder entfernen. Ein Familienbildschirm bekommt keine Mitteilungen. Ein Tablet, das nur einem Kind gehört, tritt mit dem eigenen Code dieses Kindes bei und zeigt dessen Aufgaben und Belohnungen nebeneinander.",
+  "pl": "Ekran może dodać lub usunąć tylko dorosły z pełnym dostępem. Ekran rodzinny nie dostaje powiadomień. Tablet, który należy do jednego dziecka, dołącza za pomocą kodu tego dziecka i pokazuje jego zadania i nagrody obok siebie.",
+  "nl": "Alleen een volwassene met volledige toegang kan een scherm toevoegen of verwijderen. Een gezinsscherm krijgt geen meldingen. Een tablet van één kind doet mee met de eigen code van dat kind en toont de klusjes en beloningen naast elkaar."
  }
 }
