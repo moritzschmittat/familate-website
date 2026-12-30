@@ -1658,5 +1658,90 @@
   "de": "Die Aufgabe steht bei mehreren Kindern auf der Liste, und wer zuerst fertig ist, bekommt die Sterne. Hakt ein Kind sie ab, sehen die anderen, wer sie gemacht hat. Tippt ein Erwachsener auf „Noch nicht“, entscheidet er, wer sie fertig macht: dasselbe Kind, bis Mitternacht, oder alle.",
   "pl": "Zadanie jest na liście kilkorga dzieci, a kto zrobi je pierwszy, dostaje gwiazdki. Gdy jedno z nich je odhaczy, pozostałe widzą, kto to zrobił. Jeśli dorosły stuknie „Jeszcze nie”, wybiera, kto je dokończy: to samo dziecko, do północy, albo wszyscy.",
   "nl": "Het klusje staat bij meer kinderen op de lijst, en wie het eerst klaar is, krijgt de sterren. Vinkt een kind het af, dan zien de anderen wie het heeft gedaan. Tikt een volwassene op ‘Nog niet’, dan kiest die wie het afmaakt: hetzelfde kind, tot middernacht, of iedereen."
+ },
+ "Add a chore": {
+  "de": "Aufgabe anlegen",
+  "pl": "Dodaj zadanie",
+  "nl": "Klusje toevoegen"
+ },
+ "Say what needs doing, how many stars it is worth and who it is for.": {
+  "de": "Was ist zu tun, wie viele Sterne gibt es dafür und für wen ist es?",
+  "pl": "Co jest do zrobienia, ile gwiazdek jest warte i dla kogo?",
+  "nl": "Wat moet er gebeuren, hoeveel sterren levert het op en voor wie is het?"
+ },
+ "Your child ticks it off": {
+  "de": "Dein Kind hakt ab",
+  "pl": "Dziecko odhacza",
+  "nl": "Je kind vinkt af"
+ },
+ "When it is done, Mia taps the circle. You get a notification.": {
+  "de": "Ist alles erledigt, tippt Mia auf den Kreis. Du bekommst eine Mitteilung.",
+  "pl": "Gdy wszystko gotowe, Mia stuka w kółko. Dostajesz powiadomienie.",
+  "nl": "Is het klaar, dan tikt Mia op het rondje. Jij krijgt een melding."
+ },
+ "You approve": {
+  "de": "Du bestätigst",
+  "pl": "Ty zatwierdzasz",
+  "nl": "Jij keurt goed"
+ },
+ "No stars without your OK. Not quite there? Tap \"Not yet\".": {
+  "de": "Ohne dein OK gibt es keine Sterne. Fehlt noch etwas? Tippe auf „Noch nicht“.",
+  "pl": "Bez twojej zgody nie ma gwiazdek. Czegoś brakuje? Stuknij „Jeszcze nie”.",
+  "nl": "Zonder jouw oké geen sterren. Nog niet helemaal klaar? Tik op ‘Nog niet’."
+ },
+ "Mia gets her 3 stars. Three more and she can pick the film.": {
+  "de": "Mia bekommt 3 Sterne. Noch drei, und sie darf den Film wählen.",
+  "pl": "Mia dostaje swoje 3 gwiazdki. Jeszcze trzy i wybierze film.",
+  "nl": "Mia krijgt haar 3 sterren. Nog drie en ze mag de film kiezen."
+ },
+ "Tidying the bedroom": {
+  "de": "Zimmer aufräumen",
+  "pl": "Sprzątanie pokoju",
+  "nl": "Kamer opruimen"
+ },
+ "Waiting for a grown-up": {
+  "de": "Wartet auf einen Erwachsenen",
+  "pl": "Czeka na dorosłego",
+  "nl": "Wacht op een volwassene"
+ },
+ "Mia has finished": {
+  "de": "Mia ist fertig",
+  "pl": "Mia: zrobione",
+  "nl": "Mia is klaar"
+ },
+ "Not yet": {
+  "de": "Noch nicht",
+  "pl": "Jeszcze nie",
+  "nl": "Nog niet"
+ },
+ "Approve": {
+  "de": "Bestätigen",
+  "pl": "Zatwierdź",
+  "nl": "Goedkeuren"
+ },
+ "Movie night pick": {
+  "de": "Film für den Filmabend wählen",
+  "pl": "Wybór filmu na wieczór filmowy",
+  "nl": "Film kiezen voor de filmavond"
+ },
+ "27 of 30": {
+  "de": "27 von 30",
+  "pl": "27 z 30",
+  "nl": "27 van 30"
+ },
+ "Mia": {
+  "de": "Mia",
+  "pl": "Mia",
+  "nl": "Mia"
+ },
+ "M": {
+  "de": "M",
+  "pl": "M",
+  "nl": "M"
+ },
+ "+3": {
+  "de": "+3",
+  "pl": "+3",
+  "nl": "+3"
  }
 }

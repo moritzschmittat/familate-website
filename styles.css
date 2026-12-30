@@ -92,7 +92,28 @@ section > .wrap > h2 { font-size: clamp(30px, 4.2vw, 44px); color: var(--white);
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .steps li { counter-increment: step; padding: 22px; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; align-items: center; }
 .steps h3 { font-size: 19px; line-height: 1.2; }
-.steps img { grid-column: 1 / -1; margin-top: 16px; width: 100%; border-radius: 16px; border: 1px solid var(--line); }
+/* step pictures */
+.steps p { grid-column: 1 / -1; margin-top: 12px; font-size: 16px; line-height: 1.4; }
+.mini { grid-column: 1 / -1; margin-top: 16px; padding: 16px; border-radius: 16px; background: var(--violet); display: grid; align-items: center; min-height: 136px; }
+.mini > div { background: var(--white); border-radius: 14px; padding: 14px; display: grid; gap: 12px; }
+.ui { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ui.sub { justify-content: space-between; flex-wrap: wrap; }
+.ui svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.ui svg.st { fill: var(--amber); stroke: none; }
+.ui .nm { flex: 1; min-width: 0; font-weight: 700; font-size: 15px; line-height: 1.25; }
+.ui small { display: block; margin-top: 2px; font-weight: 400; font-size: 13px; color: var(--muted); text-wrap: balance; }
+.ui .ic { flex: none; width: 38px; height: 38px; border-radius: 11px; background: var(--amber); display: grid; place-items: center; }
+.ui .av { flex: none; width: 34px; height: 34px; border-radius: 17px; background: #ff5d6c; display: grid; place-items: center; font: 700 15px 'Outfit', sans-serif; }
+.ui .who .av { width: 24px; height: 24px; font-size: 12px; }
+.ui .who { display: flex; align-items: center; gap: 7px; padding: 4px 12px 4px 5px; border-radius: 18px; background: #dcf5e4; border: 2px solid var(--green); font-weight: 700; font-size: 14px; }
+.ui .stars, .ui .stars i { display: flex; gap: 2px; }
+.ui .stars i .st { fill: #d3d0dd; }
+.ui .ring { flex: none; width: 32px; height: 32px; border-radius: 16px; background: var(--amber); display: grid; place-items: center; }
+.ui .bt { flex: 1; text-align: center; padding: 9px 6px; border-radius: 11px; background: var(--grey); font: 600 15px 'Outfit', sans-serif; }
+.ui .bt.yes { background: var(--green); color: var(--white); }
+.ui .plus { display: flex; align-items: center; gap: 4px; font: 700 17px 'Outfit', sans-serif; }
+.ui .track { flex: 1; height: 8px; border-radius: 4px; background: var(--line); }
+.ui .track span { display: block; width: 90%; height: 8px; border-radius: 4px; background: var(--amber); }
 .steps li::before { content: counter(step); display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 20px; background: var(--amber); color: var(--ink); font: 700 21px 'Outfit', sans-serif; }
 
 .trio { margin-top: 36px; padding: 44px; display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: center; gap: 40px; }
@@ -165,7 +186,18 @@ tr:last-child td { border-bottom: 0; }
 
 /* Beside the film: the film's width is worked out so that two rows of steps end level with its bottom edge. */
 @media (min-width: 901px) {
-  .how { grid-template-columns: calc(43.6px + 31.51%) minmax(0, 1fr); }
+  .how { grid-template-columns: calc(43.6px + 31.51%) minmax(0, 1fr); align-items: stretch; }
+  .how .video { align-self: start; }
+  .mini { align-self: stretch; }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .mini { padding: 10px; }
+  .ui .ic { display: none; }
+  .ui .nm, .ui .bt { font-size: 14px; }
+}
+@media (min-width: 901px) {
+  .how .steps { grid-auto-rows: 1fr; }
+  .how .steps li { grid-template-rows: auto auto 1fr; }
   .how .steps h3 { white-space: nowrap; }
 }
 @media (min-width: 901px) and (max-width: 1150px) {
