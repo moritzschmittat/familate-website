@@ -364,21 +364,6 @@
   "pl": "Pulpit dorosłego w Familate. Mia posprzątała pokój, a Leo rozładował zmywarkę. Przy każdym zadaniu są przyciski „Jeszcze nie” i „Zatwierdź”.",
   "nl": "Het Overzicht van een volwassene in Familate. Mia heeft haar kamer opgeruimd en Leo de vaatwasser uitgeruimd. Bij elk klusje staan de knoppen ‘Nog niet’ en ‘Goedkeuren’."
  },
- "The Familate film": {
-  "de": "Der Film zu Familate",
-  "pl": "Film o Familate",
-  "nl": "De film over Familate"
- },
- "Adding a chore: three stars, for Mia, Leo and Ava.": {
-  "de": "Eine Aufgabe anlegen: drei Sterne, für Mia, Leo und Ava.",
-  "pl": "Dodawanie zadania: trzy gwiazdki, dla Mii, Leo i Avy.",
-  "nl": "Een klusje toevoegen: drie sterren, voor Mia, Leo en Ava."
- },
- "A child's list for today. Emptying the dishwasher and doing homework each have a circle to tick.": {
-  "de": "Die Liste eines Kindes für heute. „Spülmaschine ausräumen“ und „Hausaufgaben machen“ haben je einen Kreis zum Abhaken.",
-  "pl": "Lista dziecka na dziś. „Rozładowywanie zmywarki” i „Odrabianie lekcji” mają kółko do odhaczenia.",
-  "nl": "De lijst van een kind voor vandaag. ‘Vaatwasser uitruimen’ en ‘Huiswerk maken’ hebben elk een rondje om af te vinken."
- },
  "Mia has finished tidying the bedroom. The grown-up can tap Not yet or Approve.": {
   "de": "Mia hat ihr Zimmer aufgeräumt. Der Erwachsene kann auf „Noch nicht“ oder „Bestätigen“ tippen.",
   "pl": "Mia posprzątała pokój. Dorosły może stuknąć „Jeszcze nie” albo „Zatwierdź”.",
@@ -1419,24 +1404,9 @@
   "pl": "Familate: zadanie zrobione, gwiazdki zdobyte, nagroda odebrana",
   "nl": "Familate: klusje klaar, sterren verdiend, beloning binnen"
  },
- "Set up in minutes": {
-  "de": "Schnell eingerichtet",
-  "pl": "Szybki start",
-  "nl": "Zo ingesteld"
- },
- "Children tick off chores": {
-  "de": "Kinder haken ab",
-  "pl": "Dzieci odhaczają",
-  "nl": "Kinderen vinken af"
- },
- "A grown-up approves": {
-  "de": "Erwachsene bestätigen",
-  "pl": "Dorosły zatwierdza",
-  "nl": "Volwassene keurt goed"
- },
  "Stars become rewards": {
   "de": "Belohnung aussuchen",
-  "pl": "Gwiazdki dają nagrody",
+  "pl": "Pora na nagrodę",
   "nl": "Beloning kiezen"
  },
  "Familate: star chart and chore chart app for kids aged 6 to 12": {
@@ -1689,26 +1659,6 @@
   "pl": "Bez twojej zgody nie ma gwiazdek. Czegoś brakuje? Stuknij „Jeszcze nie”.",
   "nl": "Zonder jouw oké geen sterren. Nog niet helemaal klaar? Tik op ‘Nog niet’."
  },
- "Mia gets her 3 stars. Three more and she can pick the film.": {
-  "de": "Mia bekommt 3 Sterne. Noch drei, und sie darf den Film wählen.",
-  "pl": "Mia dostaje swoje 3 gwiazdki. Jeszcze trzy i wybierze film.",
-  "nl": "Mia krijgt haar 3 sterren. Nog drie en ze mag de film kiezen."
- },
- "Tidying the bedroom": {
-  "de": "Zimmer aufräumen",
-  "pl": "Sprzątanie pokoju",
-  "nl": "Kamer opruimen"
- },
- "Waiting for a grown-up": {
-  "de": "Wartet auf einen Erwachsenen",
-  "pl": "Czeka na dorosłego",
-  "nl": "Wacht op een volwassene"
- },
- "Mia has finished": {
-  "de": "Mia ist fertig",
-  "pl": "Mia: zrobione",
-  "nl": "Mia is klaar"
- },
  "Not yet": {
   "de": "Noch nicht",
   "pl": "Jeszcze nie",
@@ -1719,29 +1669,29 @@
   "pl": "Zatwierdź",
   "nl": "Goedkeuren"
  },
- "Movie night pick": {
-  "de": "Film für den Filmabend wählen",
-  "pl": "Wybór filmu na wieczór filmowy",
-  "nl": "Film kiezen voor de filmavond"
+ "The stars add up. Six more and Mia can pick the film.": {
+  "de": "Die Sterne sammeln sich. Noch sechs, dann darf Mia den Film wählen.",
+  "pl": "Gwiazdki się sumują. Jeszcze sześć i Mia wybierze film.",
+  "nl": "De sterren tellen op. Nog zes en Mia mag de film kiezen."
  },
- "27 of 30": {
-  "de": "27 von 30",
-  "pl": "27 z 30",
-  "nl": "27 van 30"
+ "The New chore screen. The chore is called Tidying the bedroom, is worth three stars and is for Mia, Leo and Ava.": {
+  "de": "Eine neue Aufgabe: „Zimmer aufräumen“ bringt drei Sterne und ist für Mia, Leo und Ava.",
+  "pl": "Nowe zadanie: „Sprzątanie pokoju” jest warte trzy gwiazdki i jest dla Mii, Leo i Avy.",
+  "nl": "Een nieuw klusje: ‘Kamer opruimen’ levert drie sterren op en is voor Mia, Leo en Ava."
  },
- "Mia": {
-  "de": "Mia",
-  "pl": "Mia",
-  "nl": "Mia"
+ "Mia's chores for today. Tidying the bedroom is waiting for a grown-up.": {
+  "de": "Mias Aufgaben für heute. „Zimmer aufräumen“ wartet auf einen Erwachsenen.",
+  "pl": "Zadania Mii na dziś. „Sprzątanie pokoju” czeka na dorosłego.",
+  "nl": "De klusjes van Mia voor vandaag. ‘Kamer opruimen’ wacht op een volwassene."
  },
- "M": {
-  "de": "M",
-  "pl": "M",
-  "nl": "M"
+ "Watch the film": {
+  "de": "Film ansehen",
+  "pl": "Obejrzyj film",
+  "nl": "Bekijk de film"
  },
- "+3": {
-  "de": "+3",
-  "pl": "+3",
-  "nl": "+3"
+ "Close": {
+  "de": "Schließen",
+  "pl": "Zamknij",
+  "nl": "Sluiten"
  }
 }
