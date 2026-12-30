@@ -1614,11 +1614,6 @@
   "pl": "Co oznacza „Kto chętny?”",
   "nl": "Wat betekent ‘Wie doet het?’"
  },
- "The chore is on several children's lists, and the first to have done it gets the stars. Once one of them ticks it, the others can see who has done it. If a grown-up taps \"Not yet\", it is open to everyone again.": {
-  "de": "Die Aufgabe steht bei mehreren Kindern auf der Liste, und wer zuerst fertig ist, bekommt die Sterne. Hakt ein Kind sie ab, sehen die anderen, wer sie gemacht hat. Tippt ein Erwachsener auf „Noch nicht“, ist sie wieder für alle offen.",
-  "pl": "Zadanie jest na liście kilkorga dzieci, a kto zrobi je pierwszy, dostaje gwiazdki. Gdy jedno z nich je odhaczy, pozostałe widzą, kto to zrobił. Jeśli dorosły stuknie „Jeszcze nie”, zadanie znów jest dostępne dla wszystkich.",
-  "nl": "Het klusje staat bij meer kinderen op de lijst, en wie het eerst klaar is, krijgt de sterren. Vinkt een kind het af, dan zien de anderen wie het heeft gedaan. Tikt een volwassene op ‘Nog niet’, dan is het weer voor iedereen."
- },
  "Can I put a past day right, or skip a chore once?": {
   "de": "Kann ich einen vergangenen Tag berichtigen oder eine Aufgabe einmal ausfallen lassen?",
   "pl": "Czy mogę poprawić miniony dzień albo raz pominąć zadanie?",
@@ -1658,5 +1653,10 @@
   "de": "Nur Erwachsene mit vollem Zugriff können einen Bildschirm hinzufügen oder entfernen. Ein Familienbildschirm bekommt keine Mitteilungen. Ein Tablet, das nur einem Kind gehört, tritt mit dem eigenen Code dieses Kindes bei und zeigt dessen Aufgaben und Belohnungen nebeneinander.",
   "pl": "Ekran może dodać lub usunąć tylko dorosły z pełnym dostępem. Ekran rodzinny nie dostaje powiadomień. Tablet, który należy do jednego dziecka, dołącza za pomocą kodu tego dziecka i pokazuje jego zadania i nagrody obok siebie.",
   "nl": "Alleen een volwassene met volledige toegang kan een scherm toevoegen of verwijderen. Een gezinsscherm krijgt geen meldingen. Een tablet van één kind doet mee met de eigen code van dat kind en toont de klusjes en beloningen naast elkaar."
+ },
+ "The chore is on several children's lists, and the first to have done it gets the stars. Once one of them ticks it, the others can see who has done it. If a grown-up taps \"Not yet\", they choose who can finish it: the same child, until midnight, or everyone.": {
+  "de": "Die Aufgabe steht bei mehreren Kindern auf der Liste, und wer zuerst fertig ist, bekommt die Sterne. Hakt ein Kind sie ab, sehen die anderen, wer sie gemacht hat. Tippt ein Erwachsener auf „Noch nicht“, entscheidet er, wer sie fertig macht: dasselbe Kind, bis Mitternacht, oder alle.",
+  "pl": "Zadanie jest na liście kilkorga dzieci, a kto zrobi je pierwszy, dostaje gwiazdki. Gdy jedno z nich je odhaczy, pozostałe widzą, kto to zrobił. Jeśli dorosły stuknie „Jeszcze nie”, wybiera, kto je dokończy: to samo dziecko, do północy, albo wszyscy.",
+  "nl": "Het klusje staat bij meer kinderen op de lijst, en wie het eerst klaar is, krijgt de sterren. Vinkt een kind het af, dan zien de anderen wie het heeft gedaan. Tikt een volwassene op ‘Nog niet’, dan kiest die wie het afmaakt: hetzelfde kind, tot middernacht, of iedereen."
  }
 }
