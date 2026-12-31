@@ -519,11 +519,6 @@
   "pl": "Co robi „Jeszcze nie”?",
   "nl": "Wat doet ‘Nog niet’?"
  },
- "It sends the chore back to the child's list without stars, so they can finish it and tick it again.": {
-  "de": "Die Aufgabe geht ohne Sterne zurück auf die Liste des Kindes. Es kann sie zu Ende bringen und noch einmal abhaken.",
-  "pl": "Zadanie wraca na listę dziecka bez gwiazdek, więc dziecko może je dokończyć i odhaczyć ponownie.",
-  "nl": "Het klusje gaat zonder sterren terug naar de lijst van het kind, dat het kan afmaken en opnieuw kan afvinken."
- },
  "A chore was ticked by mistake. Can it be undone?": {
   "de": "Eine Aufgabe wurde aus Versehen abgehakt. Lässt sich das rückgängig machen?",
   "pl": "Zadanie zostało odhaczone przez pomyłkę. Czy można to cofnąć?",
@@ -684,11 +679,6 @@
   "pl": "Polityka prywatności",
   "nl": "Privacybeleid"
  },
- "Last updated 27 December 2026": {
-  "de": "Zuletzt aktualisiert am 27. Dezember 2026",
-  "pl": "Ostatnia aktualizacja: 27 grudnia 2026",
-  "nl": "Laatst bijgewerkt op 27 december 2026"
- },
  "Who we are": {
   "de": "Wer wir sind",
   "pl": "Kim jesteśmy",
@@ -838,11 +828,6 @@
   "de": "Von Erwachsenen eingegeben; Kinder haken Aufgaben ab und wählen Belohnungen aus",
   "pl": "Wpisane przez dorosłych; dzieci odhaczają zadania i wybierają nagrody",
   "nl": "Ingevoerd door volwassenen; kinderen vinken klusjes af en kiezen beloningen"
- },
- "A short note a grown-up can add when approving a chore, and that grown-up's last five notes, offered again next time": {
-  "de": "Eine kurze Notiz, die ein Erwachsener beim Bestätigen schreiben kann, und die letzten fünf Notizen dieses Erwachsenen, die beim nächsten Mal vorgeschlagen werden",
-  "pl": "Krótka notatka, którą dorosły może dodać przy zatwierdzaniu zadania, oraz pięć ostatnich notatek tego dorosłego, podpowiadanych następnym razem",
-  "nl": "Een kort berichtje dat een volwassene bij het goedkeuren kan toevoegen, en de laatste vijf berichtjes van die volwassene, die de volgende keer weer worden aangeboden"
  },
  "A sign-in record and, for a phone joined with a code, an anonymous identifier": {
   "de": "Ein Anmeldeeintrag und, bei einem mit Code verbundenen Handy, eine anonyme Kennung",
@@ -1213,11 +1198,6 @@
   "de": "7 Tage. Ältere Einträge werden zu einer einzigen Sternesumme („Übertrag“) zusammengefasst. Eine abgehakte Aufgabe, auf die kein Erwachsener geantwortet hat, bleibt 30 Tage",
   "pl": "7 dni. Starsze wpisy łączymy w jedną sumę gwiazdek „z wcześniej”. Odhaczone zadanie, na które nie odpowiedział żaden dorosły, przechowujemy 30 dni",
   "nl": "7 dagen. Oudere regels worden samengevoegd tot één totaal aan sterren (‘overgenomen van eerder’). Een afgevinkt klusje waarop geen volwassene heeft gereageerd, bewaren we 30 dagen"
- },
- "A grown-up's last five notes": {
-  "de": "Die letzten fünf Notizen eines Erwachsenen",
-  "pl": "Pięć ostatnich notatek dorosłego",
-  "nl": "De laatste vijf berichtjes van een volwassene"
  },
  "Until that grown-up removes them or leaves the family": {
   "de": "Bis dieser Erwachsene sie entfernt oder die Familie verlässt",
@@ -1693,5 +1673,25 @@
   "de": "Schließen",
   "pl": "Zamknij",
   "nl": "Sluiten"
+ },
+ "Last updated 31 December 2026": {
+  "de": "Zuletzt aktualisiert am 31. Dezember 2026",
+  "pl": "Ostatnia aktualizacja: 31 grudnia 2026",
+  "nl": "Laatst bijgewerkt op 31 december 2026"
+ },
+ "A short note a grown-up can add when approving a chore or sending it back, and that grown-up's last five notes of each kind, offered again next time": {
+  "de": "Eine kurze Notiz, die ein Erwachsener schreiben kann, wenn er eine Aufgabe bestätigt oder zurückgibt, und die jeweils letzten fünf Notizen dieses Erwachsenen, die beim nächsten Mal vorgeschlagen werden",
+  "pl": "Krótka notatka, którą dorosły może dodać przy zatwierdzaniu lub odsyłaniu zadania, oraz po pięć ostatnich notatek każdego rodzaju tego dorosłego, podpowiadanych następnym razem",
+  "nl": "Een kort berichtje dat een volwassene kan toevoegen bij het goedkeuren of terugsturen van een klusje, en van elke soort de laatste vijf berichtjes van die volwassene, die de volgende keer weer worden aangeboden"
+ },
+ "A grown-up's last five notes of each kind": {
+  "de": "Die jeweils letzten fünf Notizen eines Erwachsenen",
+  "pl": "Po pięć ostatnich notatek każdego rodzaju dorosłego",
+  "nl": "Van elke soort de laatste vijf berichtjes van een volwassene"
+ },
+ "It sends the chore back to the child's list without stars, so they can finish it and tick it again. You can add a short note on what is still missing, which the child then sees on the chore.": {
+  "de": "Die Aufgabe geht ohne Sterne zurück auf die Liste des Kindes. Es kann sie zu Ende bringen und noch einmal abhaken. Du kannst kurz dazuschreiben, was noch fehlt. Das sieht dein Kind dann bei der Aufgabe.",
+  "pl": "Zadanie wraca na listę dziecka bez gwiazdek, więc dziecko może je dokończyć i odhaczyć ponownie. Możesz krótko dopisać, czego jeszcze brakuje. Dziecko zobaczy to przy zadaniu.",
+  "nl": "Het klusje gaat zonder sterren terug naar de lijst van het kind, dat het kan afmaken en opnieuw kan afvinken. Je kunt er kort bij zetten wat er nog ontbreekt. Je kind ziet dat dan bij het klusje."
  }
 }
