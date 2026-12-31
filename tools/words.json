@@ -59,10 +59,10 @@
   "pl": "Wspólne odliczanie",
   "nl": "Samen aftellen"
  },
- "Bedrooms tidy before dinner? A grown-up starts a countdown. It ticks down on the phones of everyone it is for, on the lock screen too.": {
-  "de": "Zimmer aufräumen vor dem Abendessen? Ein Erwachsener startet einen Countdown. Er läuft auf den Handys aller, für die er gedacht ist, auch auf dem Sperrbildschirm.",
-  "pl": "Pokój posprzątany przed kolacją? Dorosły włącza odliczanie. Widać je na telefonach wszystkich, których dotyczy, także na ekranie blokady.",
-  "nl": "Kamers opgeruimd voor het eten? Een volwassene start een timer. Die telt af op de telefoon van iedereen voor wie hij bedoeld is, ook op het vergrendelscherm."
+ "Bedrooms tidy before dinner? A grown-up starts a countdown. It ticks down on the devices of everyone it is for, on the lock screen too.": {
+  "de": "Zimmer aufräumen vor dem Abendessen? Ein Erwachsener startet einen Countdown. Er läuft auf den Geräten aller, für die er gedacht ist, auch auf dem Sperrbildschirm.",
+  "pl": "Pokój posprzątany przed kolacją? Dorosły włącza odliczanie. Widać je na urządzeniach wszystkich, których dotyczy, także na ekranie blokady.",
+  "nl": "Kamers opgeruimd voor het eten? Een volwassene start een timer. Die telt af op de apparaten van iedereen voor wie hij bedoeld is, ook op het vergrendelscherm."
  },
  "Friendly reminders": {
   "de": "Freundliche Erinnerungen",
@@ -89,10 +89,10 @@
   "pl": "Ekran rodzinny w kuchni",
   "nl": "Een gezinsscherm in de keuken"
  },
- "Turn a spare tablet into a family screen. It shows every child side by side, with today's chores, their stars and what they are saving for.": {
-  "de": "Mach aus einem Tablet, das keiner mehr braucht, einen Familienbildschirm. Er zeigt alle Kinder nebeneinander: die Aufgaben von heute, die Sterne und worauf jedes Kind spart.",
-  "pl": "Zmień nieużywany tablet w ekran rodzinny. Pokazuje wszystkie dzieci obok siebie: dzisiejsze zadania, gwiazdki i to, na co każde z nich zbiera.",
-  "nl": "Maak van een ongebruikte tablet een gezinsscherm. Je ziet alle kinderen naast elkaar: de klusjes van vandaag, hun sterren en waar ze voor sparen."
+ "Turn a spare tablet into a family screen. It shows every child side by side, with today's chores, their stars and what they are saving for. The screen stays on, so a glance is enough.": {
+  "de": "Mach aus einem Tablet, das keiner mehr braucht, einen Familienbildschirm. Er zeigt alle Kinder nebeneinander: die Aufgaben von heute, die Sterne und worauf jedes Kind spart. Der Bildschirm bleibt an, ein Blick genügt.",
+  "pl": "Zmień nieużywany tablet w ekran rodzinny. Pokazuje wszystkie dzieci obok siebie: dzisiejsze zadania, gwiazdki i to, na co każde z nich zbiera. Ekran nie gaśnie, więc wystarczy rzut oka.",
+  "nl": "Maak van een ongebruikte tablet een gezinsscherm. Je ziet alle kinderen naast elkaar: de klusjes van vandaag, hun sterren en waar ze voor sparen. Het scherm blijft aan, dus één blik is genoeg."
  },
  "The whole week, for grown-ups": {
   "de": "Die ganze Woche, für Erwachsene",
@@ -559,10 +559,10 @@
   "pl": "Jak ustawić minutnik?",
   "nl": "Hoe zet ik een timer?"
  },
- "On the Chores or Rewards page, a grown-up taps \"Set a timer\", picks what it is for, how many minutes and which children. It counts down on the phones of those children and of every grown-up, on their lock screens, and on the family screen. Only grown-ups can start or stop a timer.": {
-  "de": "Auf der Seite „Aufgaben“ oder „Belohnungen“ tippt ein Erwachsener auf „Timer stellen“ und wählt aus, wofür er ist, wie viele Minuten er läuft und für welche Kinder. Er läuft auf den Handys dieser Kinder und aller Erwachsenen, auf den Sperrbildschirmen und auf dem Familienbildschirm. Nur Erwachsene können einen Timer starten oder stoppen.",
-  "pl": "Na stronie „Zadania” lub „Nagrody” dorosły stuka „Ustaw minutnik” i wybiera, do czego służy, ile minut trwa i dla których dzieci jest. Odliczanie widać na telefonach tych dzieci i wszystkich dorosłych, na ekranach blokady i na ekranie rodzinnym. Minutnik mogą włączyć i zatrzymać tylko dorośli.",
-  "nl": "Op de pagina ‘Klusjes’ of ‘Beloningen’ tikt een volwassene op ‘Timer zetten’ en kiest waarvoor hij is, hoeveel minuten hij loopt en voor welke kinderen. Hij telt af op de telefoons van die kinderen en van alle volwassenen, op hun vergrendelscherm en op het gezinsscherm. Alleen volwassenen kunnen een timer starten of stoppen."
+ "On the Chores or Rewards page, a grown-up taps \"Set a timer\", picks what it is for, how many minutes and which children. It counts down on the devices of those children and of every grown-up, on their lock screens, and on the family screen. Only grown-ups can start or stop a timer.": {
+  "de": "Auf der Seite „Aufgaben“ oder „Belohnungen“ tippt ein Erwachsener auf „Timer stellen“ und wählt aus, wofür er ist, wie viele Minuten er läuft und für welche Kinder. Er läuft auf den Geräten dieser Kinder und aller Erwachsenen, auf den Sperrbildschirmen und auf dem Familienbildschirm. Nur Erwachsene können einen Timer starten oder stoppen.",
+  "pl": "Na stronie „Zadania” lub „Nagrody” dorosły stuka „Ustaw minutnik” i wybiera, do czego służy, ile minut trwa i dla których dzieci jest. Odliczanie widać na urządzeniach tych dzieci i wszystkich dorosłych, na ekranach blokady i na ekranie rodzinnym. Minutnik mogą włączyć i zatrzymać tylko dorośli.",
+  "nl": "Op de pagina ‘Klusjes’ of ‘Beloningen’ tikt een volwassene op ‘Timer zetten’ en kiest waarvoor hij is, hoeveel minuten hij loopt en voor welke kinderen. Hij telt af op de apparaten van die kinderen en van alle volwassenen, op hun vergrendelscherm en op het gezinsscherm. Alleen volwassenen kunnen een timer starten of stoppen."
  },
  "How do chore reminders work?": {
   "de": "Wie funktionieren Erinnerungen?",
@@ -584,10 +584,10 @@
   "pl": "Jak zmienić język?",
   "nl": "Hoe verander ik de taal?"
  },
- "Familate speaks English, German, Polish and Dutch and follows the language of the phone. To choose another one for Familate only, open the phone's settings, find Familate among the apps and tap \"Language\". Each phone in the family can have its own.": {
-  "de": "Familate spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Handys. Wenn du nur für Familate eine andere möchtest, öffne die Einstellungen des Handys, suche Familate bei den Apps und tippe auf „Sprache“. Jedes Handy in der Familie kann eine eigene haben.",
-  "pl": "Familate jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. Aby wybrać inny język tylko dla Familate, otwórz ustawienia telefonu, znajdź Familate wśród aplikacji i stuknij „Język”. Każdy telefon w rodzinie może mieć własny.",
-  "nl": "Familate is er in het Nederlands, Engels, Duits en Pools en volgt de taal van de telefoon. Wil je alleen voor Familate een andere taal, open dan de instellingen van de telefoon, zoek Familate bij de apps en tik op ‘Taal’. Elke telefoon in het gezin kan een eigen taal hebben."
+ "Familate speaks English, German, Polish and Dutch and follows the language of the device. To choose another one for Familate only, open the device's settings, find Familate among the apps and tap \"Language\". Each device in the family can have its own.": {
+  "de": "Familate spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Geräts. Wenn du nur für Familate eine andere möchtest, öffne die Einstellungen des Geräts, suche Familate bei den Apps und tippe auf „Sprache“. Jedes Gerät in der Familie kann eine eigene haben.",
+  "pl": "Familate jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka urządzenia. Aby wybrać inny język tylko dla Familate, otwórz ustawienia urządzenia, znajdź Familate wśród aplikacji i stuknij „Język”. Każde urządzenie w rodzinie może mieć własny.",
+  "nl": "Familate is er in het Nederlands, Engels, Duits en Pools en volgt de taal van het apparaat. Wil je alleen voor Familate een andere taal, open dan de instellingen van het apparaat, zoek Familate bij de apps en tik op ‘Taal’. Elk apparaat in het gezin kan een eigen taal hebben."
  },
  "How do I set up a family screen on a tablet?": {
   "de": "Wie richte ich einen Familienbildschirm auf einem Tablet ein?",
@@ -1464,10 +1464,10 @@
   "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada i Androida. Za darmo na jednym urządzeniu.",
   "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken klusjes af, een volwassene keurt goed en sterren worden beloningen. Voor iPhone, iPad en Android. Gratis op één apparaat."
  },
- "Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It speaks English, German, Polish and Dutch, following the language of the phone. It is available in the United Kingdom, Germany, Poland and the Netherlands.": {
-  "de": "Ja. Familate gibt es im App Store für iPhone und iPad und bei Google Play für Android-Handys und -Tablets. Eine Familie kann beides mischen, alles bleibt synchronisiert. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Handys. Erhältlich ist sie in Deutschland, Polen, den Niederlanden und Großbritannien.",
-  "pl": "Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka telefonu. Jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii.",
-  "nl": "Ja. Familate staat in de App Store voor iPhone en iPad en in Google Play voor Android-telefoons en -tablets. Binnen één gezin kun je beide gebruiken en alles blijft gelijk. De app is er in het Nederlands, Engels, Duits en Pools en volgt de taal van de telefoon. Hij is verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk."
+ "Yes. Familate is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. One family can mix both, and everything stays in sync between them. It speaks English, German, Polish and Dutch, following the language of the device. It is available in the United Kingdom, Germany, Poland and the Netherlands.": {
+  "de": "Ja. Familate gibt es im App Store für iPhone und iPad und bei Google Play für Android-Handys und -Tablets. Eine Familie kann beides mischen, alles bleibt synchronisiert. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Geräts. Erhältlich ist sie in Deutschland, Polen, den Niederlanden und Großbritannien.",
+  "pl": "Tak. Familate jest w App Store na iPhone'a i iPada oraz w Google Play na telefony i tablety z Androidem. Jedna rodzina może używać obu, a wszystko pozostaje zsynchronizowane. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka urządzenia. Jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii.",
+  "nl": "Ja. Familate staat in de App Store voor iPhone en iPad en in Google Play voor Android-telefoons en -tablets. Binnen één gezin kun je beide gebruiken en alles blijft gelijk. De app is er in het Nederlands, Engels, Duits en Pools en volgt de taal van het apparaat. Hij is verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk."
  },
  "Familate in a web browser on a laptop. Mia has 24 stars, a timer for tidying the bedroom is counting down, and her chores for today are listed below it.": {
   "de": "Familate im Webbrowser auf einem Laptop. Mia hat 24 Sterne, ein Timer zum Zimmeraufräumen läuft herunter, und darunter stehen ihre Aufgaben für heute.",
@@ -1568,11 +1568,6 @@
   "de": "Wie verbinde ich das eigene Handy oder Tablet eines Kindes?",
   "pl": "Jak połączyć własny telefon lub tablet dziecka?",
   "nl": "Hoe verbind ik de eigen telefoon of tablet van een kind?"
- },
- "On the tablet, open Familate and choose to use it as a family screen. Scan or type the code from the phone.": {
-  "de": "Öffne Familate auf dem Tablet und wähle, dass du es als Familienbildschirm nutzen möchtest. Scanne den Code vom Handy oder tippe ihn ein.",
-  "pl": "Na tablecie otwórz Familate i wybierz, że ma być ekranem rodzinnym. Zeskanuj lub wpisz kod z telefonu.",
-  "nl": "Open Familate op de tablet en kies ervoor om hem als gezinsscherm te gebruiken. Scan of typ de code van de telefoon."
  },
  "Only a grown-up with full access can add or remove a screen. A family screen gets no notifications. A tablet that belongs to one child joins with that child's own code instead, and shows their chores and rewards side by side.": {
   "de": "Nur Erwachsene mit vollem Zugriff können einen Bildschirm hinzufügen oder entfernen. Ein Familienbildschirm bekommt keine Mitteilungen. Ein Tablet, das nur einem Kind gehört, tritt mit dem eigenen Code dieses Kindes bei und zeigt dessen Aufgaben und Belohnungen nebeneinander.",
@@ -1728,5 +1723,15 @@
   "de": "Sie bleibt das Sparziel, solange sich dein Kind nichts anderes aussucht, und die Sterne sind sicher. Dein Kind sieht, an welchem Tag sie wieder da ist.",
   "pl": "Nagroda pozostaje celem dziecka, dopóki nie wybierze innej, a gwiazdki są bezpieczne. Dziecko widzi, którego dnia nagroda wróci.",
   "nl": "Het blijft het spaardoel zolang je kind niets anders kiest, en de sterren zijn veilig. Je kind ziet op welke dag de beloning terug is."
+ },
+ "On the tablet, open Familate and scan or type the code from the phone under \"Family screen\".": {
+  "de": "Öffne Familate auf dem Tablet und scanne oder tippe den Code vom Handy unter „Familienbildschirm“ ein.",
+  "pl": "Na tablecie otwórz Familate i zeskanuj lub wpisz kod z telefonu w części „Ekran rodzinny”.",
+  "nl": "Open Familate op de tablet en scan of typ de code van de telefoon onder ‘Gezinsscherm’."
+ },
+ "The screen stays on for as long as Familate is open, so keep the tablet plugged in.": {
+  "de": "Der Bildschirm bleibt an, solange Familate geöffnet ist. Lass das Tablet am besten am Ladekabel.",
+  "pl": "Ekran nie gaśnie, dopóki Familate jest otwarte, więc najlepiej zostaw tablet podłączony do ładowarki.",
+  "nl": "Het scherm blijft aan zolang Familate open is. Laat de tablet dus het liefst aan de oplader."
  }
 }
