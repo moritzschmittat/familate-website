@@ -107,7 +107,7 @@ for page in PAGES:
             # the lines about the other languages must keep pointing at the English page
             s = furniture(s, lang, page)
         s = furniture(s, lang, page)
-        s = re.sub(r'(src|href)="(assets/|styles\.css)', r'\1="/\2', s)
+        s = re.sub(r'(src|href)="(assets/|styles\.css|films\.js)', r'\1="/\2', s)
         s = s.replace('assets/screens/', f'assets/screens/{lang}/').replace('assets/share.png', f'assets/share-{lang}.png')
         s = s.replace('href="/"', f'href="/{lang}/"').replace('href="/#how"', f'href="/{lang}/#how"')
         s = furniture(s, lang, page)
