@@ -274,11 +274,6 @@
   "pl": "Czy dzieci potrzebują własnego telefonu lub adresu e-mail?",
   "nl": "Hebben kinderen een eigen telefoon of e-mailadres nodig?"
  },
- "No. A grown-up adds each child with a name and a colour. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.": {
-  "de": "Nein. Ein Erwachsener fügt jedes Kind mit einem Namen und einer Farbe hinzu. Die ganze Familie kann sich ein Handy oder Tablet teilen, und der Bereich der Erwachsenen ist mit einer PIN geschützt. Ein Kind mit eigenem Handy tritt mit einem Code bei und gibt nie eine E-Mail-Adresse an.",
-  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i wybierając kolor. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail.",
-  "nl": "Nee. Een volwassene voegt elk kind toe met een naam en een kleur. Het hele gezin kan één telefoon of tablet delen en het deel voor volwassenen zit achter een pincode. Een kind met een eigen telefoon doet mee met een code en geeft nooit een e-mailadres op."
- },
  "How do children earn stars?": {
   "de": "Wie verdienen Kinder Sterne?",
   "pl": "Jak dzieci zdobywają gwiazdki?",
@@ -463,11 +458,6 @@
   "de": "Brauchen meine Kinder eine E-Mail-Adresse oder ein Handy?",
   "pl": "Czy moje dzieci potrzebują adresu e-mail lub telefonu?",
   "nl": "Hebben mijn kinderen een e-mailadres of telefoon nodig?"
- },
- "No. A grown-up adds each child with a name and a colour. The whole family can share one phone: each child taps their own name on the \"Who's here?\" screen, and getting back to the grown-ups' side takes a PIN that the grown-up chooses.": {
-  "de": "Nein. Ein Erwachsener fügt jedes Kind mit einem Namen und einer Farbe hinzu. Die ganze Familie kann sich ein Handy teilen: Jedes Kind tippt auf der Seite „Wer ist da?“ auf seinen Namen, und zurück in den Bereich der Erwachsenen geht es nur mit einer PIN, die der Erwachsene festlegt.",
-  "pl": "Nie. Dorosły dodaje każde dziecko, podając imię i wybierając kolor. Cała rodzina może korzystać z jednego telefonu: każde dziecko stuka swoje imię na ekranie „Kto jest tutaj?”, a powrót do części dla dorosłych wymaga PIN-u, który wybiera dorosły.",
-  "nl": "Nee. Een volwassene voegt elk kind toe met een naam en een kleur. Het hele gezin kan één telefoon delen: elk kind tikt op zijn of haar eigen naam op het scherm ‘Wie is er?’, en terug naar het deel voor volwassenen kan alleen met een pincode die de volwassene kiest."
  },
  "How do I change who is using the phone?": {
   "de": "Wie wechsle ich, wer das Handy benutzt?",
@@ -1294,11 +1284,6 @@
   "pl": "Większość rzeczy możesz zrobić samodzielnie w aplikacji, od razu i bez pytania nas.",
   "nl": "De meeste dingen kun je zelf in de app doen, meteen en zonder ons iets te vragen."
  },
- "Change a name or colour: tap the person on the Dash screen.": {
-  "de": "Name oder Farbe ändern: Tippe in der Übersicht auf die Person.",
-  "pl": "Zmiana imienia lub koloru: stuknij osobę na Pulpicie.",
-  "nl": "Een naam of kleur wijzigen: tik in het Overzicht op de persoon."
- },
  "Remove a child, including their stars and history: tap the child, then \"Remove from the family\".": {
   "de": "Ein Kind mit seinen Sternen und seinem Verlauf entfernen: Tippe auf das Kind, dann auf „Aus der Familie entfernen“.",
   "pl": "Usunięcie dziecka z jego gwiazdkami i historią: stuknij dziecko, a potem „Usuń z rodziny”.",
@@ -1514,11 +1499,6 @@
   "pl": "Tryb wakacyjny",
   "nl": "Vakantiemodus"
  },
- "Set the dates, choose which chores carry on and add rewards just for the holidays. When they are over, everything goes back to normal by itself.": {
-  "de": "Daten eintragen, Aufgaben auswählen, die weiterlaufen, und Belohnungen nur für die Ferien hinzufügen. Danach ist von selbst alles wieder wie immer.",
-  "pl": "Ustaw daty, wybierz zadania, które zostają, i dodaj nagrody tylko na wakacje. Gdy się skończą, wszystko samo wraca do normy.",
-  "nl": "Stel de data in, kies welke klusjes doorgaan en voeg beloningen toe voor alleen de vakantie. Daarna gaat alles vanzelf weer gewoon verder."
- },
  "Grown-ups can sign in on the tablet and see each child's week at a glance. A tap puts a day right, or leaves out a chore just that once.": {
   "de": "Erwachsene melden sich auf dem Tablet an und sehen die Woche jedes Kindes auf einen Blick. Ein Tippen berichtigt einen Tag oder lässt eine Aufgabe nur dieses eine Mal ausfallen.",
   "pl": "Dorośli logują się na tablecie i widzą cały tydzień każdego dziecka. Jedno stuknięcie poprawia dzień albo pomija zadanie tylko ten jeden raz.",
@@ -1579,11 +1559,6 @@
   "pl": "Jak działa tryb wakacyjny?",
   "nl": "Hoe werkt de vakantiemodus?"
  },
- "Open \"Family and settings\", then \"Holiday mode\", and choose the first and last day. Tick the chores that carry on, and add chores and rewards that are only for the holidays. It starts and ends by itself, at midnight. Holiday rewards end on the last day, everybody keeps their stars, and your lists are there again next time.": {
-  "de": "Öffne „Familie und Einstellungen“ und dann „Ferienmodus“ und wähle den ersten und den letzten Tag. Hake die Aufgaben an, die weiterlaufen, und füge Aufgaben und Belohnungen nur für die Ferien hinzu. Er beginnt und endet von selbst, um Mitternacht. Ferienbelohnungen enden am letzten Tag, alle behalten ihre Sterne, und deine Listen sind beim nächsten Mal wieder da.",
-  "pl": "Otwórz „Rodzina i ustawienia”, potem „Tryb wakacyjny” i wybierz pierwszy i ostatni dzień. Zaznacz zadania, które zostają, i dodaj zadania i nagrody tylko na wakacje. Tryb włącza się i wyłącza sam, o północy. Nagrody wakacyjne kończą się ostatniego dnia, wszyscy zachowują gwiazdki, a listy czekają na następny raz.",
-  "nl": "Open ‘Gezin en instellingen’ en dan ‘Vakantiemodus’ en kies de eerste en de laatste dag. Vink aan welke klusjes doorgaan en voeg klusjes en beloningen toe voor alleen de vakantie. Die begint en eindigt vanzelf, om middernacht. Vakantiebeloningen stoppen op de laatste dag, iedereen houdt zijn sterren en je lijsten staan er de volgende keer weer."
- },
  "On a grown-up's phone, tap the child's name on the Dash screen, then \"Phone or tablet\". A code appears. On the child's device, open Familate, choose to join a family with a code, and scan or type it. Each code works once and lasts 24 hours.": {
   "de": "Tippe auf dem Handy eines Erwachsenen in der Übersicht auf den Namen des Kindes und dann auf „Handy oder Tablet“. Ein Code erscheint. Öffne Familate auf dem Gerät des Kindes, wähle, dass du einer Familie mit einem Code beitrittst, und scanne den Code oder tippe ihn ein. Jeder Code gilt einmal und 24 Stunden lang.",
   "pl": "Na telefonie dorosłego stuknij na Pulpicie imię dziecka, a potem „Telefon lub tablet”. Pojawi się kod. Na urządzeniu dziecka otwórz Familate, wybierz dołączenie do rodziny kodem i zeskanuj go albo wpisz. Każdy kod działa raz i jest ważny 24 godziny.",
@@ -1633,11 +1608,6 @@
   "de": "Du bestätigst",
   "pl": "Ty zatwierdzasz",
   "nl": "Jij keurt goed"
- },
- "No stars without your OK. Not quite there? Tap \"Not yet\".": {
-  "de": "Ohne dein OK gibt es keine Sterne. Fehlt noch etwas? Tippe auf „Noch nicht“.",
-  "pl": "Bez twojej zgody nie ma gwiazdek. Czegoś brakuje? Stuknij „Jeszcze nie”.",
-  "nl": "Zonder jouw oké geen sterren. Nog niet helemaal klaar? Tik op ‘Nog niet’."
  },
  "Not yet": {
   "de": "Noch nicht",
@@ -1689,9 +1659,74 @@
   "pl": "Po pięć ostatnich notatek każdego rodzaju dorosłego",
   "nl": "Van elke soort de laatste vijf berichtjes van een volwassene"
  },
- "It sends the chore back to the child's list without stars, so they can finish it and tick it again. You can add a short note on what is still missing, which the child then sees on the chore.": {
-  "de": "Die Aufgabe geht ohne Sterne zurück auf die Liste des Kindes. Es kann sie zu Ende bringen und noch einmal abhaken. Du kannst kurz dazuschreiben, was noch fehlt. Das sieht dein Kind dann bei der Aufgabe.",
-  "pl": "Zadanie wraca na listę dziecka bez gwiazdek, więc dziecko może je dokończyć i odhaczyć ponownie. Możesz krótko dopisać, czego jeszcze brakuje. Dziecko zobaczy to przy zadaniu.",
-  "nl": "Het klusje gaat zonder sterren terug naar de lijst van het kind, dat het kan afmaken en opnieuw kan afvinken. Je kunt er kort bij zetten wat er nog ontbreekt. Je kind ziet dat dan bij het klusje."
+ "No. A grown-up adds each child with just a first name or nickname. The whole family can share one phone or tablet, and the grown-ups' side sits behind a PIN. A child who has a phone can join with a code, and never gives an email address.": {
+  "de": "Nein. Ein Erwachsener fügt jedes Kind nur mit Vornamen oder Spitznamen hinzu. Die ganze Familie kann sich ein Handy oder Tablet teilen, und der Bereich der Erwachsenen ist mit einer PIN geschützt. Ein Kind mit eigenem Handy tritt mit einem Code bei und gibt nie eine E-Mail-Adresse an.",
+  "pl": "Nie. Dorosły dodaje każde dziecko, podając tylko imię lub przezwisko. Cała rodzina może korzystać z jednego telefonu lub tabletu, a część dla dorosłych jest chroniona PIN-em. Dziecko z własnym telefonem dołącza za pomocą kodu i nigdy nie podaje adresu e-mail.",
+  "nl": "Nee. Een volwassene voegt elk kind toe met alleen een voornaam of bijnaam. Het hele gezin kan één telefoon of tablet delen en het deel voor volwassenen zit achter een pincode. Een kind met een eigen telefoon doet mee met een code en geeft nooit een e-mailadres op."
+ },
+ "No. A grown-up adds each child with just a first name or nickname. The whole family can share one phone: each child taps their own name on the \"Who's here?\" screen, and getting back to the grown-ups' side takes a PIN that the grown-up chooses.": {
+  "de": "Nein. Ein Erwachsener fügt jedes Kind nur mit Vornamen oder Spitznamen hinzu. Die ganze Familie kann sich ein Handy teilen: Jedes Kind tippt auf der Seite „Wer ist da?“ auf seinen Namen, und zurück in den Bereich der Erwachsenen geht es nur mit einer PIN, die der Erwachsene festlegt.",
+  "pl": "Nie. Dorosły dodaje każde dziecko, podając tylko imię lub przezwisko. Cała rodzina może korzystać z jednego telefonu: każde dziecko stuka swoje imię na ekranie „Kto jest tutaj?”, a powrót do części dla dorosłych wymaga PIN-u, który wybiera dorosły.",
+  "nl": "Nee. Een volwassene voegt elk kind toe met alleen een voornaam of bijnaam. Het hele gezin kan één telefoon delen: elk kind tikt op zijn of haar eigen naam op het scherm ‘Wie is er?’, en terug naar het deel voor volwassenen kan alleen met een pincode die de volwassene kiest."
+ },
+ "Set the dates and choose which chores and rewards carry on. The rest takes a break, and you can add others just for the holidays. When they are over, everything goes back to normal by itself.": {
+  "de": "Daten eintragen und auswählen, welche Aufgaben und Belohnungen weiterlaufen. Der Rest macht Pause, und du kannst andere nur für die Ferien hinzufügen. Danach ist von selbst alles wieder wie immer.",
+  "pl": "Ustaw daty i wybierz zadania i nagrody, które zostają. Reszta ma przerwę, a ty możesz dodać inne tylko na wakacje. Gdy się skończą, wszystko samo wraca do normy.",
+  "nl": "Stel de data in en kies welke klusjes en beloningen doorgaan. De rest krijgt pauze, en je kunt andere toevoegen voor alleen de vakantie. Daarna gaat alles vanzelf weer gewoon verder."
+ },
+ "It sends the chore back to the child's list without stars, so they can finish it and tick it again. To say what is still missing, press and hold \"Not yet\", then pick or type a short message. The child sees it on the chore.": {
+  "de": "Die Aufgabe geht ohne Sterne zurück auf die Liste des Kindes. Es kann sie zu Ende bringen und noch einmal abhaken. Um zu sagen, was noch fehlt, halte „Noch nicht“ gedrückt und wähle oder schreibe eine kurze Nachricht. Dein Kind sieht sie dann bei der Aufgabe.",
+  "pl": "Zadanie wraca na listę dziecka bez gwiazdek, więc dziecko może je dokończyć i odhaczyć ponownie. Aby napisać, czego jeszcze brakuje, przytrzymaj „Jeszcze nie” i wybierz lub wpisz krótką wiadomość. Dziecko zobaczy ją przy zadaniu.",
+  "nl": "Het klusje gaat zonder sterren terug naar de lijst van het kind, dat het kan afmaken en opnieuw kan afvinken. Wil je zeggen wat er nog ontbreekt? Houd ‘Nog niet’ ingedrukt en kies of typ een kort berichtje. Je kind ziet het dan bij het klusje."
+ },
+ "Open \"Family and settings\", then \"Holiday mode\", and choose the first and last day. Tick the chores and rewards that carry on; the others are paused. It starts and ends by itself, at midnight. Holiday rewards end on the last day, everybody keeps their stars, and your lists are there again next time.": {
+  "de": "Öffne „Familie und Einstellungen“ und dann „Ferienmodus“ und wähle den ersten und den letzten Tag. Hake die Aufgaben und Belohnungen an, die weiterlaufen; die anderen machen Pause. Er beginnt und endet von selbst, um Mitternacht. Ferienbelohnungen enden am letzten Tag, alle behalten ihre Sterne, und deine Listen sind beim nächsten Mal wieder da.",
+  "pl": "Otwórz „Rodzina i ustawienia”, potem „Tryb wakacyjny” i wybierz pierwszy i ostatni dzień. Zaznacz zadania i nagrody, które zostają; pozostałe mają przerwę. Tryb włącza się i wyłącza sam, o północy. Nagrody wakacyjne kończą się ostatniego dnia, wszyscy zachowują gwiazdki, a listy czekają na następny raz.",
+  "nl": "Open ‘Gezin en instellingen’ en dan ‘Vakantiemodus’ en kies de eerste en de laatste dag. Vink aan welke klusjes en beloningen doorgaan; de andere worden gepauzeerd. Die begint en eindigt vanzelf, om middernacht. Vakantiebeloningen stoppen op de laatste dag, iedereen houdt zijn sterren en je lijsten staan er de volgende keer weer."
+ },
+ "Change a name: tap the person on the Dash screen.": {
+  "de": "Name ändern: Tippe in der Übersicht auf die Person.",
+  "pl": "Zmiana imienia: stuknij osobę na Pulpicie.",
+  "nl": "Een naam wijzigen: tik in het Overzicht op de persoon."
+ },
+ "Set by the app, or chosen by a grown-up in older versions": {
+  "de": "Von der App vergeben, in älteren Versionen auch von einem Erwachsenen gewählt",
+  "pl": "Nadawany przez aplikację, w starszych wersjach wybierany też przez dorosłego",
+  "nl": "Door de app bepaald, in oudere versies ook gekozen door een volwassene"
+ },
+ "Can I add a message when I approve a chore?": {
+  "de": "Kann ich beim Bestätigen eine Nachricht hinzufügen?",
+  "pl": "Czy mogę dodać wiadomość, gdy zatwierdzam zadanie?",
+  "nl": "Kan ik een berichtje toevoegen als ik een klusje goedkeur?"
+ },
+ "Yes. Press and hold \"Approve\", then pick or type a few words. Your child sees them together with their new stars. Your last five messages are kept, so you can use them again with a tap.": {
+  "de": "Ja. Halte „Bestätigen“ gedrückt und wähle oder schreibe ein paar Worte. Dein Kind sieht sie zusammen mit seinen neuen Sternen. Deine letzten fünf Nachrichten bleiben gespeichert, du kannst sie also mit einem Tippen wieder verwenden.",
+  "pl": "Tak. Przytrzymaj „Zatwierdź” i wybierz lub wpisz kilka słów. Dziecko zobaczy je razem z nowymi gwiazdkami. Pięć ostatnich wiadomości zostaje zapisanych, więc możesz użyć ich ponownie jednym stuknięciem.",
+  "nl": "Ja. Houd ‘Goedkeuren’ ingedrukt en kies of typ een paar woorden. Je kind ziet ze samen met de nieuwe sterren. Je laatste vijf berichtjes blijven bewaard, zodat je ze met één tik opnieuw kunt gebruiken."
+ },
+ "How do I add a chore or reward only for the holidays?": {
+  "de": "Wie füge ich eine Aufgabe oder Belohnung nur für die Ferien hinzu?",
+  "pl": "Jak dodać zadanie lub nagrodę tylko na wakacje?",
+  "nl": "Hoe voeg ik een klusje of beloning toe voor alleen de vakantie?"
+ },
+ "Add it as usual. While a holiday is planned or running, there is a choice at the bottom: \"Always\", \"Holidays\" or \"Term time\". \"Holidays\" shows it only in the holidays, \"Term time\" pauses it until they are over. Paused chores and rewards sit at the bottom of their page, and you can change them at any time.": {
+  "de": "Füge sie wie gewohnt hinzu. Wenn Ferien geplant sind oder laufen, gibt es ganz unten eine Auswahl: „Immer“, „Ferien“ oder „Schulzeit“. Mit „Ferien“ erscheint sie nur in den Ferien, mit „Schulzeit“ macht sie bis zum Ende der Ferien Pause. Pausierte Aufgaben und Belohnungen stehen unten auf ihrer Seite, und du kannst sie jederzeit ändern.",
+  "pl": "Dodaj je jak zwykle. Gdy wakacje są zaplanowane lub trwają, na samym dole jest wybór: „Zawsze”, „Wakacje” lub „Rok szkolny”. „Wakacje” oznacza, że pojawia się tylko w wakacje, a „Rok szkolny”, że ma przerwę do ich końca. Wstrzymane zadania i nagrody są na dole swojej strony i możesz je zmienić w każdej chwili.",
+  "nl": "Voeg het toe zoals altijd. Als er een vakantie gepland is of bezig is, staat er onderaan een keuze: ‘Altijd’, ‘Vakantie’ of ‘Schoolweken’. Met ‘Vakantie’ is het er alleen in de vakantie, met ‘Schoolweken’ wordt het gepauzeerd tot de vakantie voorbij is. Gepauzeerde klusjes en beloningen staan onderaan op hun pagina en je kunt ze altijd wijzigen."
+ },
+ "My child is saving for a reward that is paused. What now?": {
+  "de": "Mein Kind spart auf eine Belohnung, die gerade Pause macht. Was nun?",
+  "pl": "Moje dziecko zbiera na nagrodę, która ma przerwę. Co teraz?",
+  "nl": "Mijn kind spaart voor een beloning die gepauzeerd is. Wat nu?"
+ },
+ "No stars without your OK. Not quite there? Tap \"Not yet\". Hold to add a message.": {
+  "de": "Ohne dein OK keine Sterne. Fehlt etwas? Tippe auf „Noch nicht“. Halte gedrückt für eine Nachricht.",
+  "pl": "Bez twojej zgody nie ma gwiazdek. Czegoś brakuje? Stuknij „Jeszcze nie”. Przytrzymaj, aby dodać wiadomość.",
+  "nl": "Zonder jouw oké geen sterren. Nog niet klaar? Tik op ‘Nog niet’. Houd ingedrukt voor een berichtje."
+ },
+ "It stays their goal unless they pick another one, and their stars are safe. The child sees the day it is back.": {
+  "de": "Sie bleibt das Sparziel, solange sich dein Kind nichts anderes aussucht, und die Sterne sind sicher. Dein Kind sieht, an welchem Tag sie wieder da ist.",
+  "pl": "Nagroda pozostaje celem dziecka, dopóki nie wybierze innej, a gwiazdki są bezpieczne. Dziecko widzi, którego dnia nagroda wróci.",
+  "nl": "Het blijft het spaardoel zolang je kind niets anders kiest, en de sterren zijn veilig. Je kind ziet op welke dag de beloning terug is."
  }
 }
