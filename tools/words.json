@@ -1733,5 +1733,280 @@
   "de": "Der Bildschirm bleibt an, solange Familate geöffnet ist. Lass das Tablet am besten am Ladekabel.",
   "pl": "Ekran nie gaśnie, dopóki Familate jest otwarte, więc najlepiej zostaw tablet podłączony do ładowarki.",
   "nl": "Het scherm blijft aan zolang Familate open is. Laat de tablet dus het liefst aan de oplader."
+ },
+ "Turn a spare tablet into a family screen. It shows every child side by side, with today's chores and their stars, and their rewards one tap away. The screen stays on, so a glance is enough.": {
+  "de": "Mach aus einem Tablet, das keiner mehr braucht, einen Familienbildschirm. Er zeigt alle Kinder nebeneinander, mit den Aufgaben von heute und ihren Sternen. Die Belohnungen sind nur einen Tipp entfernt. Der Bildschirm bleibt an, ein Blick genügt.",
+  "pl": "Zmień nieużywany tablet w ekran rodzinny. Pokazuje wszystkie dzieci obok siebie, z dzisiejszymi zadaniami i gwiazdkami, a nagrody są o jedno stuknięcie dalej. Ekran nie gaśnie, więc wystarczy rzut oka.",
+  "nl": "Maak van een ongebruikte tablet een gezinsscherm. Je ziet alle kinderen naast elkaar, met de klusjes van vandaag en hun sterren. Hun beloningen zijn één tik verder. Het scherm blijft aan, dus één blik is genoeg."
+ },
+ "The family screen on a tablet. Mia, Leo and Ava each have a column with their stars and today's chores. Washing the car is up for grabs for all three.": {
+  "de": "Der Familienbildschirm auf einem Tablet. Mia, Leo und Ava haben je eine Spalte mit ihren Sternen und den Aufgaben für heute. „Auto waschen“ steht bei allen dreien auf der Liste.",
+  "pl": "Ekran rodzinny na tablecie. Mia, Leo i Ava mają po jednej kolumnie z gwiazdkami i zadaniami na dziś. Mycie samochodu czeka na chętnego u całej trójki.",
+  "nl": "Het gezinsscherm op een tablet. Mia, Leo en Ava hebben elk een kolom met hun sterren en de klusjes van vandaag. De auto wassen staat bij alle drie op de lijst."
+ },
+ "The full picture, for grown-ups": {
+  "de": "Alles im Blick, für Erwachsene",
+  "pl": "Wszystko na widoku, dla dorosłych",
+  "nl": "Alles in beeld, voor volwassenen"
+ },
+ "Behind a PIN, grown-ups see every child's day side by side and approve with a tap. Tick boxes show who has which chore, and changing that takes one tap as well.": {
+  "de": "Hinter einer PIN sehen Erwachsene den Tag aller Kinder nebeneinander und bestätigen mit einem Tipp. Kästchen zeigen, wer welche Aufgabe hat, und auch das ändert ein einziger Tipp.",
+  "pl": "Za PIN-em dorośli widzą dzień każdego dziecka obok siebie i zatwierdzają jednym stuknięciem. Pola wyboru pokazują, kto ma które zadanie, i to też zmienia jedno stuknięcie.",
+  "nl": "Achter een pincode zien volwassenen de dag van elk kind naast elkaar en keuren ze goed met één tik. Vakjes laten zien wie welk klusje heeft, en ook dat verander je met één tik."
+ },
+ "The grown-ups' Dash on a tablet. Two finished chores are waiting for approval. Below them, Mia, Leo and Ava are side by side, each with their stars and today's chores.": {
+  "de": "Die Übersicht der Erwachsenen auf einem Tablet. Zwei erledigte Aufgaben warten auf Bestätigung. Darunter stehen Mia, Leo und Ava nebeneinander, mit ihren Sternen und den Aufgaben für heute.",
+  "pl": "Pulpit dorosłych na tablecie. Dwa zrobione zadania czekają na zatwierdzenie. Poniżej obok siebie są Mia, Leo i Ava, z gwiazdkami i zadaniami na dziś.",
+  "nl": "Het Overzicht voor volwassenen op een tablet. Twee klusjes die klaar zijn, wachten op goedkeuring. Daaronder staan Mia, Leo en Ava naast elkaar, met hun sterren en de klusjes van vandaag."
+ },
+ "Where are the settings?": {
+  "de": "Wo sind die Einstellungen?",
+  "pl": "Gdzie są ustawienia?",
+  "nl": "Waar zijn de instellingen?"
+ },
+ "On a phone, tap the spanner at the top left to open \"Family and settings\". On a tablet or in a wide browser window, the grown-ups' side has \"Settings\" in the menu at the bottom. The people and devices in your family, holiday mode and your account are all there.": {
+  "de": "Tippe auf dem Handy oben links auf den Schraubenschlüssel, um „Familie und Einstellungen“ zu öffnen. Auf einem Tablet oder in einem breiten Browserfenster findest du im Bereich für Erwachsene „Einstellungen“ unten im Menü. Dort sind die Personen und Geräte deiner Familie, der Ferienmodus und dein Konto.",
+  "pl": "Na telefonie stuknij klucz w lewym górnym rogu, aby otworzyć „Rodzina i ustawienia”. Na tablecie lub w szerokim oknie przeglądarki część dla dorosłych ma „Ustawienia” w menu na dole. Są tam osoby i urządzenia w rodzinie, tryb wakacyjny i twoje konto.",
+  "nl": "Tik op een telefoon linksboven op de moersleutel om ‘Gezin en instellingen’ te openen. Op een tablet of in een breed browservenster staat ‘Instellingen’ bij de volwassenen onderaan in het menu. Daar vind je de mensen en apparaten in je gezin, de vakantiemodus en je account."
+ },
+ "I have added another child. Which chores do they get?": {
+  "de": "Ich habe noch ein Kind hinzugefügt. Welche Aufgaben bekommt es?",
+  "pl": "Dodaliśmy kolejne dziecko. Jakie zadania dostanie?",
+  "nl": "Ik heb nog een kind toegevoegd. Welke klusjes krijgt dat kind?"
+ },
+ "All your weekly chores and all your rewards, so you do not have to set anything up twice. One-off chores are left out. Anything that does not fit, you take off on the Chores and Rewards pages.": {
+  "de": "Alle wöchentlichen Aufgaben und alle Belohnungen, du musst also nichts doppelt einrichten. Einmalige Aufgaben sind nicht dabei. Was nicht passt, nimmst du auf den Seiten „Aufgaben“ und „Belohnungen“ wieder weg.",
+  "pl": "Wszystkie cotygodniowe zadania i wszystkie nagrody, więc niczego nie trzeba ustawiać dwa razy. Zadania jednorazowe są pominięte. To, co nie pasuje, odznaczysz na stronach „Zadania” i „Nagrody”.",
+  "nl": "Alle wekelijkse klusjes en alle beloningen, dus je hoeft niets dubbel in te stellen. Eenmalige klusjes horen daar niet bij. Wat niet past, haal je weg op de pagina's ‘Klusjes’ en ‘Beloningen’."
+ },
+ "How do I change who has which chore?": {
+  "de": "Wie ändere ich, wer welche Aufgabe hat?",
+  "pl": "Jak zmienić, kto ma które zadanie?",
+  "nl": "Hoe verander ik wie welk klusje heeft?"
+ },
+ "On the Chores page, tap the small table to the left of \"All\". Every chore then has a box for each child, and a tap gives it to them or takes it away. The Rewards page has the same table. On a tablet it is always there.": {
+  "de": "Tippe auf der Seite „Aufgaben“ links neben „Alle“ auf die kleine Tabelle. Jede Aufgabe hat dann für jedes Kind ein Kästchen, und ein Tipp gibt sie dem Kind oder nimmt sie ihm wieder weg. Die Seite „Belohnungen“ hat die gleiche Tabelle. Auf einem Tablet ist sie immer zu sehen.",
+  "pl": "Na stronie „Zadania” stuknij małą tabelę po lewej stronie przycisku „Wszystkie”. Każde zadanie ma wtedy pole dla każdego dziecka: stuknięcie je przydziela albo zabiera. Strona „Nagrody” ma taką samą tabelę. Na tablecie jest widoczna zawsze.",
+  "nl": "Tik op de pagina ‘Klusjes’ op de kleine tabel links van ‘Alle’. Elk klusje heeft dan een vakje voor elk kind: met een tik geef je het of haal je het weer weg. De pagina ‘Beloningen’ heeft dezelfde tabel. Op een tablet staat die er altijd."
+ },
+ "Where do I see what my child has done today?": {
+  "de": "Wo sehe ich, was mein Kind heute erledigt hat?",
+  "pl": "Gdzie zobaczę, co moje dziecko dziś zrobiło?",
+  "nl": "Waar zie ik wat mijn kind vandaag heeft gedaan?"
+ },
+ "On the grown-ups' Dash, tap the child. Their day opens, with what is done, what is waiting and what is still to do, and the stars they have earned and spent. On a tablet every child's day is open all the time.": {
+  "de": "Tippe in der Übersicht der Erwachsenen auf das Kind. Sein Tag klappt auf: was erledigt ist, was wartet und was noch zu tun ist, dazu die verdienten und ausgegebenen Sterne. Auf einem Tablet ist der Tag jedes Kindes immer aufgeklappt.",
+  "pl": "Na Pulpicie dorosłych stuknij dziecko. Rozwinie się jego dzień: co jest zrobione, co czeka i co jeszcze zostało, a także zdobyte i wydane gwiazdki. Na tablecie dzień każdego dziecka jest zawsze rozwinięty.",
+  "nl": "Tik in het Overzicht voor volwassenen op het kind. De dag klapt open: wat klaar is, wat wacht en wat nog moet, en de verdiende en uitgegeven sterren. Op een tablet staat de dag van elk kind altijd open."
+ },
+ "Can I take an approval back?": {
+  "de": "Kann ich eine Bestätigung zurücknehmen?",
+  "pl": "Czy mogę cofnąć zatwierdzenie?",
+  "nl": "Kan ik een goedkeuring terugdraaien?"
+ },
+ "No. Once a grown-up has approved a chore, the stars belong to the child, and past days cannot be changed. If something is not quite finished, tap \"Not yet\" instead of \"Approve\".": {
+  "de": "Nein. Sobald ein Erwachsener eine Aufgabe bestätigt hat, gehören die Sterne dem Kind, und vergangene Tage lassen sich nicht ändern. Ist etwas noch nicht ganz fertig, tippe auf „Noch nicht“ statt auf „Bestätigen“.",
+  "pl": "Nie. Gdy dorosły zatwierdzi zadanie, gwiazdki należą do dziecka, a minionych dni nie można zmienić. Jeśli coś nie jest całkiem skończone, stuknij „Jeszcze nie” zamiast „Zatwierdź”.",
+  "nl": "Nee. Zodra een volwassene een klusje heeft goedgekeurd, zijn de sterren van het kind, en dagen die voorbij zijn kun je niet veranderen. Is iets nog niet helemaal klaar, tik dan op ‘Nog niet’ in plaats van op ‘Goedkeuren’."
+ },
+ "Set the dates of a holiday first. From then on there is a choice when you add or edit a chore or reward: \"Always\", \"Holidays\" or \"Term time\". \"Holidays\" shows it only in the holidays, \"Term time\" pauses it until they are over. What is paused sits at the bottom of the page for as long as a holiday is planned or running. At other times you find your holiday chores and rewards under \"Holiday mode\", ready for next time.": {
+  "de": "Lege zuerst die Daten der Ferien fest. Ab dann gibt es beim Hinzufügen und Bearbeiten eine Auswahl: „Immer“, „Ferien“ oder „Schulzeit“. Mit „Ferien“ erscheint die Aufgabe oder Belohnung nur in den Ferien, mit „Schulzeit“ macht sie bis zum Ende der Ferien Pause. Was Pause macht, steht unten auf der Seite, solange Ferien geplant sind oder laufen. Sonst findest du deine Aufgaben und Belohnungen für die Ferien unter „Ferienmodus“, bereit für das nächste Mal.",
+  "pl": "Najpierw ustaw daty wakacji. Od tej chwili przy dodawaniu i edycji zadania lub nagrody jest wybór: „Zawsze”, „Wakacje” lub „Rok szkolny”. „Wakacje” oznacza, że pojawia się tylko w wakacje, a „Rok szkolny”, że ma przerwę do ich końca. To, co ma przerwę, jest na dole strony, dopóki wakacje są zaplanowane lub trwają. W innym czasie zadania i nagrody wakacyjne znajdziesz w części „Tryb wakacyjny”, gotowe na następny raz.",
+  "nl": "Stel eerst de data van een vakantie in. Vanaf dan is er bij het toevoegen en bewerken een keuze: ‘Altijd’, ‘Vakantie’ of ‘Schoolweken’. Met ‘Vakantie’ is het klusje of de beloning er alleen in de vakantie, met ‘Schoolweken’ wordt het gepauzeerd tot de vakantie voorbij is. Wat gepauzeerd is, staat onderaan op de pagina zolang er een vakantie gepland is of bezig is. Daarbuiten vind je je vakantieklusjes en -beloningen onder ‘Vakantiemodus’, klaar voor de volgende keer."
+ },
+ "On a grown-up's phone, open \"Family and settings\", tap the child, then tap \"Connect\" next to \"Phone or tablet\". A code appears. On the child's device, open Familate, choose to join a family with a code, and scan or type it. Each code works once and lasts 24 hours.": {
+  "de": "Öffne auf dem Handy eines Erwachsenen „Familie und Einstellungen“, tippe auf das Kind und dann neben „Handy oder Tablet“ auf „Verbinden“. Ein Code erscheint. Öffne Familate auf dem Gerät des Kindes, wähle, dass du einer Familie mit einem Code beitrittst, und scanne den Code oder tippe ihn ein. Jeder Code gilt einmal und 24 Stunden lang.",
+  "pl": "Na telefonie dorosłego otwórz „Rodzina i ustawienia”, stuknij dziecko, a potem „Połącz” obok „Telefon lub tablet”. Pojawi się kod. Na urządzeniu dziecka otwórz Familate, wybierz dołączenie do rodziny kodem i zeskanuj go albo wpisz. Każdy kod działa raz i jest ważny 24 godziny.",
+  "nl": "Open op de telefoon van een volwassene ‘Gezin en instellingen’, tik op het kind en dan naast ‘Telefoon of tablet’ op ‘Koppelen’. Er verschijnt een code. Open Familate op het apparaat van het kind, kies ervoor om met een code bij een gezin te komen en scan de code of typ hem in. Elke code werkt één keer en is 24 uur geldig."
+ },
+ "To stop using a tablet as a family screen, tap \"Remove\" next to it under \"Family screens\" on the phone, or \"Sign out\" in the tablet's own settings.": {
+  "de": "Soll ein Tablet kein Familienbildschirm mehr sein, tippe auf dem Handy unter „Familienbildschirme“ daneben auf „Entfernen“ oder in den Einstellungen des Tablets auf „Abmelden“.",
+  "pl": "Aby tablet przestał być ekranem rodzinnym, stuknij na telefonie „Usuń” obok niego w części „Ekrany rodzinne” albo „Wyloguj” w ustawieniach na tym tablecie.",
+  "nl": "Wil je een tablet niet meer als gezinsscherm gebruiken, tik dan op de telefoon onder ‘Gezinsschermen’ op ‘Verwijderen’ ernaast, of in de instellingen op de tablet zelf op ‘Uitloggen’."
+ },
+ "A family screen gets no notifications. A tablet that belongs to one child joins with that child's own code instead, and shows their chores and rewards side by side.": {
+  "de": "Ein Familienbildschirm bekommt keine Mitteilungen. Ein Tablet, das nur einem Kind gehört, tritt mit dem eigenen Code dieses Kindes bei und zeigt dessen Aufgaben und Belohnungen nebeneinander.",
+  "pl": "Ekran rodzinny nie dostaje powiadomień. Tablet, który należy do jednego dziecka, dołącza za pomocą kodu tego dziecka i pokazuje jego zadania i nagrody obok siebie.",
+  "nl": "Een gezinsscherm krijgt geen meldingen. Een tablet van één kind doet mee met de eigen code van dat kind en toont de klusjes en beloningen naast elkaar."
+ },
+ "What can grown-ups do on a family screen?": {
+  "de": "Was können Erwachsene auf einem Familienbildschirm tun?",
+  "pl": "Co dorośli mogą zrobić na ekranie rodzinnym?",
+  "nl": "Wat kunnen volwassenen doen op een gezinsscherm?"
+ },
+ "Can I open the grown-ups' side with Face ID or a fingerprint?": {
+  "de": "Kann ich den Bereich für Erwachsene mit Face ID oder Fingerabdruck öffnen?",
+  "pl": "Czy mogę otwierać część dla dorosłych przez Face ID lub odcisk palca?",
+  "nl": "Kan ik het deel voor volwassenen openen met Face ID of een vingerafdruk?"
+ },
+ "Yes, if the phone or tablet has it. Switch it on in the settings on that device and enter the PIN once. The PIN still works too. Leave it off if a child's face or finger is saved on the device, because that would let them in.": {
+  "de": "Ja, wenn das Handy oder Tablet das kann. Schalte es in den Einstellungen auf diesem Gerät ein und gib einmal die PIN ein. Die PIN funktioniert weiterhin. Lass es aus, wenn auf dem Gerät das Gesicht oder der Finger eines Kindes gespeichert ist, denn sonst kommt es hinein.",
+  "pl": "Tak, jeśli telefon lub tablet to potrafi. Włącz to w ustawieniach na tym urządzeniu i wpisz raz PIN. PIN nadal działa. Nie włączaj tego, jeśli na urządzeniu jest zapisana twarz lub palec dziecka, bo wtedy też będzie mogło wejść.",
+  "nl": "Ja, als de telefoon of tablet dat kan. Zet het aan in de instellingen op dat apparaat en voer één keer de pincode in. De pincode blijft ook werken. Laat het uit als het gezicht of de vinger van een kind op het apparaat is opgeslagen, want dan kan dat kind erin."
+ },
+ "To remove one child with their stars and history: open \"Family and settings\", tap the child, then \"Remove from the family\".": {
+  "de": "Ein Kind mit seinen Sternen und seinem Verlauf entfernen: Öffne „Familie und Einstellungen“, tippe auf das Kind und dann auf „Aus der Familie entfernen“.",
+  "pl": "Aby usunąć jedno dziecko z jego gwiazdkami i historią: otwórz „Rodzina i ustawienia”, stuknij dziecko, a potem „Usuń z rodziny”.",
+  "nl": "Eén kind met sterren en geschiedenis verwijderen: open ‘Gezin en instellingen’, tik op het kind en dan op ‘Uit het gezin verwijderen’."
+ },
+ "Last updated 1 January 2027": {
+  "de": "Zuletzt aktualisiert am 1. Januar 2027",
+  "pl": "Ostatnia aktualizacja: 1 stycznia 2027",
+  "nl": "Laatst bijgewerkt op 1 januari 2027"
+ },
+ "The camera is used only to scan a joining code, and nothing from it is saved. The grown-up PIN on a phone is kept on that phone only and is never sent to us. The PIN for family screens is separate: it is checked by our server, which keeps only a scrambled form of it. If a grown-up turns on Face ID or fingerprint unlock, that check is done by the phone or tablet itself; Familate only learns whether it passed. On a family screen the tablet then also keeps the PIN for screens, on that tablet only, until this is switched off again.": {
+  "de": "Die Kamera wird nur zum Scannen eines Beitrittscodes benutzt, und nichts davon wird gespeichert. Die PIN der Erwachsenen auf einem Handy bleibt auf diesem Handy und wird nie an uns gesendet. Die PIN für Familienbildschirme ist eine eigene: Unser Server prüft sie und bewahrt nur eine unkenntlich gemachte Form auf. Wenn ein Erwachsener Face ID oder den Fingerabdruck einschaltet, prüft das Handy oder Tablet selbst; Familate erfährt nur, ob es geklappt hat. Auf einem Familienbildschirm bewahrt das Tablet dann auch die PIN für Bildschirme auf, nur auf diesem Tablet und nur, bis das wieder ausgeschaltet wird.",
+  "pl": "Aparat służy tylko do skanowania kodu dołączenia i nic z niego nie jest zapisywane. PIN dorosłego na telefonie pozostaje tylko na tym telefonie i nigdy nie jest do nas wysyłany. PIN do ekranów rodzinnych jest osobny: sprawdza go nasz serwer, który przechowuje tylko jego przekształconą postać. Jeśli dorosły włączy Face ID lub odcisk palca, sprawdza je sam telefon lub tablet, a Familate dowiaduje się tylko, czy się udało. Na ekranie rodzinnym tablet przechowuje wtedy także PIN do ekranów, tylko na tym tablecie i tylko do czasu, aż to zostanie wyłączone.",
+  "nl": "De camera wordt alleen gebruikt om een code te scannen, en daarvan wordt niets bewaard. De pincode voor volwassenen op een telefoon blijft op die telefoon en wordt nooit naar ons gestuurd. De pincode voor gezinsschermen staat daar los van: onze server controleert hem en bewaart alleen een onleesbaar gemaakte vorm. Zet een volwassene Face ID of vingerafdruk aan, dan doet de telefoon of tablet zelf die controle; Familate hoort alleen of het is gelukt. Op een gezinsscherm bewaart de tablet dan ook de pincode voor schermen, alleen op die tablet en alleen totdat dit weer wordt uitgezet."
+ },
+ "A family screen is a tablet that a grown-up sets up for the whole family to share. It shows every child's name, chores, stars and the reward they are saving for, side by side, to anyone who can see the tablet. Nobody signs in on it, so anyone using it can mark a chore as done or claim a reward for any child. Stars are still only given once a grown-up approves, and a grown-up can remove the screen at any time. Its grown-ups' side opens with a PIN that a grown-up chooses. Whoever knows that PIN can do there what a grown-up can do on their own phone, including changing the settings.": {
+  "de": "Ein Familienbildschirm ist ein Tablet, das ein Erwachsener für die ganze Familie einrichtet. Es zeigt die Namen, Aufgaben, Sterne und Sparziele aller Kinder nebeneinander, für jeden, der das Tablet sehen kann. Niemand meldet sich darauf an, daher kann jeder, der es benutzt, für jedes Kind eine Aufgabe abhaken oder eine Belohnung einlösen. Sterne gibt es trotzdem erst, wenn ein Erwachsener bestätigt, und ein Erwachsener kann den Bildschirm jederzeit entfernen. Der Bereich für Erwachsene öffnet sich mit einer PIN, die ein Erwachsener wählt. Wer diese PIN kennt, kann dort tun, was ein Erwachsener auf dem eigenen Handy kann, auch Einstellungen ändern.",
+  "pl": "Ekran rodzinny to tablet, który dorosły ustawia dla całej rodziny. Pokazuje obok siebie imiona, zadania, gwiazdki i cele wszystkich dzieci każdemu, kto widzi tablet. Nikt się na nim nie loguje, więc każdy, kto go używa, może odhaczyć zadanie lub odebrać nagrodę za dowolne dziecko. Gwiazdki i tak są przyznawane dopiero po zatwierdzeniu przez dorosłego, a dorosły może w każdej chwili usunąć ekran. Część dla dorosłych otwiera PIN wybrany przez dorosłego. Kto zna ten PIN, może tam zrobić to, co dorosły na własnym telefonie, także zmienić ustawienia.",
+  "nl": "Een gezinsscherm is een tablet die een volwassene voor het hele gezin instelt. Het toont van elk kind de naam, klusjes, sterren en het spaardoel, naast elkaar, voor iedereen die de tablet kan zien. Niemand logt erop in, dus iedereen die het gebruikt kan voor elk kind een klusje afvinken of een beloning inwisselen. Sterren komen er nog steeds pas als een volwassene goedkeurt, en een volwassene kan het scherm op elk moment verwijderen. Het deel voor volwassenen gaat open met een pincode die een volwassene kiest. Wie die pincode kent, kan daar doen wat een volwassene op zijn eigen telefoon kan, ook instellingen veranderen."
+ },
+ "Change a name: tap the person in \"Family and settings\".": {
+  "de": "Name ändern: Tippe in „Familie und Einstellungen“ auf die Person.",
+  "pl": "Zmiana imienia: stuknij osobę w „Rodzina i ustawienia”.",
+  "nl": "Een naam wijzigen: tik in ‘Gezin en instellingen’ op de persoon."
+ },
+ "Remove a child, including their stars and history: tap the child there, then \"Remove from the family\".": {
+  "de": "Ein Kind mit seinen Sternen und seinem Verlauf entfernen: Tippe dort auf das Kind, dann auf „Aus der Familie entfernen“.",
+  "pl": "Usunięcie dziecka z jego gwiazdkami i historią: stuknij tam dziecko, a potem „Usuń z rodziny”.",
+  "nl": "Een kind verwijderen, met sterren en geschiedenis: tik daar op het kind en dan op ‘Uit het gezin verwijderen’."
+ },
+ "Disconnect a child's phone: tap the child there, then \"Remove this device\".": {
+  "de": "Das Handy eines Kindes trennen: Tippe dort auf das Kind, dann auf „Dieses Gerät entfernen“.",
+  "pl": "Odłączenie telefonu dziecka: stuknij tam dziecko, a potem „Usuń to urządzenie”.",
+  "nl": "De telefoon van een kind loskoppelen: tik daar op het kind en dan op ‘Dit apparaat verwijderen’."
+ },
+ "Almost everything they can do on their own phone. Tap \"Grown-ups\" at the bottom and enter the PIN for screens. You can approve, change chores and rewards, and open all the settings, so choose a PIN the children do not know. The grown-ups' side closes by itself when nobody has touched it for two minutes.": {
+  "de": "Fast alles, was auch auf ihrem eigenen Handy geht. Tippe unten auf „Erwachsene“ und gib die PIN für Bildschirme ein. Du kannst bestätigen, Aufgaben und Belohnungen ändern und alle Einstellungen öffnen. Wähle deshalb eine PIN, die die Kinder nicht kennen. Der Bereich für Erwachsene schließt sich von selbst, wenn ihn zwei Minuten lang niemand berührt hat.",
+  "pl": "Prawie wszystko to, co na własnym telefonie. Stuknij na dole „Dorośli” i wpisz PIN do ekranów. Możesz zatwierdzać, zmieniać zadania i nagrody oraz otwierać wszystkie ustawienia, dlatego wybierz PIN, którego dzieci nie znają. Część dla dorosłych zamyka się sama, gdy przez dwie minuty nikt jej nie dotknie.",
+  "nl": "Bijna alles wat ook op hun eigen telefoon kan. Tik onderaan op ‘Volwassenen’ en voer de pincode voor schermen in. Je kunt goedkeuren, klusjes en beloningen veranderen en alle instellingen openen. Kies dus een pincode die de kinderen niet kennen. Het deel voor volwassenen sluit vanzelf als niemand het twee minuten heeft aangeraakt."
+ },
+ "How do I change the PIN for family screens, or what if I forget it?": {
+  "de": "Wie ändere ich die PIN für Familienbildschirme, und was, wenn ich sie vergesse?",
+  "pl": "Jak zmienić PIN do ekranów rodzinnych i co, jeśli go zapomnę?",
+  "nl": "Hoe wijzig ik de pincode voor gezinsschermen, en wat als ik hem vergeet?"
+ },
+ "Open \"Family and settings\" on a grown-up's phone and tap \"Change\" next to \"PIN for screens\". You do not need the old one. The new PIN works straight away on every family screen.": {
+  "de": "Öffne auf dem Handy eines Erwachsenen „Familie und Einstellungen“ und tippe neben „PIN für Bildschirme“ auf „Ändern“. Die alte brauchst du dafür nicht. Die neue PIN gilt sofort auf jedem Familienbildschirm.",
+  "pl": "Otwórz „Rodzina i ustawienia” na telefonie dorosłego i stuknij „Zmień” obok „PIN do ekranów”. Stary PIN nie jest potrzebny. Nowy działa od razu na każdym ekranie rodzinnym.",
+  "nl": "Open ‘Gezin en instellingen’ op de telefoon van een volwassene en tik naast ‘Pincode voor schermen’ op ‘Wijzigen’. De oude heb je niet nodig. De nieuwe pincode werkt meteen op elk gezinsscherm."
+ },
+ "One family, any device": {
+  "de": "Eine Familie, alle Geräte",
+  "pl": "Jedna rodzina, wszystkie urządzenia",
+  "nl": "Eén gezin, elk apparaat"
+ },
+ "You have an iPhone, Grandma uses Android and the children share a Fire tablet? Familate connects them all. Everyone sees the same chores and the same stars, straight away.": {
+  "de": "Du hast ein iPhone, Oma ein Android-Handy, und die Kinder teilen sich ein Fire-Tablet? Familate verbindet sie alle. Jeder sieht sofort dieselben Aufgaben und dieselben Sterne.",
+  "pl": "Ty masz iPhone'a, babcia telefon z Androidem, a dzieci wspólny tablet Fire? Familate łączy je wszystkie. Każdy od razu widzi te same zadania i te same gwiazdki.",
+  "nl": "Jij hebt een iPhone, oma gebruikt Android en de kinderen delen een Fire-tablet? Familate verbindt ze allemaal. Iedereen ziet meteen dezelfde klusjes en dezelfde sterren."
+ },
+ "iPhone and iPad": {
+  "de": "iPhone und iPad",
+  "pl": "iPhone i iPad",
+  "nl": "iPhone en iPad"
+ },
+ "A chore is ticked, and your phone tells you, wherever you are.": {
+  "de": "Eine Aufgabe ist abgehakt, und dein Handy sagt dir Bescheid, egal wo du bist.",
+  "pl": "Zadanie odhaczone? Telefon da ci znać, gdziekolwiek jesteś.",
+  "nl": "Klusje afgevinkt? Je telefoon laat het je weten, waar je ook bent."
+ },
+ "Android phones and tablets": {
+  "de": "Android-Handys und -Tablets",
+  "pl": "Telefony i tablety z Androidem",
+  "nl": "Android-telefoons en -tablets"
+ },
+ "Amazon Fire tablets": {
+  "de": "Amazon-Fire-Tablets",
+  "pl": "Tablety Amazon Fire",
+  "nl": "Amazon Fire-tablets"
+ },
+ "Your child ticks a chore on the Fire tablet, and you approve it on your iPhone.": {
+  "de": "Dein Kind hakt eine Aufgabe auf dem Fire-Tablet ab, und du bestätigst sie auf deinem iPhone.",
+  "pl": "Dziecko odhacza zadanie na tablecie Fire, a ty zatwierdzasz je na swoim iPhonie.",
+  "nl": "Je kind vinkt een klusje af op de Fire-tablet en jij keurt het goed op je iPhone."
+ },
+ "Arriving in the Amazon Appstore any day now.": {
+  "de": "Kommt in den nächsten Tagen in den Amazon Appstore.",
+  "pl": "Lada dzień w Amazon Appstore.",
+  "nl": "Komt een dezer dagen in de Amazon Appstore."
+ },
+ "Anything with a web browser": {
+  "de": "Alles mit einem Webbrowser",
+  "pl": "Wszystko, co ma przeglądarkę",
+  "nl": "Alles met een webbrowser"
+ },
+ "An old laptop or tablet joins with a code. Nothing to install.": {
+  "de": "Ein alter Laptop oder ein altes Tablet macht mit einem Code mit. Ohne Installation.",
+  "pl": "Stary laptop lub tablet dołącza za pomocą kodu. Bez instalowania.",
+  "nl": "Een oude laptop of tablet doet mee met een code. Niets te installeren."
+ },
+ "Devices": {
+  "de": "Geräte",
+  "pl": "Urządzenia",
+  "nl": "Apparaten"
+ },
+ "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off chores, a grown-up approves, and stars become rewards. In sync across iPhone, iPad, Android and Fire tablets. Free on one device.": {
+  "de": "Familate ist eine App für Aufgaben und Belohnungen, für Familien mit Kindern von 6 bis 12 Jahren. Kinder haken Aufgaben ab, Erwachsene bestätigen, Sterne werden zu Belohnungen. Für iPhone, iPad, Android und Fire-Tablets. Auf einem Gerät kostenlos.",
+  "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada, Androida i tablety Fire. Za darmo na jednym urządzeniu.",
+  "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken klusjes af, een volwassene keurt goed en sterren worden beloningen. Voor iPhone, iPad, Android en Fire-tablets. Gratis op één apparaat."
+ },
+ "The family star chart, in sync on every device in the house. For iPhone, iPad, Android and Fire tablets.": {
+  "de": "Der Belohnungsplan mit Sternen für die ganze Familie, synchronisiert auf allen Geräten. Für iPhone, iPad, Android und Fire-Tablets.",
+  "pl": "Rodzinna tablica motywacyjna z gwiazdkami, aktualna na każdym urządzeniu w domu. Na iPhone'a, iPada, Androida i tablety Fire.",
+  "nl": "De beloningskaart met sterren voor het hele gezin, bijgewerkt op elk apparaat in huis. Voor iPhone, iPad, Android en Fire-tablets."
+ },
+ "Syncs on every device in the family, iPhone, iPad, Android and Amazon Fire tablets": {
+  "de": "Synchronisiert auf allen Geräten in der Familie: iPhone, iPad, Android und Amazon-Fire-Tablets",
+  "pl": "Zsynchronizowane na każdym urządzeniu w rodzinie: iPhone, iPad, Android i tablety Amazon Fire",
+  "nl": "Gelijk op elk apparaat in het gezin: iPhone, iPad, Android en Amazon Fire-tablets"
+ },
+ "Can an iPhone connect with a Fire tablet or an Android phone?": {
+  "de": "Lässt sich ein iPhone mit einem Fire-Tablet oder Android-Handy verbinden?",
+  "pl": "Czy iPhone połączy się z tabletem Fire albo telefonem z Androidem?",
+  "nl": "Kan een iPhone verbinden met een Fire-tablet of Android-telefoon?"
+ },
+ "Yes. Familate works on iPhones and iPads, on Android phones and tablets, and on Amazon Fire tablets from 2018 onwards. One family can mix them all, and everything stays in sync: your child ticks a chore on a Fire tablet, and you approve it on your iPhone. Familate is on the App Store and Google Play, and arrives in the Amazon Appstore any day now. It speaks English, German, Polish and Dutch, following the language of the device. It is available in the United Kingdom, Germany, Poland and the Netherlands.": {
+  "de": "Ja. Familate läuft auf iPhones und iPads, auf Android-Handys und -Tablets und auf Amazon-Fire-Tablets ab 2018. In einer Familie lässt sich alles mischen, und alles bleibt synchronisiert: Dein Kind hakt eine Aufgabe auf einem Fire-Tablet ab, und du bestätigst sie auf deinem iPhone. Familate gibt es im App Store und bei Google Play, und in den nächsten Tagen kommt es in den Amazon Appstore. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Geräts. Erhältlich ist sie in Deutschland, Polen, den Niederlanden und Großbritannien.",
+  "pl": "Tak. Familate działa na iPhone'ach i iPadach, na telefonach i tabletach z Androidem oraz na tabletach Amazon Fire od 2018 roku. W jednej rodzinie można używać różnych urządzeń, a wszystko pozostaje zsynchronizowane: dziecko odhacza zadanie na tablecie Fire, a ty zatwierdzasz je na swoim iPhonie. Familate jest w App Store i Google Play, a lada dzień pojawi się w Amazon Appstore. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka urządzenia. Jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii.",
+  "nl": "Ja. Familate werkt op iPhones en iPads, op Android-telefoons en -tablets en op Amazon Fire-tablets vanaf 2018. In één gezin kun je alles door elkaar gebruiken en alles blijft gelijk: je kind vinkt een klusje af op een Fire-tablet en jij keurt het goed op je iPhone. Familate staat in de App Store en Google Play en komt een dezer dagen in de Amazon Appstore. De app spreekt Nederlands, Engels, Duits en Pools en volgt de taal van het apparaat. Hij is verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk."
+ },
+ "That laptop in the drawer can be the family screen in the kitchen, just like a tablet: every child side by side, and each one taps their own chores. All it needs is an up-to-date web browser. Open <a href=\"/app/\">familate.com/app</a> and type a code from a grown-up's phone. Nothing to install. A tablet too old for new apps works the same way.": {
+  "de": "Der Laptop aus der Schublade wird zum Familienbildschirm in der Küche, genau wie ein Tablet: alle Kinder nebeneinander, und jedes hakt seine eigenen Aufgaben ab. Er braucht nur einen aktuellen Webbrowser. Öffne <a href=\"/app/\">familate.com/app</a> und gib einen Code vom Handy eines Erwachsenen ein. Ohne Installation. Mit einem Tablet, das für neue Apps zu alt ist, geht es genauso.",
+  "pl": "Laptop z szuflady może być ekranem rodzinnym w kuchni, tak samo jak tablet: wszystkie dzieci obok siebie, a każde odhacza swoje zadania. Wystarczy aktualna przeglądarka. Otwórz <a href=\"/app/\">familate.com/app</a> i wpisz kod z telefonu dorosłego. Bez instalowania. Tak samo działa tablet za stary na nowe aplikacje.",
+  "nl": "Die laptop uit de la wordt het gezinsscherm in de keuken, net als een tablet: alle kinderen naast elkaar, en ieder vinkt de eigen klusjes af. Er is alleen een actuele webbrowser nodig. Open <a href=\"/app/\">familate.com/app</a> en typ een code van de telefoon van een volwassene. Niets te installeren. Met een tablet die te oud is voor nieuwe apps werkt het net zo."
+ },
+ "The family screen in a web browser on a laptop. Mia, Leo and Ava are side by side, each with their stars and today's chores.": {
+  "de": "Der Familienbildschirm im Webbrowser auf einem Laptop. Mia, Leo und Ava stehen nebeneinander, mit ihren Sternen und den Aufgaben von heute.",
+  "pl": "Ekran rodzinny w przeglądarce na laptopie. Mia, Leo i Ava są obok siebie, każde ze swoimi gwiazdkami i zadaniami na dziś.",
+  "nl": "Het gezinsscherm in een webbrowser op een laptop. Mia, Leo en Ava staan naast elkaar, elk met hun sterren en de klusjes van vandaag."
+ },
+ "The same app, for parents, grandparents and children.": {
+  "de": "Dieselbe App, für Eltern, Großeltern und Kinder.",
+  "pl": "Ta sama aplikacja, dla rodziców, dziadków i dzieci.",
+  "nl": "Dezelfde app, voor ouders, grootouders en kinderen."
+ },
+ "Can my iPhone connect with my child's Fire tablet?": {
+  "de": "Lässt sich mein iPhone mit dem Fire-Tablet meines Kindes verbinden?",
+  "pl": "Czy mój iPhone połączy się z tabletem Fire mojego dziecka?",
+  "nl": "Kan mijn iPhone verbinden met de Fire-tablet van mijn kind?"
+ },
+ "Yes. iPhones, iPads, Android phones and tablets and Amazon Fire tablets can all belong to one family. On the grown-up's phone, open your child's page and show the code. On the child's tablet, choose to join with a code. From then on both show the same chores and stars.": {
+  "de": "Ja. iPhones, iPads, Android-Handys und -Tablets und Amazon-Fire-Tablets können alle zu einer Familie gehören. Öffne auf dem Handy eines Erwachsenen die Seite deines Kindes und zeige den Code an. Auf dem Tablet des Kindes wählst du den Beitritt mit Code. Von da an zeigen beide dieselben Aufgaben und Sterne.",
+  "pl": "Tak. iPhone'y, iPady, telefony i tablety z Androidem oraz tablety Amazon Fire mogą należeć do jednej rodziny. Na telefonie dorosłego otwórz stronę dziecka i wyświetl kod. Na tablecie dziecka wybierz dołączenie za pomocą kodu. Od tej chwili na obu widać te same zadania i gwiazdki.",
+  "nl": "Ja. iPhones, iPads, Android-telefoons en -tablets en Amazon Fire-tablets kunnen allemaal bij één gezin horen. Open op de telefoon van een volwassene de pagina van je kind en toon de code. Kies op de tablet van het kind voor meedoen met een code. Vanaf dan laten beide dezelfde klusjes en sterren zien."
+ },
+ "Which Amazon tablets does Familate work on?": {
+  "de": "Auf welchen Amazon-Tablets läuft Familate?",
+  "pl": "Na których tabletach Amazon działa Familate?",
+  "nl": "Op welke Amazon-tablets werkt Familate?"
+ },
+ "On Fire tablets from 2018 onwards, as soon as Familate is in the Amazon Appstore. Notifications do not arrive on Fire tablets, but Familate always shows the latest chores and stars when it is open. The newest Amazon Kids tablets only accept apps from Amazon's own Kids+ programme, so Familate cannot be installed on those.": {
+  "de": "Auf Fire-Tablets ab 2018, sobald Familate im Amazon Appstore ist. Mitteilungen kommen auf Fire-Tablets nicht an, aber Familate zeigt immer den neuesten Stand, wenn es geöffnet ist. Die neuesten Amazon-Kids-Tablets nehmen nur Apps aus Amazons eigenem Programm Kids+ an. Dort lässt sich Familate deshalb nicht installieren.",
+  "pl": "Na tabletach Fire od 2018 roku, gdy tylko Familate pojawi się w Amazon Appstore. Powiadomienia nie przychodzą na tablety Fire, ale po otwarciu Familate zawsze pokazuje aktualne zadania i gwiazdki. Najnowsze tablety Amazon Kids przyjmują tylko aplikacje z własnego programu Amazona, Kids+, więc nie da się na nich zainstalować Familate.",
+  "nl": "Op Fire-tablets vanaf 2018, zodra Familate in de Amazon Appstore staat. Meldingen komen niet binnen op Fire-tablets, maar Familate toont altijd de laatste klusjes en sterren als het open is. De nieuwste Amazon Kids-tablets accepteren alleen apps uit Amazons eigen programma Kids+. Daarop kun je Familate dus niet installeren."
  }
 }
