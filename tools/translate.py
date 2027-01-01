@@ -17,7 +17,7 @@ LOCALE = {'de': 'de_DE', 'pl': 'pl_PL', 'nl': 'nl_NL'}
 MENU = {'en': 'Language', 'de': 'Sprache', 'pl': 'Język', 'nl': 'Taal'}
 # Set to True once Google Play offers the app in Germany, Poland and the Netherlands.
 PLAY_LIVE = True
-SAME = {'App Store', 'Google Play', 'Familate', 'Supabase', 'Expo', 'SiteGround', 'Timers', 'Tablets', 'welcome@familate.com', 'Schmittat Ltd', 'familate.com/app', 'ico.org.uk'}
+SAME = {'App Store', 'Google Play', 'Amazon Appstore', 'Amazon Fire', 'Familate', 'Supabase', 'Expo', 'SiteGround', 'Timers', 'Tablets', 'welcome@familate.com', 'Schmittat Ltd', 'familate.com/app', 'ico.org.uk'}
 words = json.load(open(f'{ROOT}/tools/words.json', encoding='utf8'))
 
 
@@ -112,6 +112,8 @@ for page in PAGES:
         s = s.replace('href="/"', f'href="/{lang}/"').replace('href="/#how"', f'href="/{lang}/#how"')
         s = furniture(s, lang, page)
         s = s.replace('apps.apple.com/gb/', f'apps.apple.com/{lang}/')
+        # Amazon has no app shop of its own for Poland and the Netherlands that we know of; people there use the German one.
+        s = s.replace('www.amazon.co.uk/', 'www.amazon.de/')
         if not PLAY_LIVE:
             s = re.sub(r'(Google Play</a>\n\s*</div>)', lambda m: m[1] + f'\n      <p class="small">{words["@play"][lang]}</p>', s)
         os.makedirs(f'{ROOT}/{lang}', exist_ok=True)

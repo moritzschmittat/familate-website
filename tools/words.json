@@ -1893,5 +1893,120 @@
   "de": "Öffne auf dem Handy eines Erwachsenen „Familie und Einstellungen“ und tippe neben „PIN für Bildschirme“ auf „Ändern“. Die alte brauchst du dafür nicht. Die neue PIN gilt sofort auf jedem Familienbildschirm.",
   "pl": "Otwórz „Rodzina i ustawienia” na telefonie dorosłego i stuknij „Zmień” obok „PIN do ekranów”. Stary PIN nie jest potrzebny. Nowy działa od razu na każdym ekranie rodzinnym.",
   "nl": "Open ‘Gezin en instellingen’ op de telefoon van een volwassene en tik naast ‘Pincode voor schermen’ op ‘Wijzigen’. De oude heb je niet nodig. De nieuwe pincode werkt meteen op elk gezinsscherm."
+ },
+ "One family, any device": {
+  "de": "Eine Familie, alle Geräte",
+  "pl": "Jedna rodzina, wszystkie urządzenia",
+  "nl": "Eén gezin, elk apparaat"
+ },
+ "You have an iPhone, Grandma uses Android and the children share a Fire tablet? Familate connects them all. Everyone sees the same chores and the same stars, straight away.": {
+  "de": "Du hast ein iPhone, Oma ein Android-Handy, und die Kinder teilen sich ein Fire-Tablet? Familate verbindet sie alle. Jeder sieht sofort dieselben Aufgaben und dieselben Sterne.",
+  "pl": "Ty masz iPhone'a, babcia telefon z Androidem, a dzieci wspólny tablet Fire? Familate łączy je wszystkie. Każdy od razu widzi te same zadania i te same gwiazdki.",
+  "nl": "Jij hebt een iPhone, oma gebruikt Android en de kinderen delen een Fire-tablet? Familate verbindt ze allemaal. Iedereen ziet meteen dezelfde klusjes en dezelfde sterren."
+ },
+ "iPhone and iPad": {
+  "de": "iPhone und iPad",
+  "pl": "iPhone i iPad",
+  "nl": "iPhone en iPad"
+ },
+ "A chore is ticked, and your phone tells you, wherever you are.": {
+  "de": "Eine Aufgabe ist abgehakt, und dein Handy sagt dir Bescheid, egal wo du bist.",
+  "pl": "Zadanie odhaczone? Telefon da ci znać, gdziekolwiek jesteś.",
+  "nl": "Klusje afgevinkt? Je telefoon laat het je weten, waar je ook bent."
+ },
+ "Android phones and tablets": {
+  "de": "Android-Handys und -Tablets",
+  "pl": "Telefony i tablety z Androidem",
+  "nl": "Android-telefoons en -tablets"
+ },
+ "Amazon Fire tablets": {
+  "de": "Amazon-Fire-Tablets",
+  "pl": "Tablety Amazon Fire",
+  "nl": "Amazon Fire-tablets"
+ },
+ "Your child ticks a chore on the Fire tablet, and you approve it on your iPhone.": {
+  "de": "Dein Kind hakt eine Aufgabe auf dem Fire-Tablet ab, und du bestätigst sie auf deinem iPhone.",
+  "pl": "Dziecko odhacza zadanie na tablecie Fire, a ty zatwierdzasz je na swoim iPhonie.",
+  "nl": "Je kind vinkt een klusje af op de Fire-tablet en jij keurt het goed op je iPhone."
+ },
+ "Arriving in the Amazon Appstore any day now.": {
+  "de": "Kommt in den nächsten Tagen in den Amazon Appstore.",
+  "pl": "Lada dzień w Amazon Appstore.",
+  "nl": "Komt een dezer dagen in de Amazon Appstore."
+ },
+ "Anything with a web browser": {
+  "de": "Alles mit einem Webbrowser",
+  "pl": "Wszystko, co ma przeglądarkę",
+  "nl": "Alles met een webbrowser"
+ },
+ "An old laptop or tablet joins with a code. Nothing to install.": {
+  "de": "Ein alter Laptop oder ein altes Tablet macht mit einem Code mit. Ohne Installation.",
+  "pl": "Stary laptop lub tablet dołącza za pomocą kodu. Bez instalowania.",
+  "nl": "Een oude laptop of tablet doet mee met een code. Niets te installeren."
+ },
+ "Devices": {
+  "de": "Geräte",
+  "pl": "Urządzenia",
+  "nl": "Apparaten"
+ },
+ "Familate is a chores and rewards app for families with children aged 6 to 12. Children tick off chores, a grown-up approves, and stars become rewards. In sync across iPhone, iPad, Android and Fire tablets. Free on one device.": {
+  "de": "Familate ist eine App für Aufgaben und Belohnungen, für Familien mit Kindern von 6 bis 12 Jahren. Kinder haken Aufgaben ab, Erwachsene bestätigen, Sterne werden zu Belohnungen. Für iPhone, iPad, Android und Fire-Tablets. Auf einem Gerät kostenlos.",
+  "pl": "Familate to aplikacja do zadań i nagród dla rodzin z dziećmi od 6 do 12 lat. Dzieci odhaczają zadania, dorosły zatwierdza, a gwiazdki zamieniają się w nagrody. Na iPhone'a, iPada, Androida i tablety Fire. Za darmo na jednym urządzeniu.",
+  "nl": "Familate is een app voor klusjes en beloningen, voor gezinnen met kinderen van 6 tot en met 12 jaar. Kinderen vinken klusjes af, een volwassene keurt goed en sterren worden beloningen. Voor iPhone, iPad, Android en Fire-tablets. Gratis op één apparaat."
+ },
+ "The family star chart, in sync on every device in the house. For iPhone, iPad, Android and Fire tablets.": {
+  "de": "Der Belohnungsplan mit Sternen für die ganze Familie, synchronisiert auf allen Geräten. Für iPhone, iPad, Android und Fire-Tablets.",
+  "pl": "Rodzinna tablica motywacyjna z gwiazdkami, aktualna na każdym urządzeniu w domu. Na iPhone'a, iPada, Androida i tablety Fire.",
+  "nl": "De beloningskaart met sterren voor het hele gezin, bijgewerkt op elk apparaat in huis. Voor iPhone, iPad, Android en Fire-tablets."
+ },
+ "Syncs on every device in the family, iPhone, iPad, Android and Amazon Fire tablets": {
+  "de": "Synchronisiert auf allen Geräten in der Familie: iPhone, iPad, Android und Amazon-Fire-Tablets",
+  "pl": "Zsynchronizowane na każdym urządzeniu w rodzinie: iPhone, iPad, Android i tablety Amazon Fire",
+  "nl": "Gelijk op elk apparaat in het gezin: iPhone, iPad, Android en Amazon Fire-tablets"
+ },
+ "Can an iPhone connect with a Fire tablet or an Android phone?": {
+  "de": "Lässt sich ein iPhone mit einem Fire-Tablet oder Android-Handy verbinden?",
+  "pl": "Czy iPhone połączy się z tabletem Fire albo telefonem z Androidem?",
+  "nl": "Kan een iPhone verbinden met een Fire-tablet of Android-telefoon?"
+ },
+ "Yes. Familate works on iPhones and iPads, on Android phones and tablets, and on Amazon Fire tablets from 2018 onwards. One family can mix them all, and everything stays in sync: your child ticks a chore on a Fire tablet, and you approve it on your iPhone. Familate is on the App Store and Google Play, and arrives in the Amazon Appstore any day now. It speaks English, German, Polish and Dutch, following the language of the device. It is available in the United Kingdom, Germany, Poland and the Netherlands.": {
+  "de": "Ja. Familate läuft auf iPhones und iPads, auf Android-Handys und -Tablets und auf Amazon-Fire-Tablets ab 2018. In einer Familie lässt sich alles mischen, und alles bleibt synchronisiert: Dein Kind hakt eine Aufgabe auf einem Fire-Tablet ab, und du bestätigst sie auf deinem iPhone. Familate gibt es im App Store und bei Google Play, und in den nächsten Tagen kommt es in den Amazon Appstore. Die App spricht Deutsch, Englisch, Polnisch und Niederländisch und richtet sich nach der Sprache des Geräts. Erhältlich ist sie in Deutschland, Polen, den Niederlanden und Großbritannien.",
+  "pl": "Tak. Familate działa na iPhone'ach i iPadach, na telefonach i tabletach z Androidem oraz na tabletach Amazon Fire od 2018 roku. W jednej rodzinie można używać różnych urządzeń, a wszystko pozostaje zsynchronizowane: dziecko odhacza zadanie na tablecie Fire, a ty zatwierdzasz je na swoim iPhonie. Familate jest w App Store i Google Play, a lada dzień pojawi się w Amazon Appstore. Aplikacja jest po polsku, angielsku, niemiecku i niderlandzku i dopasowuje się do języka urządzenia. Jest dostępna w Polsce, Niemczech, Holandii i Wielkiej Brytanii.",
+  "nl": "Ja. Familate werkt op iPhones en iPads, op Android-telefoons en -tablets en op Amazon Fire-tablets vanaf 2018. In één gezin kun je alles door elkaar gebruiken en alles blijft gelijk: je kind vinkt een klusje af op een Fire-tablet en jij keurt het goed op je iPhone. Familate staat in de App Store en Google Play en komt een dezer dagen in de Amazon Appstore. De app spreekt Nederlands, Engels, Duits en Pools en volgt de taal van het apparaat. Hij is verkrijgbaar in Nederland, Duitsland, Polen en het Verenigd Koninkrijk."
+ },
+ "That laptop in the drawer can be the family screen in the kitchen, just like a tablet: every child side by side, and each one taps their own chores. All it needs is an up-to-date web browser. Open <a href=\"/app/\">familate.com/app</a> and type a code from a grown-up's phone. Nothing to install. A tablet too old for new apps works the same way.": {
+  "de": "Der Laptop aus der Schublade wird zum Familienbildschirm in der Küche, genau wie ein Tablet: alle Kinder nebeneinander, und jedes hakt seine eigenen Aufgaben ab. Er braucht nur einen aktuellen Webbrowser. Öffne <a href=\"/app/\">familate.com/app</a> und gib einen Code vom Handy eines Erwachsenen ein. Ohne Installation. Mit einem Tablet, das für neue Apps zu alt ist, geht es genauso.",
+  "pl": "Laptop z szuflady może być ekranem rodzinnym w kuchni, tak samo jak tablet: wszystkie dzieci obok siebie, a każde odhacza swoje zadania. Wystarczy aktualna przeglądarka. Otwórz <a href=\"/app/\">familate.com/app</a> i wpisz kod z telefonu dorosłego. Bez instalowania. Tak samo działa tablet za stary na nowe aplikacje.",
+  "nl": "Die laptop uit de la wordt het gezinsscherm in de keuken, net als een tablet: alle kinderen naast elkaar, en ieder vinkt de eigen klusjes af. Er is alleen een actuele webbrowser nodig. Open <a href=\"/app/\">familate.com/app</a> en typ een code van de telefoon van een volwassene. Niets te installeren. Met een tablet die te oud is voor nieuwe apps werkt het net zo."
+ },
+ "The family screen in a web browser on a laptop. Mia, Leo and Ava are side by side, each with their stars and today's chores.": {
+  "de": "Der Familienbildschirm im Webbrowser auf einem Laptop. Mia, Leo und Ava stehen nebeneinander, mit ihren Sternen und den Aufgaben von heute.",
+  "pl": "Ekran rodzinny w przeglądarce na laptopie. Mia, Leo i Ava są obok siebie, każde ze swoimi gwiazdkami i zadaniami na dziś.",
+  "nl": "Het gezinsscherm in een webbrowser op een laptop. Mia, Leo en Ava staan naast elkaar, elk met hun sterren en de klusjes van vandaag."
+ },
+ "The same app, for parents, grandparents and children.": {
+  "de": "Dieselbe App, für Eltern, Großeltern und Kinder.",
+  "pl": "Ta sama aplikacja, dla rodziców, dziadków i dzieci.",
+  "nl": "Dezelfde app, voor ouders, grootouders en kinderen."
+ },
+ "Can my iPhone connect with my child's Fire tablet?": {
+  "de": "Lässt sich mein iPhone mit dem Fire-Tablet meines Kindes verbinden?",
+  "pl": "Czy mój iPhone połączy się z tabletem Fire mojego dziecka?",
+  "nl": "Kan mijn iPhone verbinden met de Fire-tablet van mijn kind?"
+ },
+ "Yes. iPhones, iPads, Android phones and tablets and Amazon Fire tablets can all belong to one family. On the grown-up's phone, open your child's page and show the code. On the child's tablet, choose to join with a code. From then on both show the same chores and stars.": {
+  "de": "Ja. iPhones, iPads, Android-Handys und -Tablets und Amazon-Fire-Tablets können alle zu einer Familie gehören. Öffne auf dem Handy eines Erwachsenen die Seite deines Kindes und zeige den Code an. Auf dem Tablet des Kindes wählst du den Beitritt mit Code. Von da an zeigen beide dieselben Aufgaben und Sterne.",
+  "pl": "Tak. iPhone'y, iPady, telefony i tablety z Androidem oraz tablety Amazon Fire mogą należeć do jednej rodziny. Na telefonie dorosłego otwórz stronę dziecka i wyświetl kod. Na tablecie dziecka wybierz dołączenie za pomocą kodu. Od tej chwili na obu widać te same zadania i gwiazdki.",
+  "nl": "Ja. iPhones, iPads, Android-telefoons en -tablets en Amazon Fire-tablets kunnen allemaal bij één gezin horen. Open op de telefoon van een volwassene de pagina van je kind en toon de code. Kies op de tablet van het kind voor meedoen met een code. Vanaf dan laten beide dezelfde klusjes en sterren zien."
+ },
+ "Which Amazon tablets does Familate work on?": {
+  "de": "Auf welchen Amazon-Tablets läuft Familate?",
+  "pl": "Na których tabletach Amazon działa Familate?",
+  "nl": "Op welke Amazon-tablets werkt Familate?"
+ },
+ "On Fire tablets from 2018 onwards, as soon as Familate is in the Amazon Appstore. Notifications do not arrive on Fire tablets, but Familate always shows the latest chores and stars when it is open. The newest Amazon Kids tablets only accept apps from Amazon's own Kids+ programme, so Familate cannot be installed on those.": {
+  "de": "Auf Fire-Tablets ab 2018, sobald Familate im Amazon Appstore ist. Mitteilungen kommen auf Fire-Tablets nicht an, aber Familate zeigt immer den neuesten Stand, wenn es geöffnet ist. Die neuesten Amazon-Kids-Tablets nehmen nur Apps aus Amazons eigenem Programm Kids+ an. Dort lässt sich Familate deshalb nicht installieren.",
+  "pl": "Na tabletach Fire od 2018 roku, gdy tylko Familate pojawi się w Amazon Appstore. Powiadomienia nie przychodzą na tablety Fire, ale po otwarciu Familate zawsze pokazuje aktualne zadania i gwiazdki. Najnowsze tablety Amazon Kids przyjmują tylko aplikacje z własnego programu Amazona, Kids+, więc nie da się na nich zainstalować Familate.",
+  "nl": "Op Fire-tablets vanaf 2018, zodra Familate in de Amazon Appstore staat. Meldingen komen niet binnen op Fire-tablets, maar Familate toont altijd de laatste klusjes en sterren als het open is. De nieuwste Amazon Kids-tablets accepteren alleen apps uit Amazons eigen programma Kids+. Daarop kun je Familate dus niet installeren."
  }
 }
