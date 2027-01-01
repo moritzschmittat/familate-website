@@ -1883,5 +1883,15 @@
   "de": "Fast alles, was auch auf ihrem eigenen Handy geht. Tippe unten auf „Erwachsene“ und gib die PIN für Bildschirme ein. Du kannst bestätigen, Aufgaben und Belohnungen ändern und alle Einstellungen öffnen. Wähle deshalb eine PIN, die die Kinder nicht kennen. Der Bereich für Erwachsene schließt sich von selbst, wenn ihn zwei Minuten lang niemand berührt hat.",
   "pl": "Prawie wszystko to, co na własnym telefonie. Stuknij na dole „Dorośli” i wpisz PIN do ekranów. Możesz zatwierdzać, zmieniać zadania i nagrody oraz otwierać wszystkie ustawienia, dlatego wybierz PIN, którego dzieci nie znają. Część dla dorosłych zamyka się sama, gdy przez dwie minuty nikt jej nie dotknie.",
   "nl": "Bijna alles wat ook op hun eigen telefoon kan. Tik onderaan op ‘Volwassenen’ en voer de pincode voor schermen in. Je kunt goedkeuren, klusjes en beloningen veranderen en alle instellingen openen. Kies dus een pincode die de kinderen niet kennen. Het deel voor volwassenen sluit vanzelf als niemand het twee minuten heeft aangeraakt."
+ },
+ "How do I change the PIN for family screens, or what if I forget it?": {
+  "de": "Wie ändere ich die PIN für Familienbildschirme, und was, wenn ich sie vergesse?",
+  "pl": "Jak zmienić PIN do ekranów rodzinnych i co, jeśli go zapomnę?",
+  "nl": "Hoe wijzig ik de pincode voor gezinsschermen, en wat als ik hem vergeet?"
+ },
+ "Open \"Family and settings\" on a grown-up's phone and tap \"Change\" next to \"PIN for screens\". You do not need the old one. The new PIN works straight away on every family screen.": {
+  "de": "Öffne auf dem Handy eines Erwachsenen „Familie und Einstellungen“ und tippe neben „PIN für Bildschirme“ auf „Ändern“. Die alte brauchst du dafür nicht. Die neue PIN gilt sofort auf jedem Familienbildschirm.",
+  "pl": "Otwórz „Rodzina i ustawienia” na telefonie dorosłego i stuknij „Zmień” obok „PIN do ekranów”. Stary PIN nie jest potrzebny. Nowy działa od razu na każdym ekranie rodzinnym.",
+  "nl": "Open ‘Gezin en instellingen’ op de telefoon van een volwassene en tik naast ‘Pincode voor schermen’ op ‘Wijzigen’. De oude heb je niet nodig. De nieuwe pincode werkt meteen op elk gezinsscherm."
  }
 }
