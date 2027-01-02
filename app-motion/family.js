@@ -24,14 +24,27 @@
       members: [member(DAD, 'parent', 'Dad', { user_id: screen ? null : U, admin: true, age_band: '18+' }), member(MIA, 'child', 'Mia', { goal_reward_id: id('e', 3) }), member(LEO, 'child', 'Leo', { goal_reward_id: id('e', 2) }), member(AVA, 'child', 'Ava', { goal_reward_id: id('e', 4) })],
       chores: [chore(1, 'Making the bed', 'bed', 1, ALL), chore(2, 'Feeding the cat', 'cat', 1, [MIA]), chore(3, 'Emptying the dishwasher', 'dishes', 2, ALL), chore(4, 'Doing homework', 'homework', 2, ALL), chore(5, 'Tidying the bedroom', 'tidy', 3, ALL), chore(6, 'Washing the car', 'car', 4, ALL, { once_on: ago(0), up_for_grabs: true })],
       rewards: [reward(1, 'Extra 30 minutes of screen time', 'screen', 10), reward(2, 'Ice cream trip', 'icecream', 15), reward(3, 'Movie night pick', 'film', 30), reward(4, 'Pizza for dinner', 'pizza', 40)],
-      done: [], claims: [], ledger: [], stars: { [MIA]: 24, [LEO]: 11, [AVA]: 6 },
+      done: [], claims: [], ledger: [], stars: { [MIA]: 6, [LEO]: 2, [AVA]: 1 },
       timers: [], timerMembers: [],
     };
-    for (let n = 3; n > 0; n--) for (const c of D.chores.slice(0, 5)) for (const m of c.who) if ((n + c.stars + m.charCodeAt(35)) % 4) tick(c.id, m, ago(n), 'approved', true);
+    for (let n = 5; n > 0; n--) for (const c of D.chores.slice(0, 5)) for (const m of c.who) if ((n + c.stars + m.charCodeAt(35)) % 4) tick(c.id, m, ago(n), 'approved', true);
     tick(id('c', 1), MIA, today(), 'approved', true);
     tick(id('c', 1), LEO, today(), 'approved', true);
     tick(id('c', 3), LEO, today(), 'waiting');
     tick(id('c', 5), MIA, today(), 'waiting');
+    // Mia has treated herself to an ice cream, or there would be nothing left for her to save for.
+    const ice = { id: id('8', next++), family_id: F, reward_id: id('e', 2), member_id: MIA, status: 'given', price: 15, reward_name: 'Ice cream trip', reward_icon: 'icecream', claimed_at: `${ago(2)}T16:00:00Z`, created_at: `${ago(2)}T16:00:00Z` };
+    D.claims.push(ice);
+    // Where their stars came from, adding up to what they have.
+    for (const m of ALL) {
+      const earned = D.done.filter((c) => c.member_id === m && c.status === 'approved');
+      D.ledger.push({ id: id('9', next++), member_id: m, delta: D.stars[m], reason: 'carried_forward', completion_id: null, claim_id: null, created_at: `${ago(6)}T08:00:00Z` });
+      for (const c of earned) D.ledger.push({ id: id('9', next++), member_id: m, delta: c.stars, reason: 'chore', completion_id: c.id, claim_id: null, created_at: c.created_at });
+      D.stars[m] += earned.reduce((sum, c) => sum + c.stars, 0);
+    }
+    D.ledger.push({ id: id('9', next++), member_id: MIA, delta: -ice.price, reason: 'reward', completion_id: null, claim_id: ice.id, created_at: ice.created_at });
+    D.stars[MIA] -= ice.price;
+    D.ledger.sort((a, b) => (a.created_at < b.created_at ? -1 : 1));
   }
   function tick(choreId, memberId, day, status, seen) {
     const c = D.chores.find((x) => x.id === choreId);
@@ -60,7 +73,7 @@
   const table = {
     family_members: () => D.members, families: () => ({ id: F, name: 'The Smiths', timezone: Intl.DateTimeFormat().resolvedOptions().timeZone }), member_balances: () => ALL.map((m) => ({ member_id: m, stars: D.stars[m] })), family_screens: () => (screen ? [{ id: id('7', 1), family_id: F, name: 'Kitchen iPad', user_id: U, created_at: '2026-12-01T10:00:00Z', last_seen_at: iso() }] : []), invites: () => [], chore_days_off: () => [],
     chores, rewards, chore_assignments: () => live(D.chores).flatMap((c) => c.who.map((m) => ({ chore_id: c.id, member_id: m }))), reward_assignments: () => D.rewards.flatMap((r) => r.who.map((m) => ({ reward_id: r.id, member_id: m }))),
-    chore_completions: (q) => D.done.filter((c) => (q.includes('day=gte') ? true : c.day === today() || c.status === 'waiting' || (c.status === 'approved' && !c.seen_at))), reward_claims: (q) => D.claims.filter((c) => q.includes('claimed') ? c.status === 'claimed' : true),
+    chore_completions: (q) => q.includes('member_id=eq.') && !q.includes('day=') ? D.done.filter((c) => q.includes(c.member_id)) : D.done.filter((c) => (q.includes('day=gte') ? true : c.day === today() || c.status === 'waiting' || (c.status === 'approved' && !c.seen_at))), reward_claims: (q) => D.claims.filter((c) => q.includes('claimed') ? c.status === 'claimed' : true),
     holidays: () => ({ starts_on: null, ends_on: null, past_from: null, past_to: null }), star_ledger: (q) => D.ledger.filter((l) => !q.includes('member_id=eq.') || q.includes(l.member_id)).slice().reverse(), timers: () => D.timers, timer_members: () => D.timerMembers,
   };
   begin();
